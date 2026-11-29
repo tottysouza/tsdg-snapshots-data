@@ -4,75 +4,75 @@
     "account_name": "LACES Origens",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-11-28T16:38:08.344Z",
+    "generated_at": "2026-11-29T16:44:02.532Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-21",
-      "until": "2026-11-27",
-      "label_pt": "21 nov a 27 nov"
+      "since": "2026-11-22",
+      "until": "2026-11-28",
+      "label_pt": "22 nov a 28 nov"
     },
     "previous": {
-      "since": "2026-11-14",
-      "until": "2026-11-20"
+      "since": "2026-11-15",
+      "until": "2026-11-21"
     }
   },
   "totals": {
     "spend": {
-      "current": 534.91,
-      "previous": 695.53,
-      "delta_pct": -23
+      "current": 522.91,
+      "previous": 648.68,
+      "delta_pct": -19
     },
     "impressions": {
-      "current": 6415,
-      "previous": 18358,
-      "delta_pct": -65
+      "current": 6275,
+      "previous": 16065,
+      "delta_pct": -61
     },
     "reach": {
-      "current": 3068,
-      "previous": 12759,
-      "delta_pct": -76
+      "current": 3006,
+      "previous": 11265,
+      "delta_pct": -73
     },
     "clicks": {
-      "current": 195,
-      "previous": 477,
-      "delta_pct": -59
+      "current": 182,
+      "previous": 431,
+      "delta_pct": -58
     },
     "ctr": {
-      "current": 3.04,
-      "previous": 2.6,
-      "delta_pct": 17
+      "current": 2.9,
+      "previous": 2.68,
+      "delta_pct": 8
     },
     "cpc": {
-      "current": 2.74,
-      "previous": 1.46,
-      "delta_pct": 88
+      "current": 2.87,
+      "previous": 1.51,
+      "delta_pct": 90
     },
     "thruplay": {
-      "current": 314,
-      "previous": 2065,
-      "delta_pct": -85
+      "current": 292,
+      "previous": 1799,
+      "delta_pct": -84
     },
     "frequency": {
       "current": 2.09,
-      "previous": 1.44,
-      "delta_pct": 45
+      "previous": 1.43,
+      "delta_pct": 46
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 23,
-        "previous": 26,
+        "current": 22,
+        "previous": 25,
         "delta_pct": -12
       },
       "cost": {
-        "current": 23.26,
-        "previous": 26.75,
-        "delta_pct": -13
+        "current": 23.77,
+        "previous": 25.95,
+        "delta_pct": -8
       },
       "top_creative": {
         "name": "Contei para vocês",
@@ -98,20 +98,29 @@
   "top_creatives": [
     {
       "name": "Contei para vocês",
-      "impressions": 1001,
-      "reach": 823,
-      "clicks": 32,
+      "impressions": 933,
+      "reach": 738,
+      "clicks": 30,
       "messages": 5,
-      "ctr": 3.2,
-      "thruplay": 137
+      "ctr": 3.22,
+      "thruplay": 136
     },
     {
       "name": "SMH | Estático Monique",
-      "impressions": 824,
-      "reach": 556,
-      "clicks": 25,
+      "impressions": 692,
+      "reach": 475,
+      "clicks": 19,
       "messages": 2,
-      "ctr": 3.03,
+      "ctr": 2.75,
+      "thruplay": 0
+    },
+    {
+      "name": "SMH | Carrossel 5 cards",
+      "impressions": 672,
+      "reach": 438,
+      "clicks": 10,
+      "messages": 0,
+      "ctr": 1.49,
       "thruplay": 0
     },
     {
@@ -124,73 +133,64 @@
       "thruplay": 0
     },
     {
-      "name": "SMH | Carrossel 5 cards",
-      "impressions": 584,
-      "reach": 383,
-      "clicks": 10,
-      "messages": 0,
-      "ctr": 1.71,
-      "thruplay": 0
-    },
-    {
       "name": "Contei para vocês",
-      "impressions": 570,
-      "reach": 429,
-      "clicks": 24,
+      "impressions": 584,
+      "reach": 434,
+      "clicks": 26,
       "messages": 6,
-      "ctr": 4.21,
-      "thruplay": 74
-    },
-    {
-      "name": "GF | Vídeo Aminomel v2",
-      "impressions": 501,
-      "reach": 401,
-      "clicks": 10,
-      "messages": 1,
-      "ctr": 2,
-      "thruplay": 38
-    },
-    {
-      "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
-      "impressions": 423,
-      "reach": 326,
-      "clicks": 20,
-      "messages": 2,
-      "ctr": 4.73,
-      "thruplay": 27
+      "ctr": 4.45,
+      "thruplay": 80
     },
     {
       "name": "2026-11-18_FUNDO_CARROSSEL_OFERTA-quente_GF-diagnostico-capilar",
-      "impressions": 417,
-      "reach": 281,
-      "clicks": 14,
+      "impressions": 519,
+      "reach": 352,
+      "clicks": 15,
       "messages": 2,
-      "ctr": 3.36,
+      "ctr": 2.89,
       "thruplay": 0
     },
     {
       "name": "GF | Estático Prioridades",
-      "impressions": 381,
-      "reach": 265,
+      "impressions": 441,
+      "reach": 302,
       "clicks": 8,
       "messages": 3,
-      "ctr": 2.1,
-      "thruplay": 14
+      "ctr": 1.81,
+      "thruplay": 16
+    },
+    {
+      "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
+      "impressions": 404,
+      "reach": 312,
+      "clicks": 18,
+      "messages": 2,
+      "ctr": 4.46,
+      "thruplay": 22
     },
     {
       "name": "GF | Carrossel 4 cards",
-      "impressions": 356,
-      "reach": 246,
-      "clicks": 11,
+      "impressions": 398,
+      "reach": 275,
+      "clicks": 12,
       "messages": 0,
-      "ctr": 3.09,
+      "ctr": 3.02,
       "thruplay": 0
+    },
+    {
+      "name": "GF | Vídeo Aminomel v2",
+      "impressions": 254,
+      "reach": 222,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 1.57,
+      "thruplay": 15
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 96,
-      "male_pct": 3,
+      "female_pct": 97,
+      "male_pct": 2,
       "unknown_pct": 1
     },
     "age": {
@@ -199,14 +199,16 @@
       "35-44": 21,
       "45-54": 25,
       "55-64": 22,
-      "65+": 19
+      "65+": 20
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 455.54,
+    "balance_brl": 23.1,
     "balance_low": false,
     "account_disabled": false
   },
-  "auto_flags": []
+  "auto_flags": [
+    "balance_low"
+  ]
 }

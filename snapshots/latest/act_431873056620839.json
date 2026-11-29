@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Campolim",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-11-28T16:38:57.953Z",
+    "generated_at": "2026-11-29T16:44:25.215Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-21",
-      "until": "2026-11-27",
-      "label_pt": "21 nov a 27 nov"
+      "since": "2026-11-22",
+      "until": "2026-11-28",
+      "label_pt": "22 nov a 28 nov"
     },
     "previous": {
-      "since": "2026-11-14",
-      "until": "2026-11-20"
+      "since": "2026-11-15",
+      "until": "2026-11-21"
     }
   },
   "totals": {
     "spend": {
-      "current": 576.92,
-      "previous": 560.38,
-      "delta_pct": 3
+      "current": 556.89,
+      "previous": 579.2,
+      "delta_pct": -4
     },
     "impressions": {
-      "current": 37986,
-      "previous": 35916,
-      "delta_pct": 6
-    },
-    "reach": {
-      "current": 26660,
-      "previous": 22706,
-      "delta_pct": 17
-    },
-    "clicks": {
-      "current": 830,
-      "previous": 797,
+      "current": 37943,
+      "previous": 36363,
       "delta_pct": 4
     },
+    "reach": {
+      "current": 26502,
+      "previous": 23179,
+      "delta_pct": 14
+    },
+    "clicks": {
+      "current": 758,
+      "previous": 843,
+      "delta_pct": -10
+    },
     "ctr": {
-      "current": 2.19,
-      "previous": 2.22,
-      "delta_pct": -1
+      "current": 2,
+      "previous": 2.32,
+      "delta_pct": -14
     },
     "cpc": {
-      "current": 0.7,
-      "previous": 0.7,
-      "delta_pct": 0
+      "current": 0.73,
+      "previous": 0.69,
+      "delta_pct": 6
     },
     "thruplay": {
-      "current": 2713,
-      "previous": 2529,
-      "delta_pct": 7
+      "current": 2730,
+      "previous": 2483,
+      "delta_pct": 10
     },
     "frequency": {
-      "current": 1.42,
-      "previous": 1.58,
-      "delta_pct": -10
+      "current": 1.43,
+      "previous": 1.57,
+      "delta_pct": -9
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 48,
-        "previous": 32,
-        "delta_pct": 50
+        "current": 47,
+        "previous": 31,
+        "delta_pct": 52
       },
       "cost": {
-        "current": 12.02,
-        "previous": 17.51,
-        "delta_pct": -31
+        "current": 11.85,
+        "previous": 18.68,
+        "delta_pct": -37
       },
       "top_creative": {
-        "name": "Resgate — Cópia FEM",
-        "value": 18
+        "name": "Resgate",
+        "value": 16
       }
     },
     "instagram_visits": {
@@ -98,99 +98,99 @@
   "top_creatives": [
     {
       "name": "De perto",
-      "impressions": 9136,
-      "reach": 7989,
-      "clicks": 33,
+      "impressions": 8905,
+      "reach": 7862,
+      "clicks": 30,
       "messages": 0,
-      "ctr": 0.36,
-      "thruplay": 1707
+      "ctr": 0.34,
+      "thruplay": 1704
     },
     {
       "name": "Resgate — Cópia FEM",
-      "impressions": 6649,
-      "reach": 4638,
-      "clicks": 66,
-      "messages": 18,
-      "ctr": 0.99,
-      "thruplay": 160
+      "impressions": 7450,
+      "reach": 5214,
+      "clicks": 64,
+      "messages": 15,
+      "ctr": 0.86,
+      "thruplay": 162
     },
     {
       "name": "Resgate",
-      "impressions": 5731,
-      "reach": 3920,
-      "clicks": 43,
-      "messages": 15,
-      "ctr": 0.75,
-      "thruplay": 126
+      "impressions": 5591,
+      "reach": 3896,
+      "clicks": 41,
+      "messages": 16,
+      "ctr": 0.73,
+      "thruplay": 122
     },
     {
       "name": "Pena que nao e meu caso",
-      "impressions": 4745,
-      "reach": 4101,
+      "impressions": 4597,
+      "reach": 3917,
       "clicks": 65,
       "messages": 6,
-      "ctr": 1.37,
-      "thruplay": 324
+      "ctr": 1.41,
+      "thruplay": 317
     },
     {
       "name": "A sua pele merece",
-      "impressions": 3922,
-      "reach": 3560,
-      "clicks": 186,
+      "impressions": 4454,
+      "reach": 3979,
+      "clicks": 218,
       "messages": 0,
-      "ctr": 4.74,
-      "thruplay": 257
+      "ctr": 4.89,
+      "thruplay": 297
     },
     {
       "name": "[BLACK 12x] MEIO pernas inteiras",
-      "impressions": 2448,
-      "reach": 1989,
-      "clicks": 377,
+      "impressions": 1810,
+      "reach": 1560,
+      "clicks": 281,
       "messages": 0,
-      "ctr": 15.4,
+      "ctr": 15.52,
       "thruplay": 0
     },
     {
       "name": "Segredos",
-      "impressions": 1753,
-      "reach": 1076,
-      "clicks": 26,
+      "impressions": 1632,
+      "reach": 1026,
+      "clicks": 24,
       "messages": 3,
-      "ctr": 1.48,
-      "thruplay": 74
+      "ctr": 1.47,
+      "thruplay": 67
+    },
+    {
+      "name": "[BLACK+] 04 virilha",
+      "impressions": 644,
+      "reach": 474,
+      "clicks": 7,
+      "messages": 1,
+      "ctr": 1.09,
+      "thruplay": 0
     },
     {
       "name": "[BLACK+] 03 pernas inteiras",
-      "impressions": 805,
-      "reach": 607,
-      "clicks": 5,
+      "impressions": 614,
+      "reach": 485,
+      "clicks": 4,
       "messages": 2,
-      "ctr": 0.62,
+      "ctr": 0.65,
       "thruplay": 0
     },
     {
       "name": "[BLACK+] 10 coxas",
-      "impressions": 518,
-      "reach": 362,
-      "clicks": 9,
+      "impressions": 567,
+      "reach": 390,
+      "clicks": 10,
       "messages": 2,
-      "ctr": 1.74,
-      "thruplay": 0
-    },
-    {
-      "name": "[BLACK+] 02 a partir de R$ 99,90",
-      "impressions": 492,
-      "reach": 307,
-      "clicks": 5,
-      "messages": 0,
-      "ctr": 1.02,
+      "ctr": 1.76,
       "thruplay": 0
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 42,
-      "male_pct": 57,
+      "female_pct": 44,
+      "male_pct": 55,
       "unknown_pct": 1
     },
     "age": {
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 29.89,
+    "balance_brl": 23.94,
     "balance_low": false,
     "account_disabled": false
   },

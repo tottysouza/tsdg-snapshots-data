@@ -4,63 +4,62 @@
     "account_name": "BIOMA Silvio Amaral",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-11-28T16:38:01.253Z",
-    "fetch_status": "failed",
+    "generated_at": "2026-11-29T16:43:55.288Z",
+    "fetch_status": "partial",
     "fetch_source": "github_actions",
     "notes": [
-      "current: timeout 25s",
       "previous: timeout 25s"
     ]
   },
   "period": {
     "current": {
-      "since": "2026-11-21",
-      "until": "2026-11-27",
-      "label_pt": "21 nov a 27 nov"
+      "since": "2026-11-22",
+      "until": "2026-11-28",
+      "label_pt": "22 nov a 28 nov"
     },
     "previous": {
-      "since": "2026-11-14",
-      "until": "2026-11-20"
+      "since": "2026-11-15",
+      "until": "2026-11-21"
     }
   },
   "totals": {
     "spend": {
-      "current": null,
+      "current": 594.06,
       "previous": null,
       "delta_pct": null
     },
     "impressions": {
-      "current": null,
+      "current": 19574,
       "previous": null,
       "delta_pct": null
     },
     "reach": {
-      "current": null,
+      "current": 9201,
       "previous": null,
       "delta_pct": null
     },
     "clicks": {
-      "current": null,
+      "current": 500,
       "previous": null,
       "delta_pct": null
     },
     "ctr": {
-      "current": null,
+      "current": 2.55,
       "previous": null,
       "delta_pct": null
     },
     "cpc": {
-      "current": null,
+      "current": 1.19,
       "previous": null,
       "delta_pct": null
     },
     "thruplay": {
-      "current": null,
+      "current": 478,
       "previous": null,
       "delta_pct": null
     },
     "frequency": {
-      "current": null,
+      "current": 2.13,
       "previous": null,
       "delta_pct": null
     }
@@ -68,14 +67,18 @@
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": null,
+        "current": 38,
         "previous": null,
         "delta_pct": null
       },
       "cost": {
-        "current": null,
+        "current": 15.63,
         "previous": null,
         "delta_pct": null
+      },
+      "top_creative": {
+        "name": "2026-11-12_FUNDO_FOTO_PROVA-frio_loiro-luminoso",
+        "value": 9
       }
     },
     "instagram_visits": {
@@ -88,16 +91,122 @@
         "current": null,
         "previous": null,
         "delta_pct": null
-      }
+      },
+      "top_creative": null
     },
     "site_visits": null,
     "site_purchases": null
   },
-  "top_creatives": [],
-  "demographics": null,
+  "top_creatives": [
+    {
+      "name": "2026-11-12_FUNDO_FOTO_PROVA-frio_loiro-luminoso",
+      "impressions": 5683,
+      "reach": 3704,
+      "clicks": 143,
+      "messages": 9,
+      "ctr": 2.52,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-12_FUNDO_REELS_PROVA-quente_ombros",
+      "impressions": 2898,
+      "reach": 2365,
+      "clicks": 100,
+      "messages": 6,
+      "ctr": 3.45,
+      "thruplay": 277
+    },
+    {
+      "name": "Castanho + tons",
+      "impressions": 2744,
+      "reach": 1984,
+      "clicks": 56,
+      "messages": 6,
+      "ctr": 2.04,
+      "thruplay": 51
+    },
+    {
+      "name": "2026-11-12_FUNDO_FOTO_PROVA-Cada_mulher",
+      "impressions": 2537,
+      "reach": 1641,
+      "clicks": 88,
+      "messages": 8,
+      "ctr": 3.47,
+      "thruplay": 0
+    },
+    {
+      "name": "Castanho + tons — Cópia",
+      "impressions": 2194,
+      "reach": 1402,
+      "clicks": 46,
+      "messages": 2,
+      "ctr": 2.1,
+      "thruplay": 48
+    },
+    {
+      "name": "Compilado loiros",
+      "impressions": 1449,
+      "reach": 1041,
+      "clicks": 24,
+      "messages": 5,
+      "ctr": 1.66,
+      "thruplay": 36
+    },
+    {
+      "name": "Loiros saudáveis",
+      "impressions": 598,
+      "reach": 534,
+      "clicks": 18,
+      "messages": 1,
+      "ctr": 3.01,
+      "thruplay": 50
+    },
+    {
+      "name": "2026-11-12_FUNDO_FOTO_OBJECAO-A-vontade-de-mudar",
+      "impressions": 575,
+      "reach": 402,
+      "clicks": 8,
+      "messages": 0,
+      "ctr": 1.39,
+      "thruplay": 0
+    },
+    {
+      "name": "Sem palavras",
+      "impressions": 447,
+      "reach": 369,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 1.34,
+      "thruplay": 0
+    },
+    {
+      "name": "Para quem ama",
+      "impressions": 200,
+      "reach": 162,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 3,
+      "thruplay": 6
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 93,
+      "male_pct": 7,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 9,
+      "25-34": 18,
+      "35-44": 21,
+      "45-54": 24,
+      "55-64": 17,
+      "65+": 11
+    }
+  },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": null,
+    "balance_brl": 1684.45,
     "balance_low": false,
     "account_disabled": false
   },
