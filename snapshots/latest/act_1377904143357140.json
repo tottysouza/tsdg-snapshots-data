@@ -4,79 +4,79 @@
     "account_name": "LACES Origens",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-11-29T16:44:02.532Z",
+    "generated_at": "2026-11-30T20:48:44.401Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-22",
-      "until": "2026-11-28",
-      "label_pt": "22 nov a 28 nov"
+      "since": "2026-11-23",
+      "until": "2026-11-29",
+      "label_pt": "23 nov a 29 nov"
     },
     "previous": {
-      "since": "2026-11-15",
-      "until": "2026-11-21"
+      "since": "2026-11-16",
+      "until": "2026-11-22"
     }
   },
   "totals": {
     "spend": {
-      "current": 522.91,
-      "previous": 648.68,
-      "delta_pct": -19
+      "current": 511.49,
+      "previous": 637.1,
+      "delta_pct": -20
     },
     "impressions": {
-      "current": 6275,
-      "previous": 16065,
-      "delta_pct": -61
+      "current": 6056,
+      "previous": 13227,
+      "delta_pct": -54
     },
     "reach": {
-      "current": 3006,
-      "previous": 11265,
-      "delta_pct": -73
+      "current": 2923,
+      "previous": 8907,
+      "delta_pct": -67
     },
     "clicks": {
-      "current": 182,
-      "previous": 431,
-      "delta_pct": -58
+      "current": 181,
+      "previous": 351,
+      "delta_pct": -48
     },
     "ctr": {
-      "current": 2.9,
-      "previous": 2.68,
-      "delta_pct": 8
+      "current": 2.99,
+      "previous": 2.65,
+      "delta_pct": 13
     },
     "cpc": {
-      "current": 2.87,
-      "previous": 1.51,
-      "delta_pct": 90
+      "current": 2.83,
+      "previous": 1.82,
+      "delta_pct": 55
     },
     "thruplay": {
-      "current": 292,
-      "previous": 1799,
-      "delta_pct": -84
+      "current": 289,
+      "previous": 1407,
+      "delta_pct": -79
     },
     "frequency": {
-      "current": 2.09,
-      "previous": 1.43,
-      "delta_pct": 46
+      "current": 2.07,
+      "previous": 1.49,
+      "delta_pct": 39
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 22,
-        "previous": 25,
-        "delta_pct": -12
+        "current": 19,
+        "previous": 27,
+        "delta_pct": -30
       },
       "cost": {
-        "current": 23.77,
-        "previous": 25.95,
-        "delta_pct": -8
+        "current": 26.92,
+        "previous": 23.6,
+        "delta_pct": 14
       },
       "top_creative": {
         "name": "Contei para vocês",
-        "value": 6
+        "value": 4
       }
     },
     "instagram_visits": {
@@ -98,93 +98,93 @@
   "top_creatives": [
     {
       "name": "Contei para vocês",
-      "impressions": 933,
-      "reach": 738,
+      "impressions": 991,
+      "reach": 792,
       "clicks": 30,
-      "messages": 5,
-      "ctr": 3.22,
-      "thruplay": 136
+      "messages": 4,
+      "ctr": 3.03,
+      "thruplay": 151
     },
     {
       "name": "SMH | Estático Monique",
-      "impressions": 692,
-      "reach": 475,
-      "clicks": 19,
+      "impressions": 784,
+      "reach": 518,
+      "clicks": 25,
       "messages": 2,
-      "ctr": 2.75,
+      "ctr": 3.19,
+      "thruplay": 1
+    },
+    {
+      "name": "Contei para vocês",
+      "impressions": 538,
+      "reach": 407,
+      "clicks": 28,
+      "messages": 4,
+      "ctr": 5.2,
+      "thruplay": 83
+    },
+    {
+      "name": "2026-11-18_FUNDO_CARROSSEL_OFERTA-quente_GF-diagnostico-capilar",
+      "impressions": 529,
+      "reach": 356,
+      "clicks": 15,
+      "messages": 2,
+      "ctr": 2.84,
       "thruplay": 0
     },
     {
       "name": "SMH | Carrossel 5 cards",
-      "impressions": 672,
-      "reach": 438,
-      "clicks": 10,
+      "impressions": 525,
+      "reach": 347,
+      "clicks": 7,
       "messages": 0,
-      "ctr": 1.49,
+      "ctr": 1.33,
       "thruplay": 0
     },
     {
       "name": "GF | Estático Nutrição Coco",
-      "impressions": 595,
-      "reach": 470,
-      "clicks": 21,
-      "messages": 2,
-      "ctr": 3.53,
-      "thruplay": 0
-    },
-    {
-      "name": "Contei para vocês",
-      "impressions": 584,
-      "reach": 434,
-      "clicks": 26,
-      "messages": 6,
-      "ctr": 4.45,
-      "thruplay": 80
-    },
-    {
-      "name": "2026-11-18_FUNDO_CARROSSEL_OFERTA-quente_GF-diagnostico-capilar",
-      "impressions": 519,
-      "reach": 352,
+      "impressions": 497,
+      "reach": 402,
       "clicks": 15,
-      "messages": 2,
-      "ctr": 2.89,
-      "thruplay": 0
-    },
-    {
-      "name": "GF | Estático Prioridades",
-      "impressions": 441,
-      "reach": 302,
-      "clicks": 8,
-      "messages": 3,
-      "ctr": 1.81,
-      "thruplay": 16
-    },
-    {
-      "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
-      "impressions": 404,
-      "reach": 312,
-      "clicks": 18,
-      "messages": 2,
-      "ctr": 4.46,
-      "thruplay": 22
-    },
-    {
-      "name": "GF | Carrossel 4 cards",
-      "impressions": 398,
-      "reach": 275,
-      "clicks": 12,
       "messages": 0,
       "ctr": 3.02,
       "thruplay": 0
     },
     {
-      "name": "GF | Vídeo Aminomel v2",
-      "impressions": 254,
-      "reach": 222,
-      "clicks": 4,
+      "name": "GF | Estático Prioridades",
+      "impressions": 452,
+      "reach": 309,
+      "clicks": 8,
+      "messages": 3,
+      "ctr": 1.77,
+      "thruplay": 16
+    },
+    {
+      "name": "GF | Carrossel 4 cards",
+      "impressions": 404,
+      "reach": 279,
+      "clicks": 12,
       "messages": 0,
-      "ctr": 1.57,
-      "thruplay": 15
+      "ctr": 2.97,
+      "thruplay": 0
+    },
+    {
+      "name": "GF | Estático Revitalize",
+      "impressions": 402,
+      "reach": 321,
+      "clicks": 9,
+      "messages": 2,
+      "ctr": 2.24,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
+      "impressions": 342,
+      "reach": 261,
+      "clicks": 16,
+      "messages": 2,
+      "ctr": 4.68,
+      "thruplay": 17
     }
   ],
   "demographics": {
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 23.1,
+    "balance_brl": 84.16,
     "balance_low": false,
     "account_disabled": false
   },

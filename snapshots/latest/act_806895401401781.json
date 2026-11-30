@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Bragança",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-11-29T16:44:16.476Z",
+    "generated_at": "2026-11-30T20:49:26.493Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-22",
-      "until": "2026-11-28",
-      "label_pt": "22 nov a 28 nov"
+      "since": "2026-11-23",
+      "until": "2026-11-29",
+      "label_pt": "23 nov a 29 nov"
     },
     "previous": {
-      "since": "2026-11-15",
-      "until": "2026-11-21"
+      "since": "2026-11-16",
+      "until": "2026-11-22"
     }
   },
   "totals": {
     "spend": {
-      "current": 685.33,
-      "previous": 641.36,
-      "delta_pct": 7
+      "current": 661.63,
+      "previous": 689.63,
+      "delta_pct": -4
     },
     "impressions": {
-      "current": 59506,
-      "previous": 53568,
-      "delta_pct": 11
-    },
-    "reach": {
-      "current": 32485,
-      "previous": 28380,
-      "delta_pct": 14
-    },
-    "clicks": {
-      "current": 635,
-      "previous": 589,
-      "delta_pct": 8
-    },
-    "ctr": {
-      "current": 1.07,
-      "previous": 1.1,
+      "current": 56521,
+      "previous": 58464,
       "delta_pct": -3
     },
-    "cpc": {
+    "reach": {
+      "current": 31638,
+      "previous": 30257,
+      "delta_pct": 5
+    },
+    "clicks": {
+      "current": 608,
+      "previous": 629,
+      "delta_pct": -3
+    },
+    "ctr": {
       "current": 1.08,
-      "previous": 1.09,
+      "previous": 1.08,
+      "delta_pct": 0
+    },
+    "cpc": {
+      "current": 1.09,
+      "previous": 1.1,
       "delta_pct": -1
     },
     "thruplay": {
-      "current": 1889,
-      "previous": 1914,
-      "delta_pct": -1
+      "current": 1835,
+      "previous": 1944,
+      "delta_pct": -6
     },
     "frequency": {
-      "current": 1.83,
-      "previous": 1.89,
-      "delta_pct": -3
+      "current": 1.79,
+      "previous": 1.93,
+      "delta_pct": -7
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 66,
-        "previous": 59,
-        "delta_pct": 12
+        "current": 61,
+        "previous": 69,
+        "delta_pct": -12
       },
       "cost": {
-        "current": 10.38,
-        "previous": 10.87,
-        "delta_pct": -5
+        "current": 10.85,
+        "previous": 9.99,
+        "delta_pct": 9
       },
       "top_creative": {
         "name": "[NOV] 3 sessões grátis",
-        "value": 18
+        "value": 17
       }
     },
     "instagram_visits": {
@@ -98,117 +98,115 @@
   "top_creatives": [
     {
       "name": "[NOV] 3 sessões grátis",
-      "impressions": 18766,
-      "reach": 12500,
-      "clicks": 108,
-      "messages": 18,
-      "ctr": 0.58,
-      "thruplay": 330
+      "impressions": 18288,
+      "reach": 12104,
+      "clicks": 107,
+      "messages": 17,
+      "ctr": 0.59,
+      "thruplay": 315
     },
     {
       "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
-      "impressions": 13418,
-      "reach": 9499,
-      "clicks": 56,
+      "impressions": 11728,
+      "reach": 8189,
+      "clicks": 57,
       "messages": 12,
-      "ctr": 0.42,
-      "thruplay": 212
+      "ctr": 0.49,
+      "thruplay": 184
     },
     {
       "name": "A Black da Líder",
-      "impressions": 9033,
-      "reach": 5824,
-      "clicks": 164,
+      "impressions": 6761,
+      "reach": 4586,
+      "clicks": 125,
       "messages": 0,
-      "ctr": 1.82,
-      "thruplay": 6
-    },
-    {
-      "name": "[NOV] TOPO 3 sessões",
-      "impressions": 3862,
-      "reach": 3354,
-      "clicks": 40,
-      "messages": 0,
-      "ctr": 1.04,
-      "thruplay": 1180
+      "ctr": 1.85,
+      "thruplay": 5
     },
     {
       "name": "Mudamos para te atender",
-      "impressions": 2967,
-      "reach": 2464,
-      "clicks": 61,
+      "impressions": 5406,
+      "reach": 4111,
+      "clicks": 97,
       "messages": 0,
-      "ctr": 2.06,
+      "ctr": 1.79,
       "thruplay": 0
     },
     {
-      "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
-      "impressions": 2846,
-      "reach": 1168,
-      "clicks": 65,
-      "messages": 16,
-      "ctr": 2.28,
-      "thruplay": 0
+      "name": "[NOV] TOPO 3 sessões",
+      "impressions": 3756,
+      "reach": 3237,
+      "clicks": 39,
+      "messages": 0,
+      "ctr": 1.04,
+      "thruplay": 1163
     },
     {
       "name": "AD01 | Consultor | Copy A emocional | arte oficial",
-      "impressions": 2604,
-      "reach": 1331,
-      "clicks": 50,
-      "messages": 8,
-      "ctr": 1.92,
+      "impressions": 2430,
+      "reach": 1267,
+      "clicks": 47,
+      "messages": 7,
+      "ctr": 1.93,
       "thruplay": 0
     },
     {
       "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
-      "impressions": 2320,
-      "reach": 982,
-      "clicks": 58,
+      "impressions": 2401,
+      "reach": 1016,
+      "clicks": 57,
       "messages": 8,
-      "ctr": 2.5,
+      "ctr": 2.37,
+      "thruplay": 0
+    },
+    {
+      "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
+      "impressions": 2322,
+      "reach": 942,
+      "clicks": 47,
+      "messages": 13,
+      "ctr": 2.02,
       "thruplay": 0
     },
     {
       "name": "[BLACK+] 09 meia perna",
-      "impressions": 1350,
-      "reach": 964,
-      "clicks": 11,
+      "impressions": 1679,
+      "reach": 1182,
+      "clicks": 15,
       "messages": 2,
-      "ctr": 0.81,
+      "ctr": 0.89,
       "thruplay": 0
     },
     {
       "name": "[BLACK+] 02 a partir de R$ 99,90",
-      "impressions": 541,
-      "reach": 343,
+      "impressions": 504,
+      "reach": 284,
       "clicks": 6,
       "messages": 1,
-      "ctr": 1.11,
+      "ctr": 1.19,
       "thruplay": 0
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 76,
+      "female_pct": 75,
       "male_pct": 24,
-      "unknown_pct": 0
+      "unknown_pct": 1
     },
     "age": {
       "18-24": 4,
-      "25-34": 37,
+      "25-34": 38,
       "35-44": 27,
-      "45-54": 16,
+      "45-54": 15,
       "55-64": 9,
       "65+": 8
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 235.11,
+    "balance_brl": 312.25,
     "balance_low": false,
     "account_disabled": false
   },
-  "auto_flags": [
-    "balance_low"
-  ]
+  "auto_flags": []
 }

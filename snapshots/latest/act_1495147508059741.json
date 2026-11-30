@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Caçapava",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-11-29T16:44:27.609Z",
+    "generated_at": "2026-11-30T20:49:44.102Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-22",
-      "until": "2026-11-28",
-      "label_pt": "22 nov a 28 nov"
+      "since": "2026-11-23",
+      "until": "2026-11-29",
+      "label_pt": "23 nov a 29 nov"
     },
     "previous": {
-      "since": "2026-11-15",
-      "until": "2026-11-21"
+      "since": "2026-11-16",
+      "until": "2026-11-22"
     }
   },
   "totals": {
     "spend": {
-      "current": 603.5,
-      "previous": 592.04,
-      "delta_pct": 2
+      "current": 600.02,
+      "previous": 581.59,
+      "delta_pct": 3
     },
     "impressions": {
-      "current": 50031,
-      "previous": 52803,
-      "delta_pct": -5
+      "current": 49479,
+      "previous": 54064,
+      "delta_pct": -8
     },
     "reach": {
-      "current": 28939,
-      "previous": 26247,
-      "delta_pct": 10
+      "current": 28076,
+      "previous": 28310,
+      "delta_pct": -1
     },
     "clicks": {
-      "current": 591,
-      "previous": 578,
-      "delta_pct": 2
+      "current": 545,
+      "previous": 646,
+      "delta_pct": -16
     },
     "ctr": {
-      "current": 1.18,
-      "previous": 1.09,
-      "delta_pct": 8
+      "current": 1.1,
+      "previous": 1.19,
+      "delta_pct": -8
     },
     "cpc": {
-      "current": 1.02,
-      "previous": 1.02,
-      "delta_pct": 0
+      "current": 1.1,
+      "previous": 0.9,
+      "delta_pct": 22
     },
     "thruplay": {
-      "current": 2828,
-      "previous": 2543,
-      "delta_pct": 11
+      "current": 2730,
+      "previous": 2980,
+      "delta_pct": -8
     },
     "frequency": {
-      "current": 1.73,
-      "previous": 2.01,
-      "delta_pct": -14
+      "current": 1.76,
+      "previous": 1.91,
+      "delta_pct": -8
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 16,
-        "previous": 17,
-        "delta_pct": -6
+        "current": 15,
+        "previous": 19,
+        "delta_pct": -21
       },
       "cost": {
-        "current": 37.72,
-        "previous": 34.83,
-        "delta_pct": 8
+        "current": 40,
+        "previous": 30.61,
+        "delta_pct": 31
       },
       "top_creative": {
         "name": "3 sessões 2",
-        "value": 6
+        "value": 3
       }
     },
     "instagram_visits": {
@@ -98,61 +98,70 @@
   "top_creatives": [
     {
       "name": "Chega de tabu",
-      "impressions": 10260,
-      "reach": 9327,
-      "clicks": 130,
+      "impressions": 10546,
+      "reach": 9759,
+      "clicks": 133,
       "messages": 0,
-      "ctr": 1.27,
-      "thruplay": 1728
+      "ctr": 1.26,
+      "thruplay": 1775
     },
     {
       "name": "3 sessões 2",
-      "impressions": 9790,
-      "reach": 6383,
-      "clicks": 58,
-      "messages": 6,
-      "ctr": 0.59,
-      "thruplay": 356
+      "impressions": 6804,
+      "reach": 4875,
+      "clicks": 29,
+      "messages": 3,
+      "ctr": 0.43,
+      "thruplay": 278
     },
     {
       "name": "Quanto você gasta",
-      "impressions": 4463,
-      "reach": 2976,
-      "clicks": 19,
-      "messages": 1,
-      "ctr": 0.43,
-      "thruplay": 35
-    },
-    {
-      "name": "A Black da Líder",
-      "impressions": 3326,
-      "reach": 2680,
-      "clicks": 163,
-      "messages": 0,
-      "ctr": 4.9,
-      "thruplay": 322
-    },
-    {
-      "name": "UNIDADE | A partir de R$ 99 (estático)",
-      "impressions": 3245,
-      "reach": 2341,
+      "impressions": 5967,
+      "reach": 3572,
       "clicks": 24,
-      "messages": 3,
-      "ctr": 0.74,
-      "thruplay": 0
+      "messages": 2,
+      "ctr": 0.4,
+      "thruplay": 39
     },
     {
       "name": "Liberdade nas axilas?",
-      "impressions": 2523,
-      "reach": 2144,
-      "clicks": 32,
+      "impressions": 3848,
+      "reach": 2962,
+      "clicks": 55,
       "messages": 0,
-      "ctr": 1.27,
+      "ctr": 1.43,
       "thruplay": 0
     },
     {
+      "name": "BLACK | Arte 02 a partir de R$ 99,90",
+      "impressions": 2759,
+      "reach": 1626,
+      "clicks": 18,
+      "messages": 0,
+      "ctr": 0.65,
+      "thruplay": 0
+    },
+    {
+      "name": "UNIDADE | A partir de R$ 99 (estático)",
+      "impressions": 2730,
+      "reach": 2072,
+      "clicks": 23,
+      "messages": 3,
+      "ctr": 0.84,
+      "thruplay": 0
+    },
+    {
+      "name": "A Black da Líder",
+      "impressions": 2689,
+      "reach": 2288,
+      "clicks": 117,
+      "messages": 0,
+      "ctr": 4.35,
+      "thruplay": 272
+    },
+    {
       "name": "DIRECT | A partir de R$ 99 (estático)",
-      "impressions": 2407,
+      "impressions": 2413,
       "reach": 1749,
       "clicks": 8,
       "messages": 1,
@@ -160,22 +169,13 @@
       "thruplay": 0
     },
     {
-      "name": "BLACK | Arte 02 a partir de R$ 99,90",
-      "impressions": 1621,
-      "reach": 1054,
-      "clicks": 14,
-      "messages": 0,
-      "ctr": 0.86,
-      "thruplay": 0
-    },
-    {
-      "name": "Depilar a região íntima",
+      "name": "UNIDADE | 3 sessões (estático)",
       "impressions": 1538,
-      "reach": 1422,
-      "clicks": 27,
-      "messages": 0,
-      "ctr": 1.76,
-      "thruplay": 172
+      "reach": 1041,
+      "clicks": 6,
+      "messages": 1,
+      "ctr": 0.39,
+      "thruplay": 0
     },
     {
       "name": "Fui conhecer",
@@ -189,22 +189,22 @@
   ],
   "demographics": {
     "gender": {
-      "female_pct": 60,
-      "male_pct": 40,
+      "female_pct": 57,
+      "male_pct": 43,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
       "25-34": 30,
       "35-44": 26,
-      "45-54": 17,
+      "45-54": 16,
       "55-64": 13,
       "65+": 15
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 118.72,
+    "balance_brl": 45.19,
     "balance_low": false,
     "account_disabled": false
   },

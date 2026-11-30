@@ -4,61 +4,61 @@
     "account_name": "BIOMA Yu Tin Tin",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-11-29T16:44:04.026Z",
+    "generated_at": "2026-11-30T20:48:46.231Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-22",
-      "until": "2026-11-28",
-      "label_pt": "22 nov a 28 nov"
+      "since": "2026-11-23",
+      "until": "2026-11-29",
+      "label_pt": "23 nov a 29 nov"
     },
     "previous": {
-      "since": "2026-11-15",
-      "until": "2026-11-21"
+      "since": "2026-11-16",
+      "until": "2026-11-22"
     }
   },
   "totals": {
     "spend": {
       "current": 0,
-      "previous": 234.73,
+      "previous": 177.14,
       "delta_pct": -100
     },
     "impressions": {
       "current": 0,
-      "previous": 14895,
+      "previous": 10756,
       "delta_pct": -100
     },
     "reach": {
       "current": 0,
-      "previous": 10498,
+      "previous": 7724,
       "delta_pct": -100
     },
     "clicks": {
       "current": 0,
-      "previous": 308,
+      "previous": 214,
       "delta_pct": -100
     },
     "ctr": {
       "current": null,
-      "previous": 2.07,
+      "previous": 1.99,
       "delta_pct": null
     },
     "cpc": {
       "current": 0,
-      "previous": 0.76,
+      "previous": 0.83,
       "delta_pct": -100
     },
     "thruplay": {
       "current": 0,
-      "previous": 1403,
+      "previous": 1006,
       "delta_pct": -100
     },
     "frequency": {
       "current": 0,
-      "previous": 1.42,
+      "previous": 1.39,
       "delta_pct": -100
     }
   },
@@ -71,7 +71,7 @@
       },
       "cost": {
         "current": null,
-        "previous": 23.47,
+        "previous": 17.71,
         "delta_pct": null
       },
       "top_creative": null

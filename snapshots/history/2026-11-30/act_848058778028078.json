@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_848058778028078",
+    "account_name": "BIOMA Casa Fio",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-11-30T20:47:38.414Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-11-23",
+      "until": "2026-11-29",
+      "label_pt": "23 nov a 29 nov"
+    },
+    "previous": {
+      "since": "2026-11-16",
+      "until": "2026-11-22"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 431.29,
+      "previous": 416.93,
+      "delta_pct": 3
+    },
+    "impressions": {
+      "current": 14021,
+      "previous": 17010,
+      "delta_pct": -18
+    },
+    "reach": {
+      "current": 8692,
+      "previous": 10992,
+      "delta_pct": -21
+    },
+    "clicks": {
+      "current": 560,
+      "previous": 474,
+      "delta_pct": 18
+    },
+    "ctr": {
+      "current": 3.99,
+      "previous": 2.79,
+      "delta_pct": 43
+    },
+    "cpc": {
+      "current": 0.77,
+      "previous": 0.88,
+      "delta_pct": -12
+    },
+    "thruplay": {
+      "current": 2589,
+      "previous": 2640,
+      "delta_pct": -2
+    },
+    "frequency": {
+      "current": 1.61,
+      "previous": 1.55,
+      "delta_pct": 4
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 25,
+        "previous": 24,
+        "delta_pct": 4
+      },
+      "cost": {
+        "current": 17.25,
+        "previous": 17.37,
+        "delta_pct": -1
+      },
+      "top_creative": {
+        "name": "Terra fértil — Cópia",
+        "value": 15
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Experiencias BIOMA",
+      "impressions": 3013,
+      "reach": 2725,
+      "clicks": 158,
+      "messages": 0,
+      "ctr": 5.24,
+      "thruplay": 0
+    },
+    {
+      "name": "Se você mora em Salvador",
+      "impressions": 2744,
+      "reach": 2190,
+      "clicks": 231,
+      "messages": 0,
+      "ctr": 8.42,
+      "thruplay": 512
+    },
+    {
+      "name": "Terra fértil — Cópia",
+      "impressions": 2458,
+      "reach": 1749,
+      "clicks": 74,
+      "messages": 15,
+      "ctr": 3.01,
+      "thruplay": 181
+    },
+    {
+      "name": "Todo cuidado",
+      "impressions": 2066,
+      "reach": 834,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 0.29,
+      "thruplay": 1552
+    },
+    {
+      "name": "Pacote Escova",
+      "impressions": 809,
+      "reach": 568,
+      "clicks": 25,
+      "messages": 4,
+      "ctr": 3.09,
+      "thruplay": 7
+    },
+    {
+      "name": "2026-11-18_FUNDO_CARROSSEL_OFERTA-quente_green-friday-tempinho",
+      "impressions": 792,
+      "reach": 371,
+      "clicks": 23,
+      "messages": 0,
+      "ctr": 2.9,
+      "thruplay": 0
+    },
+    {
+      "name": "Como está a saúde do seu cabelo?",
+      "impressions": 790,
+      "reach": 593,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 0.63,
+      "thruplay": 263
+    },
+    {
+      "name": "Equilibrio",
+      "impressions": 636,
+      "reach": 460,
+      "clicks": 21,
+      "messages": 5,
+      "ctr": 3.3,
+      "thruplay": 72
+    },
+    {
+      "name": "Pacote Escova",
+      "impressions": 481,
+      "reach": 300,
+      "clicks": 15,
+      "messages": 1,
+      "ctr": 3.12,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-09_FUNDO_CARROSSEL_OFERTA-morno_comunidade-scalp-330",
+      "impressions": 123,
+      "reach": 40,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 0.81,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 95,
+      "male_pct": 4,
+      "unknown_pct": 1
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 24,
+      "35-44": 24,
+      "45-54": 23,
+      "55-64": 15,
+      "65+": 13
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 36.29,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}
