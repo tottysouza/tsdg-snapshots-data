@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_1377904143357140",
+    "account_name": "LACES Origens",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-02T05:23:34.943Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-11-25",
+      "until": "2026-12-01",
+      "label_pt": "25 nov a 1 dez"
+    },
+    "previous": {
+      "since": "2026-11-18",
+      "until": "2026-11-24"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 431.18,
+      "previous": 604.33,
+      "delta_pct": -29
+    },
+    "impressions": {
+      "current": 4956,
+      "previous": 9449,
+      "delta_pct": -48
+    },
+    "reach": {
+      "current": 2708,
+      "previous": 5554,
+      "delta_pct": -51
+    },
+    "clicks": {
+      "current": 143,
+      "previous": 265,
+      "delta_pct": -46
+    },
+    "ctr": {
+      "current": 2.89,
+      "previous": 2.8,
+      "delta_pct": 3
+    },
+    "cpc": {
+      "current": 3.02,
+      "previous": 2.28,
+      "delta_pct": 32
+    },
+    "thruplay": {
+      "current": 314,
+      "previous": 730,
+      "delta_pct": -57
+    },
+    "frequency": {
+      "current": 1.83,
+      "previous": 1.7,
+      "delta_pct": 8
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 15,
+        "previous": 26,
+        "delta_pct": -42
+      },
+      "cost": {
+        "current": 28.75,
+        "previous": 23.24,
+        "delta_pct": 24
+      },
+      "top_creative": {
+        "name": "Contei para vocês",
+        "value": 5
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Contei para vocês",
+      "impressions": 1297,
+      "reach": 1063,
+      "clicks": 33,
+      "messages": 5,
+      "ctr": 2.54,
+      "thruplay": 187
+    },
+    {
+      "name": "SMH | Estático Monique",
+      "impressions": 719,
+      "reach": 438,
+      "clicks": 25,
+      "messages": 1,
+      "ctr": 3.48,
+      "thruplay": 1
+    },
+    {
+      "name": "Contei para vocês",
+      "impressions": 520,
+      "reach": 403,
+      "clicks": 25,
+      "messages": 1,
+      "ctr": 4.81,
+      "thruplay": 79
+    },
+    {
+      "name": "GF | Estático Prioridades",
+      "impressions": 429,
+      "reach": 295,
+      "clicks": 7,
+      "messages": 3,
+      "ctr": 1.63,
+      "thruplay": 16
+    },
+    {
+      "name": "GF | Estático Revitalize",
+      "impressions": 327,
+      "reach": 262,
+      "clicks": 6,
+      "messages": 2,
+      "ctr": 1.83,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
+      "impressions": 301,
+      "reach": 240,
+      "clicks": 12,
+      "messages": 2,
+      "ctr": 3.99,
+      "thruplay": 14
+    },
+    {
+      "name": "2026-11-18_FUNDO_CARROSSEL_OFERTA-quente_GF-diagnostico-capilar",
+      "impressions": 271,
+      "reach": 210,
+      "clicks": 6,
+      "messages": 1,
+      "ctr": 2.21,
+      "thruplay": 0
+    },
+    {
+      "name": "SMH | Carrossel 5 cards",
+      "impressions": 260,
+      "reach": 182,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 1.15,
+      "thruplay": 0
+    },
+    {
+      "name": "GF | Carrossel 4 cards",
+      "impressions": 209,
+      "reach": 159,
+      "clicks": 11,
+      "messages": 0,
+      "ctr": 5.26,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-03_F_CAR_OFERTA-quente_AgendaNovembro",
+      "impressions": 169,
+      "reach": 129,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 1.78,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 98,
+      "male_pct": 1,
+      "unknown_pct": 1
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 11,
+      "35-44": 21,
+      "45-54": 25,
+      "55-64": 24,
+      "65+": 19
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 178.5,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}

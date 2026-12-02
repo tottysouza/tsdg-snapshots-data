@@ -4,20 +4,20 @@
     "account_name": "BIOMA Paixão",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-11-30T20:47:39.338Z",
+    "generated_at": "2026-12-02T05:22:33.151Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-23",
-      "until": "2026-11-29",
-      "label_pt": "23 nov a 29 nov"
+      "since": "2026-11-25",
+      "until": "2026-12-01",
+      "label_pt": "25 nov a 1 dez"
     },
     "previous": {
-      "since": "2026-11-16",
-      "until": "2026-11-22"
+      "since": "2026-11-18",
+      "until": "2026-11-24"
     }
   },
   "totals": {

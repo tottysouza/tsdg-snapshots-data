@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "account_id": "act_896596526559885",
+    "account_name": "VIRGO Cases",
+    "segment": "TECH",
+    "template": "VIRGO",
+    "generated_at": "2026-12-02T05:24:04.489Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-11-25",
+      "until": "2026-12-01",
+      "label_pt": "25 nov a 1 dez"
+    },
+    "previous": {
+      "since": "2026-11-18",
+      "until": "2026-11-24"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 148.06,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "impressions": {
+      "current": 9190,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "reach": {
+      "current": 7697,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "clicks": {
+      "current": 571,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "ctr": {
+      "current": 6.21,
+      "previous": null,
+      "delta_pct": null
+    },
+    "cpc": {
+      "current": 0.26,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "thruplay": {
+      "current": 155,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "frequency": {
+      "current": 1.19,
+      "previous": 0,
+      "delta_pct": null
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 0,
+        "previous": 0,
+        "delta_pct": 0
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "Depois de alguns dias",
+        "value": 0
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_purchases": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "revenue": null,
+      "roi": null
+    }
+  },
+  "top_creatives": [
+    {
+      "name": "Depois de alguns dias",
+      "impressions": 5741,
+      "reach": 5315,
+      "clicks": 356,
+      "messages": 0,
+      "ctr": 6.2,
+      "thruplay": 2
+    },
+    {
+      "name": "Elegância que acompanha",
+      "impressions": 650,
+      "reach": 608,
+      "clicks": 35,
+      "messages": 0,
+      "ctr": 5.38,
+      "thruplay": 18
+    },
+    {
+      "name": "RMKT · Felipe Watches + cupom",
+      "impressions": 544,
+      "reach": 419,
+      "clicks": 48,
+      "messages": 0,
+      "ctr": 8.82,
+      "thruplay": 48
+    },
+    {
+      "name": "AQ · \"Cada peça\" (post IG) · out/26",
+      "impressions": 526,
+      "reach": 429,
+      "clicks": 38,
+      "messages": 0,
+      "ctr": 7.22,
+      "thruplay": 37
+    },
+    {
+      "name": "RMKT · \"Coleção merece\" 3/6/10",
+      "impressions": 489,
+      "reach": 356,
+      "clicks": 23,
+      "messages": 0,
+      "ctr": 4.7,
+      "thruplay": 17
+    },
+    {
+      "name": "AQ · \"10\" Coleção/tempo (estático campeão)",
+      "impressions": 300,
+      "reach": 247,
+      "clicks": 15,
+      "messages": 0,
+      "ctr": 5,
+      "thruplay": 7
+    },
+    {
+      "name": "Coleção merece",
+      "impressions": 260,
+      "reach": 256,
+      "clicks": 8,
+      "messages": 0,
+      "ctr": 3.08,
+      "thruplay": 2
+    },
+    {
+      "name": "RMKT · \"10\" Coleção/tempo",
+      "impressions": 195,
+      "reach": 146,
+      "clicks": 13,
+      "messages": 0,
+      "ctr": 6.67,
+      "thruplay": 11
+    },
+    {
+      "name": "TRÁFEGO · \"Ritual\" (post IG) · out/26",
+      "impressions": 191,
+      "reach": 183,
+      "clicks": 15,
+      "messages": 0,
+      "ctr": 7.85,
+      "thruplay": 0
+    },
+    {
+      "name": "AQ · \"A forma\" vídeo (post IG) v3",
+      "impressions": 154,
+      "reach": 133,
+      "clicks": 12,
+      "messages": 0,
+      "ctr": 7.79,
+      "thruplay": 9
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 49,
+      "male_pct": 51,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 37,
+      "35-44": 31,
+      "45-54": 19,
+      "55-64": 8,
+      "65+": 5
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 179.06,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "zero_conversations_current"
+  ]
+}

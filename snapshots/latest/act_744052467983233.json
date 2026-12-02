@@ -4,62 +4,62 @@
     "account_name": "BIOMA Sense",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-11-30T20:47:49.538Z",
+    "generated_at": "2026-12-02T05:22:46.042Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-23",
-      "until": "2026-11-29",
-      "label_pt": "23 nov a 29 nov"
+      "since": "2026-11-25",
+      "until": "2026-12-01",
+      "label_pt": "25 nov a 1 dez"
     },
     "previous": {
-      "since": "2026-11-16",
-      "until": "2026-11-22"
+      "since": "2026-11-18",
+      "until": "2026-11-24"
     }
   },
   "totals": {
     "spend": {
-      "current": 237.2,
-      "previous": 255.17,
-      "delta_pct": -7
+      "current": 224.54,
+      "previous": 246.42,
+      "delta_pct": -9
     },
     "impressions": {
-      "current": 7343,
-      "previous": 7970,
-      "delta_pct": -8
+      "current": 7161,
+      "previous": 7410,
+      "delta_pct": -3
     },
     "reach": {
-      "current": 4684,
-      "previous": 4964,
-      "delta_pct": -6
+      "current": 4596,
+      "previous": 4583,
+      "delta_pct": 0
     },
     "clicks": {
-      "current": 174,
-      "previous": 210,
-      "delta_pct": -17
+      "current": 168,
+      "previous": 194,
+      "delta_pct": -13
     },
     "ctr": {
-      "current": 2.37,
-      "previous": 2.63,
+      "current": 2.35,
+      "previous": 2.62,
       "delta_pct": -10
     },
     "cpc": {
-      "current": 1.36,
-      "previous": 1.22,
-      "delta_pct": 11
+      "current": 1.34,
+      "previous": 1.27,
+      "delta_pct": 6
     },
     "thruplay": {
-      "current": 534,
-      "previous": 660,
-      "delta_pct": -19
+      "current": 498,
+      "previous": 596,
+      "delta_pct": -16
     },
     "frequency": {
-      "current": 1.57,
-      "previous": 1.61,
-      "delta_pct": -2
+      "current": 1.56,
+      "previous": 1.62,
+      "delta_pct": -4
     }
   },
   "conversions": {
@@ -70,13 +70,13 @@
         "delta_pct": -7
       },
       "cost": {
-        "current": 16.94,
-        "previous": 17.01,
-        "delta_pct": 0
+        "current": 16.04,
+        "previous": 16.43,
+        "delta_pct": -2
       },
       "top_creative": {
         "name": "Desacelerar",
-        "value": 12
+        "value": 11
       }
     },
     "instagram_visits": {
@@ -98,39 +98,39 @@
   "top_creatives": [
     {
       "name": "Desacelerar",
-      "impressions": 4196,
-      "reach": 3187,
-      "clicks": 102,
+      "impressions": 4291,
+      "reach": 3264,
+      "clicks": 110,
       "messages": 0,
-      "ctr": 2.43,
-      "thruplay": 295
+      "ctr": 2.56,
+      "thruplay": 290
     },
     {
       "name": "Desacelerar",
-      "impressions": 2675,
-      "reach": 1357,
-      "clicks": 66,
-      "messages": 12,
-      "ctr": 2.47,
-      "thruplay": 203
+      "impressions": 2429,
+      "reach": 1238,
+      "clicks": 48,
+      "messages": 11,
+      "ctr": 1.98,
+      "thruplay": 168
     },
     {
       "name": "Valorizar a Beleza",
-      "impressions": 405,
-      "reach": 163,
-      "clicks": 5,
-      "messages": 2,
-      "ctr": 1.23,
-      "thruplay": 29
+      "impressions": 392,
+      "reach": 155,
+      "clicks": 7,
+      "messages": 3,
+      "ctr": 1.79,
+      "thruplay": 31
     },
     {
       "name": "Valorizar a beleza",
-      "impressions": 67,
-      "reach": 61,
-      "clicks": 1,
+      "impressions": 49,
+      "reach": 47,
+      "clicks": 3,
       "messages": 0,
-      "ctr": 1.49,
-      "thruplay": 7
+      "ctr": 6.12,
+      "thruplay": 9
     }
   ],
   "demographics": {
@@ -141,21 +141,20 @@
     },
     "age": {
       "18-24": 0,
-      "25-34": 32,
+      "25-34": 34,
       "35-44": 31,
-      "45-54": 20,
+      "45-54": 19,
       "55-64": 11,
-      "65+": 6
+      "65+": 5
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 6.04,
+    "balance_brl": 51.92,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
-    "creative_concentration_over_80",
     "balance_low"
   ]
 }
