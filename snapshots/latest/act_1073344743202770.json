@@ -4,74 +4,74 @@
     "account_name": "BIOMA Yu Tin Tin",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-02T05:23:35.153Z",
+    "generated_at": "2026-12-03T09:49:19.034Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-25",
-      "until": "2026-12-01",
-      "label_pt": "25 nov a 1 dez"
+      "since": "2026-11-26",
+      "until": "2026-12-02",
+      "label_pt": "26 nov a 2 dez"
     },
     "previous": {
-      "since": "2026-11-18",
-      "until": "2026-11-24"
+      "since": "2026-11-19",
+      "until": "2026-11-25"
     }
   },
   "totals": {
     "spend": {
       "current": 0,
-      "previous": 55.25,
-      "delta_pct": -100
+      "previous": 0,
+      "delta_pct": 0
     },
     "impressions": {
       "current": 0,
-      "previous": 3381,
-      "delta_pct": -100
+      "previous": 0,
+      "delta_pct": 0
     },
     "reach": {
       "current": 0,
-      "previous": 2767,
-      "delta_pct": -100
+      "previous": 0,
+      "delta_pct": 0
     },
     "clicks": {
       "current": 0,
-      "previous": 67,
-      "delta_pct": -100
+      "previous": 0,
+      "delta_pct": 0
     },
     "ctr": {
       "current": null,
-      "previous": 1.98,
+      "previous": null,
       "delta_pct": null
     },
     "cpc": {
       "current": 0,
-      "previous": 0.82,
-      "delta_pct": -100
+      "previous": 0,
+      "delta_pct": 0
     },
     "thruplay": {
       "current": 0,
-      "previous": 350,
-      "delta_pct": -100
+      "previous": 0,
+      "delta_pct": 0
     },
     "frequency": {
       "current": 0,
-      "previous": 1.22,
-      "delta_pct": -100
+      "previous": 0,
+      "delta_pct": 0
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
         "current": 0,
-        "previous": 5,
-        "delta_pct": -100
+        "previous": 0,
+        "delta_pct": 0
       },
       "cost": {
         "current": null,
-        "previous": 11.05,
+        "previous": null,
         "delta_pct": null
       },
       "top_creative": null
@@ -110,12 +110,11 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 0.01,
+    "balance_brl": 0,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
-    "spend_delta_over_50",
     "zero_conversations_current",
     "zero_activity_current"
   ]

@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "account_id": "act_744052467983233",
+    "account_name": "BIOMA Sense",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-03T09:48:03.933Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-11-26",
+      "until": "2026-12-02",
+      "label_pt": "26 nov a 2 dez"
+    },
+    "previous": {
+      "since": "2026-11-19",
+      "until": "2026-11-25"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 215.87,
+      "previous": 253.4,
+      "delta_pct": -15
+    },
+    "impressions": {
+      "current": 7392,
+      "previous": 7596,
+      "delta_pct": -3
+    },
+    "reach": {
+      "current": 4754,
+      "previous": 4652,
+      "delta_pct": 2
+    },
+    "clicks": {
+      "current": 172,
+      "previous": 212,
+      "delta_pct": -19
+    },
+    "ctr": {
+      "current": 2.33,
+      "previous": 2.79,
+      "delta_pct": -16
+    },
+    "cpc": {
+      "current": 1.26,
+      "previous": 1.2,
+      "delta_pct": 5
+    },
+    "thruplay": {
+      "current": 494,
+      "previous": 597,
+      "delta_pct": -17
+    },
+    "frequency": {
+      "current": 1.55,
+      "previous": 1.63,
+      "delta_pct": -5
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 12,
+        "previous": 16,
+        "delta_pct": -25
+      },
+      "cost": {
+        "current": 17.99,
+        "previous": 15.84,
+        "delta_pct": 14
+      },
+      "top_creative": {
+        "name": "Desacelerar",
+        "value": 8
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Desacelerar",
+      "impressions": 4100,
+      "reach": 3155,
+      "clicks": 102,
+      "messages": 0,
+      "ctr": 2.49,
+      "thruplay": 266
+    },
+    {
+      "name": "Desacelerar",
+      "impressions": 2481,
+      "reach": 1326,
+      "clicks": 48,
+      "messages": 8,
+      "ctr": 1.93,
+      "thruplay": 164
+    },
+    {
+      "name": "Valorizar a Beleza",
+      "impressions": 400,
+      "reach": 152,
+      "clicks": 7,
+      "messages": 3,
+      "ctr": 1.75,
+      "thruplay": 31
+    },
+    {
+      "name": "Tem lugares",
+      "impressions": 227,
+      "reach": 150,
+      "clicks": 5,
+      "messages": 1,
+      "ctr": 2.2,
+      "thruplay": 14
+    },
+    {
+      "name": "Tem lugares",
+      "impressions": 131,
+      "reach": 129,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 4.58,
+      "thruplay": 11
+    },
+    {
+      "name": "Valorizar a beleza",
+      "impressions": 53,
+      "reach": 51,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 7.55,
+      "thruplay": 8
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 95,
+      "male_pct": 5,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 33,
+      "35-44": 31,
+      "45-54": 20,
+      "55-64": 11,
+      "65+": 5
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 86.54,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}

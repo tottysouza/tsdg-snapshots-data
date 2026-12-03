@@ -4,62 +4,62 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-02T05:24:19.720Z",
+    "generated_at": "2026-12-03T09:49:45.175Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-25",
-      "until": "2026-12-01",
-      "label_pt": "25 nov a 1 dez"
+      "since": "2026-11-26",
+      "until": "2026-12-02",
+      "label_pt": "26 nov a 2 dez"
     },
     "previous": {
-      "since": "2026-11-18",
-      "until": "2026-11-24"
+      "since": "2026-11-19",
+      "until": "2026-11-25"
     }
   },
   "totals": {
     "spend": {
-      "current": 15465.07,
-      "previous": 20.97,
-      "delta_pct": 73649
+      "current": 15266.85,
+      "previous": 219.19,
+      "delta_pct": 6865
     },
     "impressions": {
-      "current": 1197987,
-      "previous": 2199,
-      "delta_pct": 54379
+      "current": 1179813,
+      "previous": 20373,
+      "delta_pct": 5691
     },
     "reach": {
-      "current": 776943,
-      "previous": 2150,
-      "delta_pct": 36037
+      "current": 771042,
+      "previous": 14323,
+      "delta_pct": 5283
     },
     "clicks": {
-      "current": 8829,
-      "previous": 19,
-      "delta_pct": 46368
+      "current": 8655,
+      "previous": 193,
+      "delta_pct": 4384
     },
     "ctr": {
-      "current": 0.74,
-      "previous": 0.86,
-      "delta_pct": -14
+      "current": 0.73,
+      "previous": 0.95,
+      "delta_pct": -23
     },
     "cpc": {
-      "current": 1.75,
-      "previous": 1.1,
-      "delta_pct": 59
+      "current": 1.76,
+      "previous": 1.14,
+      "delta_pct": 54
     },
     "thruplay": {
-      "current": 50685,
-      "previous": 380,
-      "delta_pct": 13238
+      "current": 50007,
+      "previous": 1058,
+      "delta_pct": 4627
     },
     "frequency": {
-      "current": 1.54,
-      "previous": 1.02,
-      "delta_pct": 51
+      "current": 1.53,
+      "previous": 1.42,
+      "delta_pct": 8
     }
   },
   "conversions": {
@@ -70,7 +70,7 @@
         "delta_pct": null
       },
       "cost": {
-        "current": 1718.34,
+        "current": 1696.32,
         "previous": null,
         "delta_pct": null
       },
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 2395.3,
+    "balance_brl": 0,
     "balance_low": false,
     "account_disabled": false
   },

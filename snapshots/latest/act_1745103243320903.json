@@ -4,20 +4,20 @@
     "account_name": "BIOMA Casa 631",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-02T05:22:28.059Z",
+    "generated_at": "2026-12-03T09:47:44.694Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-25",
-      "until": "2026-12-01",
-      "label_pt": "25 nov a 1 dez"
+      "since": "2026-11-26",
+      "until": "2026-12-02",
+      "label_pt": "26 nov a 2 dez"
     },
     "previous": {
-      "since": "2026-11-18",
-      "until": "2026-11-24"
+      "since": "2026-11-19",
+      "until": "2026-11-25"
     }
   },
   "totals": {
