@@ -4,45 +4,45 @@
     "account_name": "VIRGO Cases",
     "segment": "TECH",
     "template": "VIRGO",
-    "generated_at": "2026-12-03T09:49:33.793Z",
+    "generated_at": "2026-12-04T16:40:11.670Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-26",
-      "until": "2026-12-02",
-      "label_pt": "26 nov a 2 dez"
+      "since": "2026-11-27",
+      "until": "2026-12-03",
+      "label_pt": "27 nov a 3 dez"
     },
     "previous": {
-      "since": "2026-11-19",
-      "until": "2026-11-25"
+      "since": "2026-11-20",
+      "until": "2026-11-26"
     }
   },
   "totals": {
     "spend": {
-      "current": 301.57,
+      "current": 401.47,
       "previous": 0,
       "delta_pct": null
     },
     "impressions": {
-      "current": 22560,
+      "current": 30113,
       "previous": 0,
       "delta_pct": null
     },
     "reach": {
-      "current": 17826,
+      "current": 22703,
       "previous": 0,
       "delta_pct": null
     },
     "clicks": {
-      "current": 1473,
+      "current": 2010,
       "previous": 0,
       "delta_pct": null
     },
     "ctr": {
-      "current": 6.53,
+      "current": 6.67,
       "previous": null,
       "delta_pct": null
     },
@@ -52,12 +52,12 @@
       "delta_pct": null
     },
     "thruplay": {
-      "current": 291,
+      "current": 363,
       "previous": 0,
       "delta_pct": null
     },
     "frequency": {
-      "current": 1.27,
+      "current": 1.33,
       "previous": 0,
       "delta_pct": null
     }
@@ -118,30 +118,30 @@
   "top_creatives": [
     {
       "name": "Depois de alguns dias",
-      "impressions": 16829,
-      "reach": 14533,
-      "clicks": 1128,
+      "impressions": 22677,
+      "reach": 19107,
+      "clicks": 1565,
       "messages": 0,
-      "ctr": 6.7,
+      "ctr": 6.9,
       "thruplay": 2
     },
     {
       "name": "RMKT · Felipe Watches + cupom",
-      "impressions": 1803,
-      "reach": 1019,
-      "clicks": 113,
+      "impressions": 2528,
+      "reach": 1258,
+      "clicks": 167,
       "messages": 0,
-      "ctr": 6.27,
-      "thruplay": 122
+      "ctr": 6.61,
+      "thruplay": 144
     },
     {
       "name": "AQ · \"Cada peça\" (post IG) · out/26",
-      "impressions": 794,
-      "reach": 625,
-      "clicks": 60,
+      "impressions": 1585,
+      "reach": 1098,
+      "clicks": 100,
       "messages": 0,
-      "ctr": 7.56,
-      "thruplay": 61
+      "ctr": 6.31,
+      "thruplay": 108
     },
     {
       "name": "Elegância que acompanha",
@@ -151,6 +151,15 @@
       "messages": 0,
       "ctr": 5.38,
       "thruplay": 18
+    },
+    {
+      "name": "AQ · \"10\" Coleção/tempo (estático campeão)",
+      "impressions": 582,
+      "reach": 443,
+      "clicks": 22,
+      "messages": 0,
+      "ctr": 3.78,
+      "thruplay": 12
     },
     {
       "name": "RMKT · \"Coleção merece\" 3/6/10",
@@ -163,21 +172,12 @@
     },
     {
       "name": "AQ · \"A forma\" vídeo (post IG) v3",
-      "impressions": 484,
-      "reach": 402,
+      "impressions": 487,
+      "reach": 406,
       "clicks": 35,
       "messages": 0,
-      "ctr": 7.23,
+      "ctr": 7.19,
       "thruplay": 35
-    },
-    {
-      "name": "AQ · \"10\" Coleção/tempo (estático campeão)",
-      "impressions": 481,
-      "reach": 374,
-      "clicks": 21,
-      "messages": 0,
-      "ctr": 4.37,
-      "thruplay": 11
     },
     {
       "name": "Coleção merece",
@@ -189,42 +189,42 @@
       "thruplay": 3
     },
     {
+      "name": "RMKT · \"10\" Coleção/tempo",
+      "impressions": 312,
+      "reach": 209,
+      "clicks": 19,
+      "messages": 0,
+      "ctr": 6.09,
+      "thruplay": 14
+    },
+    {
       "name": "AQ · \"Coleção merece\" 3/6/10",
-      "impressions": 233,
+      "impressions": 235,
       "reach": 178,
       "clicks": 16,
       "messages": 0,
-      "ctr": 6.87,
+      "ctr": 6.81,
       "thruplay": 9
-    },
-    {
-      "name": "RMKT · \"10\" Coleção/tempo",
-      "impressions": 229,
-      "reach": 169,
-      "clicks": 14,
-      "messages": 0,
-      "ctr": 6.11,
-      "thruplay": 12
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 54,
-      "male_pct": 46,
+      "female_pct": 53,
+      "male_pct": 47,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
-      "25-34": 36,
-      "35-44": 32,
-      "45-54": 19,
+      "25-34": 35,
+      "35-44": 33,
+      "45-54": 20,
       "55-64": 8,
       "65+": 4
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 332.89,
+    "balance_brl": 426.32,
     "balance_low": false,
     "account_disabled": false
   },

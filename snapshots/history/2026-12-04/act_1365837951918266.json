@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "account_id": "act_1365837951918266",
+    "account_name": "MIMO Live Sales",
+    "segment": "TECH",
+    "template": "MIMO",
+    "generated_at": "2026-12-04T16:40:24.268Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-11-27",
+      "until": "2026-12-03",
+      "label_pt": "27 nov a 3 dez"
+    },
+    "previous": {
+      "since": "2026-11-20",
+      "until": "2026-11-26"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 11658.83,
+      "previous": 3827.21,
+      "delta_pct": 205
+    },
+    "impressions": {
+      "current": 868095,
+      "previous": 332091,
+      "delta_pct": 161
+    },
+    "reach": {
+      "current": 574113,
+      "previous": 249142,
+      "delta_pct": 130
+    },
+    "clicks": {
+      "current": 6130,
+      "previous": 2718,
+      "delta_pct": 126
+    },
+    "ctr": {
+      "current": 0.71,
+      "previous": 0.82,
+      "delta_pct": -13
+    },
+    "cpc": {
+      "current": 1.9,
+      "previous": 1.41,
+      "delta_pct": 35
+    },
+    "thruplay": {
+      "current": 34250,
+      "previous": 16815,
+      "delta_pct": 104
+    },
+    "frequency": {
+      "current": 1.51,
+      "previous": 1.33,
+      "delta_pct": 14
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 7,
+        "previous": 2,
+        "delta_pct": 250
+      },
+      "cost": {
+        "current": 1665.55,
+        "previous": 1913.61,
+        "delta_pct": -13
+      },
+      "top_creative": {
+        "name": "Anuncio @grupoortobomconquista",
+        "value": 2
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Anuncio @maitteweyr",
+      "impressions": 57206,
+      "reach": 51525,
+      "clicks": 426,
+      "messages": 1,
+      "ctr": 0.74,
+      "thruplay": 2431
+    },
+    {
+      "name": "Anuncio @grupoortobomconquista",
+      "impressions": 49252,
+      "reach": 35456,
+      "clicks": 362,
+      "messages": 2,
+      "ctr": 0.73,
+      "thruplay": 1753
+    },
+    {
+      "name": "Novo anúncio de Engajamento",
+      "impressions": 47108,
+      "reach": 44065,
+      "clicks": 325,
+      "messages": 0,
+      "ctr": 0.69,
+      "thruplay": 1523
+    },
+    {
+      "name": "Anuncio @madufontess",
+      "impressions": 44513,
+      "reach": 41318,
+      "clicks": 272,
+      "messages": 0,
+      "ctr": 0.61,
+      "thruplay": 1901
+    },
+    {
+      "name": "Anuncio  @ortobom.zonasulpoa",
+      "impressions": 42099,
+      "reach": 38317,
+      "clicks": 368,
+      "messages": 0,
+      "ctr": 0.87,
+      "thruplay": 2493
+    },
+    {
+      "name": "Anuncio @macaeortobom",
+      "impressions": 40937,
+      "reach": 27976,
+      "clicks": 274,
+      "messages": 0,
+      "ctr": 0.67,
+      "thruplay": 1702
+    },
+    {
+      "name": "Novo anúncio de Engajamento",
+      "impressions": 40884,
+      "reach": 34798,
+      "clicks": 275,
+      "messages": 0,
+      "ctr": 0.67,
+      "thruplay": 1842
+    },
+    {
+      "name": "Anuncio @ortobompetropolis",
+      "impressions": 36302,
+      "reach": 28553,
+      "clicks": 194,
+      "messages": 0,
+      "ctr": 0.53,
+      "thruplay": 1529
+    },
+    {
+      "name": "Anuncio @ortobomosoriopelotas",
+      "impressions": 33700,
+      "reach": 22065,
+      "clicks": 197,
+      "messages": 0,
+      "ctr": 0.58,
+      "thruplay": 1228
+    },
+    {
+      "name": "Anuncio @ortobompetropolis",
+      "impressions": 32953,
+      "reach": 26159,
+      "clicks": 199,
+      "messages": 0,
+      "ctr": 0.6,
+      "thruplay": 1425
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 61,
+      "male_pct": 39,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 4,
+      "25-34": 35,
+      "35-44": 25,
+      "45-54": 16,
+      "55-64": 11,
+      "65+": 9
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 0,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "balance_low"
+  ]
+}

@@ -4,79 +4,79 @@
     "account_name": "BIOMA Casa Fio",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-03T09:47:42.247Z",
+    "generated_at": "2026-12-04T16:38:37.994Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-26",
-      "until": "2026-12-02",
-      "label_pt": "26 nov a 2 dez"
+      "since": "2026-11-27",
+      "until": "2026-12-03",
+      "label_pt": "27 nov a 3 dez"
     },
     "previous": {
-      "since": "2026-11-19",
-      "until": "2026-11-25"
+      "since": "2026-11-20",
+      "until": "2026-11-26"
     }
   },
   "totals": {
     "spend": {
-      "current": 410.53,
-      "previous": 412.63,
-      "delta_pct": -1
+      "current": 415.48,
+      "previous": 403.69,
+      "delta_pct": 3
     },
     "impressions": {
-      "current": 15400,
-      "previous": 12386,
-      "delta_pct": 24
+      "current": 16148,
+      "previous": 11637,
+      "delta_pct": 39
     },
     "reach": {
-      "current": 8858,
-      "previous": 7653,
-      "delta_pct": 16
+      "current": 9123,
+      "previous": 7140,
+      "delta_pct": 28
     },
     "clicks": {
-      "current": 637,
-      "previous": 388,
-      "delta_pct": 64
+      "current": 667,
+      "previous": 385,
+      "delta_pct": 73
     },
     "ctr": {
-      "current": 4.14,
-      "previous": 3.13,
-      "delta_pct": 32
+      "current": 4.13,
+      "previous": 3.31,
+      "delta_pct": 25
     },
     "cpc": {
-      "current": 0.64,
-      "previous": 1.06,
-      "delta_pct": -40
+      "current": 0.62,
+      "previous": 1.05,
+      "delta_pct": -41
     },
     "thruplay": {
-      "current": 3147,
-      "previous": 2471,
-      "delta_pct": 27
+      "current": 3288,
+      "previous": 2422,
+      "delta_pct": 36
     },
     "frequency": {
-      "current": 1.74,
-      "previous": 1.62,
-      "delta_pct": 7
+      "current": 1.77,
+      "previous": 1.63,
+      "delta_pct": 9
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 25,
-        "previous": 22,
-        "delta_pct": 14
+        "current": 32,
+        "previous": 21,
+        "delta_pct": 52
       },
       "cost": {
-        "current": 16.42,
-        "previous": 18.76,
-        "delta_pct": -12
+        "current": 12.98,
+        "previous": 19.22,
+        "delta_pct": -32
       },
       "top_creative": {
         "name": "Terra fértil — Cópia",
-        "value": 19
+        "value": 21
       }
     },
     "instagram_visits": {
@@ -98,113 +98,113 @@
   "top_creatives": [
     {
       "name": "Se você mora em Salvador",
-      "impressions": 5141,
-      "reach": 4079,
-      "clicks": 425,
+      "impressions": 5674,
+      "reach": 4442,
+      "clicks": 453,
       "messages": 0,
-      "ctr": 8.27,
-      "thruplay": 905
+      "ctr": 7.98,
+      "thruplay": 988
     },
     {
       "name": "Terra fértil — Cópia",
-      "impressions": 4093,
-      "reach": 2670,
-      "clicks": 117,
-      "messages": 19,
-      "ctr": 2.86,
-      "thruplay": 260
+      "impressions": 4181,
+      "reach": 2762,
+      "clicks": 126,
+      "messages": 21,
+      "ctr": 3.01,
+      "thruplay": 267
     },
     {
       "name": "Todo cuidado",
-      "impressions": 2003,
-      "reach": 1021,
-      "clicks": 9,
+      "impressions": 1922,
+      "reach": 983,
+      "clicks": 7,
       "messages": 0,
-      "ctr": 0.45,
-      "thruplay": 1256
+      "ctr": 0.36,
+      "thruplay": 1220
     },
     {
       "name": "Como está a saúde do seu cabelo?",
-      "impressions": 1471,
+      "impressions": 1540,
       "reach": 920,
-      "clicks": 6,
+      "clicks": 7,
       "messages": 0,
-      "ctr": 0.41,
-      "thruplay": 657
+      "ctr": 0.45,
+      "thruplay": 754
     },
     {
       "name": "Pacote Escova",
-      "impressions": 825,
-      "reach": 449,
-      "clicks": 20,
-      "messages": 3,
-      "ctr": 2.42,
-      "thruplay": 2
+      "impressions": 1328,
+      "reach": 689,
+      "clicks": 38,
+      "messages": 5,
+      "ctr": 2.86,
+      "thruplay": 4
     },
     {
       "name": "Pacote Escova",
-      "impressions": 518,
+      "impressions": 513,
       "reach": 310,
-      "clicks": 12,
+      "clicks": 10,
       "messages": 1,
-      "ctr": 2.32,
+      "ctr": 1.95,
       "thruplay": 2
     },
     {
       "name": "Equilibrio",
-      "impressions": 517,
-      "reach": 379,
-      "clicks": 7,
-      "messages": 2,
-      "ctr": 1.35,
-      "thruplay": 63
+      "impressions": 425,
+      "reach": 307,
+      "clicks": 8,
+      "messages": 3,
+      "ctr": 1.88,
+      "thruplay": 53
     },
     {
       "name": "2026-11-18_FUNDO_CARROSSEL_OFERTA-quente_green-friday-tempinho",
-      "impressions": 405,
-      "reach": 207,
-      "clicks": 11,
+      "impressions": 273,
+      "reach": 159,
+      "clicks": 6,
       "messages": 0,
-      "ctr": 2.72,
-      "thruplay": 0
-    },
-    {
-      "name": "Experiencias BIOMA",
-      "impressions": 233,
-      "reach": 222,
-      "clicks": 27,
-      "messages": 0,
-      "ctr": 11.59,
+      "ctr": 2.2,
       "thruplay": 0
     },
     {
       "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
-      "impressions": 101,
-      "reach": 77,
-      "clicks": 2,
+      "impressions": 193,
+      "reach": 139,
+      "clicks": 4,
+      "messages": 2,
+      "ctr": 2.07,
+      "thruplay": 0
+    },
+    {
+      "name": "Experiencias BIOMA",
+      "impressions": 52,
+      "reach": 51,
+      "clicks": 7,
       "messages": 0,
-      "ctr": 1.98,
+      "ctr": 13.46,
       "thruplay": 0
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 96,
-      "male_pct": 3,
+      "female_pct": 97,
+      "male_pct": 2,
       "unknown_pct": 1
     },
     "age": {
       "18-24": 0,
-      "25-34": 22,
-      "35-44": 24,
+      "25-34": 23,
+      "35-44": 25,
       "45-54": 23,
-      "55-64": 15,
-      "65+": 13
+      "55-64": 14,
+      "65+": 12
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 209.2,
+    "balance_brl": 280.57,
     "balance_low": false,
     "account_disabled": false
   },
