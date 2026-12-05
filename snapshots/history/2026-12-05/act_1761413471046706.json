@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "account_id": "act_1761413471046706",
+    "account_name": "BIOMA Uberaba",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-05T16:47:35.600Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-11-28",
+      "until": "2026-12-04",
+      "label_pt": "28 nov a 4 dez"
+    },
+    "previous": {
+      "since": "2026-11-21",
+      "until": "2026-11-27"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 483.35,
+      "previous": 16.06,
+      "delta_pct": 2910
+    },
+    "impressions": {
+      "current": 30509,
+      "previous": 1255,
+      "delta_pct": 2331
+    },
+    "reach": {
+      "current": 19796,
+      "previous": 1168,
+      "delta_pct": 1595
+    },
+    "clicks": {
+      "current": 662,
+      "previous": 19,
+      "delta_pct": 3384
+    },
+    "ctr": {
+      "current": 2.17,
+      "previous": 1.51,
+      "delta_pct": 44
+    },
+    "cpc": {
+      "current": 0.73,
+      "previous": 0.85,
+      "delta_pct": -14
+    },
+    "thruplay": {
+      "current": 3655,
+      "previous": 172,
+      "delta_pct": 2025
+    },
+    "frequency": {
+      "current": 1.54,
+      "previous": 1.07,
+      "delta_pct": 44
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 39,
+        "previous": 5,
+        "delta_pct": 680
+      },
+      "cost": {
+        "current": 12.39,
+        "previous": 3.21,
+        "delta_pct": 286
+      },
+      "top_creative": {
+        "name": "HERA_Rozana",
+        "value": 15
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Tem cuidados",
+      "impressions": 9718,
+      "reach": 7673,
+      "clicks": 50,
+      "messages": 0,
+      "ctr": 0.51,
+      "thruplay": 2051
+    },
+    {
+      "name": "TRANSF_Transf Completa+HERA",
+      "impressions": 6127,
+      "reach": 3259,
+      "clicks": 128,
+      "messages": 10,
+      "ctr": 2.09,
+      "thruplay": 338
+    },
+    {
+      "name": "HERA_Rozana",
+      "impressions": 4155,
+      "reach": 3190,
+      "clicks": 100,
+      "messages": 15,
+      "ctr": 2.41,
+      "thruplay": 386
+    },
+    {
+      "name": "Você sabia que em Uberaba",
+      "impressions": 2998,
+      "reach": 2360,
+      "clicks": 114,
+      "messages": 2,
+      "ctr": 3.8,
+      "thruplay": 221
+    },
+    {
+      "name": "Autoconhecimento",
+      "impressions": 2821,
+      "reach": 2280,
+      "clicks": 126,
+      "messages": 2,
+      "ctr": 4.47,
+      "thruplay": 184
+    },
+    {
+      "name": "TRANSF_Color Vegetal",
+      "impressions": 1873,
+      "reach": 1331,
+      "clicks": 39,
+      "messages": 5,
+      "ctr": 2.08,
+      "thruplay": 184
+    },
+    {
+      "name": "Seja bem-vindo",
+      "impressions": 1307,
+      "reach": 1207,
+      "clicks": 76,
+      "messages": 1,
+      "ctr": 5.81,
+      "thruplay": 177
+    },
+    {
+      "name": "QUENTE_Um convite",
+      "impressions": 669,
+      "reach": 349,
+      "clicks": 12,
+      "messages": 0,
+      "ctr": 1.79,
+      "thruplay": 40
+    },
+    {
+      "name": "TERAPIAS_Escova terapêutica",
+      "impressions": 508,
+      "reach": 379,
+      "clicks": 10,
+      "messages": 4,
+      "ctr": 1.97,
+      "thruplay": 46
+    },
+    {
+      "name": "Quando pessoas",
+      "impressions": 170,
+      "reach": 156,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 1.76,
+      "thruplay": 16
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 100,
+      "male_pct": 0,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 2,
+      "25-34": 29,
+      "35-44": 25,
+      "45-54": 20,
+      "55-64": 14,
+      "65+": 10
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 19.57,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "balance_low"
+  ]
+}

@@ -4,75 +4,75 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-04T16:40:24.268Z",
+    "generated_at": "2026-12-05T16:49:08.052Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-27",
-      "until": "2026-12-03",
-      "label_pt": "27 nov a 3 dez"
+      "since": "2026-11-28",
+      "until": "2026-12-04",
+      "label_pt": "28 nov a 4 dez"
     },
     "previous": {
-      "since": "2026-11-20",
-      "until": "2026-11-26"
+      "since": "2026-11-21",
+      "until": "2026-11-27"
     }
   },
   "totals": {
     "spend": {
-      "current": 11658.83,
-      "previous": 3827.21,
-      "delta_pct": 205
+      "current": 5896.68,
+      "previous": 9589.36,
+      "delta_pct": -39
     },
     "impressions": {
-      "current": 868095,
-      "previous": 332091,
-      "delta_pct": 161
+      "current": 508885,
+      "previous": 691301,
+      "delta_pct": -26
     },
     "reach": {
-      "current": 574113,
-      "previous": 249142,
-      "delta_pct": 130
+      "current": 344610,
+      "previous": 485451,
+      "delta_pct": -29
     },
     "clicks": {
-      "current": 6130,
-      "previous": 2718,
-      "delta_pct": 126
+      "current": 3363,
+      "previous": 5485,
+      "delta_pct": -39
     },
     "ctr": {
-      "current": 0.71,
-      "previous": 0.82,
-      "delta_pct": -13
+      "current": 0.66,
+      "previous": 0.79,
+      "delta_pct": -16
     },
     "cpc": {
-      "current": 1.9,
-      "previous": 1.41,
-      "delta_pct": 35
+      "current": 1.75,
+      "previous": 1.75,
+      "delta_pct": 0
     },
     "thruplay": {
-      "current": 34250,
-      "previous": 16815,
-      "delta_pct": 104
+      "current": 19310,
+      "previous": 31755,
+      "delta_pct": -39
     },
     "frequency": {
-      "current": 1.51,
-      "previous": 1.33,
-      "delta_pct": 14
+      "current": 1.48,
+      "previous": 1.42,
+      "delta_pct": 4
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 7,
-        "previous": 2,
-        "delta_pct": 250
+        "current": 5,
+        "previous": 4,
+        "delta_pct": 25
       },
       "cost": {
-        "current": 1665.55,
-        "previous": 1913.61,
-        "delta_pct": -13
+        "current": 1179.34,
+        "previous": 2397.34,
+        "delta_pct": -51
       },
       "top_creative": {
         "name": "Anuncio @grupoortobomconquista",
@@ -133,15 +133,6 @@
       "thruplay": 1901
     },
     {
-      "name": "Anuncio  @ortobom.zonasulpoa",
-      "impressions": 42099,
-      "reach": 38317,
-      "clicks": 368,
-      "messages": 0,
-      "ctr": 0.87,
-      "thruplay": 2493
-    },
-    {
       "name": "Anuncio @macaeortobom",
       "impressions": 40937,
       "reach": 27976,
@@ -178,28 +169,37 @@
       "thruplay": 1228
     },
     {
-      "name": "Anuncio @ortobompetropolis",
-      "impressions": 32953,
-      "reach": 26159,
-      "clicks": 199,
+      "name": "Anuncio @ortobom_alphaville",
+      "impressions": 29822,
+      "reach": 25861,
+      "clicks": 167,
       "messages": 0,
-      "ctr": 0.6,
-      "thruplay": 1425
+      "ctr": 0.56,
+      "thruplay": 1367
+    },
+    {
+      "name": "Anuncio @ortobom.domjoaquim",
+      "impressions": 29585,
+      "reach": 21642,
+      "clicks": 194,
+      "messages": 0,
+      "ctr": 0.66,
+      "thruplay": 1231
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 61,
-      "male_pct": 39,
+      "female_pct": 60,
+      "male_pct": 40,
       "unknown_pct": 0
     },
     "age": {
-      "18-24": 4,
-      "25-34": 35,
+      "18-24": 6,
+      "25-34": 36,
       "35-44": 25,
-      "45-54": 16,
-      "55-64": 11,
-      "65+": 9
+      "45-54": 15,
+      "55-64": 10,
+      "65+": 7
     }
   },
   "campaigns_active": [],
@@ -209,7 +209,6 @@
     "account_disabled": false
   },
   "auto_flags": [
-    "spend_delta_over_50",
     "balance_low"
   ]
 }

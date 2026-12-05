@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_431873056620839",
+    "account_name": "Espaçolaser Campolim",
+    "segment": "LASER",
+    "template": "LASER",
+    "generated_at": "2026-12-05T16:49:02.954Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-11-28",
+      "until": "2026-12-04",
+      "label_pt": "28 nov a 4 dez"
+    },
+    "previous": {
+      "since": "2026-11-21",
+      "until": "2026-11-27"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 465.71,
+      "previous": 576.94,
+      "delta_pct": -19
+    },
+    "impressions": {
+      "current": 39532,
+      "previous": 37987,
+      "delta_pct": 4
+    },
+    "reach": {
+      "current": 28817,
+      "previous": 26660,
+      "delta_pct": 8
+    },
+    "clicks": {
+      "current": 659,
+      "previous": 830,
+      "delta_pct": -21
+    },
+    "ctr": {
+      "current": 1.67,
+      "previous": 2.18,
+      "delta_pct": -23
+    },
+    "cpc": {
+      "current": 0.71,
+      "previous": 0.7,
+      "delta_pct": 1
+    },
+    "thruplay": {
+      "current": 2730,
+      "previous": 2714,
+      "delta_pct": 1
+    },
+    "frequency": {
+      "current": 1.37,
+      "previous": 1.42,
+      "delta_pct": -4
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 31,
+        "previous": 48,
+        "delta_pct": -35
+      },
+      "cost": {
+        "current": 15.02,
+        "previous": 12.02,
+        "delta_pct": 25
+      },
+      "top_creative": {
+        "name": "Resgate",
+        "value": 15
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Resgate",
+      "impressions": 9866,
+      "reach": 6689,
+      "clicks": 63,
+      "messages": 15,
+      "ctr": 0.64,
+      "thruplay": 222
+    },
+    {
+      "name": "De perto",
+      "impressions": 9044,
+      "reach": 8311,
+      "clicks": 18,
+      "messages": 0,
+      "ctr": 0.2,
+      "thruplay": 1644
+    },
+    {
+      "name": "A sua pele merece",
+      "impressions": 8307,
+      "reach": 6941,
+      "clicks": 462,
+      "messages": 0,
+      "ctr": 5.56,
+      "thruplay": 471
+    },
+    {
+      "name": "Resgate — Cópia FEM",
+      "impressions": 7981,
+      "reach": 6139,
+      "clicks": 52,
+      "messages": 10,
+      "ctr": 0.65,
+      "thruplay": 140
+    },
+    {
+      "name": "Pena que nao e meu caso",
+      "impressions": 2388,
+      "reach": 1966,
+      "clicks": 35,
+      "messages": 3,
+      "ctr": 1.47,
+      "thruplay": 173
+    },
+    {
+      "name": "Segredos",
+      "impressions": 563,
+      "reach": 333,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 0.89,
+      "thruplay": 18
+    },
+    {
+      "name": "[BLACK+] 04 virilha",
+      "impressions": 408,
+      "reach": 314,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 0.74,
+      "thruplay": 0
+    },
+    {
+      "name": "[BLACK+] 10 coxas",
+      "impressions": 250,
+      "reach": 150,
+      "clicks": 8,
+      "messages": 0,
+      "ctr": 3.2,
+      "thruplay": 0
+    },
+    {
+      "name": "Eu deixando",
+      "impressions": 180,
+      "reach": 173,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 30
+    },
+    {
+      "name": "85%OFF",
+      "impressions": 136,
+      "reach": 87,
+      "clicks": 6,
+      "messages": 2,
+      "ctr": 4.41,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 47,
+      "male_pct": 53,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 36,
+      "35-44": 29,
+      "45-54": 18,
+      "55-64": 10,
+      "65+": 8
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 32.54,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}

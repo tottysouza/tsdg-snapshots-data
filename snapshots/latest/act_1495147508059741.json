@@ -4,75 +4,75 @@
     "account_name": "Espaçolaser Caçapava",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-04T16:40:15.330Z",
+    "generated_at": "2026-12-05T16:49:02.398Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-27",
-      "until": "2026-12-03",
-      "label_pt": "27 nov a 3 dez"
+      "since": "2026-11-28",
+      "until": "2026-12-04",
+      "label_pt": "28 nov a 4 dez"
     },
     "previous": {
-      "since": "2026-11-20",
-      "until": "2026-11-26"
+      "since": "2026-11-21",
+      "until": "2026-11-27"
     }
   },
   "totals": {
     "spend": {
-      "current": 350.77,
-      "previous": 602.29,
-      "delta_pct": -42
+      "current": 270.41,
+      "previous": 597.69,
+      "delta_pct": -55
     },
     "impressions": {
-      "current": 29398,
-      "previous": 53584,
-      "delta_pct": -45
+      "current": 23654,
+      "previous": 50917,
+      "delta_pct": -54
     },
     "reach": {
-      "current": 18164,
-      "previous": 30802,
-      "delta_pct": -41
+      "current": 15815,
+      "previous": 29304,
+      "delta_pct": -46
     },
     "clicks": {
-      "current": 320,
-      "previous": 636,
-      "delta_pct": -50
+      "current": 254,
+      "previous": 599,
+      "delta_pct": -58
     },
     "ctr": {
-      "current": 1.09,
-      "previous": 1.19,
-      "delta_pct": -8
+      "current": 1.07,
+      "previous": 1.18,
+      "delta_pct": -9
     },
     "cpc": {
-      "current": 1.1,
-      "previous": 0.95,
-      "delta_pct": 16
+      "current": 1.06,
+      "previous": 1,
+      "delta_pct": 6
     },
     "thruplay": {
-      "current": 1537,
-      "previous": 3116,
-      "delta_pct": -51
+      "current": 1233,
+      "previous": 2919,
+      "delta_pct": -58
     },
     "frequency": {
-      "current": 1.62,
+      "current": 1.5,
       "previous": 1.74,
-      "delta_pct": -7
+      "delta_pct": -14
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
         "current": 10,
-        "previous": 20,
-        "delta_pct": -50
+        "previous": 17,
+        "delta_pct": -41
       },
       "cost": {
-        "current": 35.08,
-        "previous": 30.11,
-        "delta_pct": 17
+        "current": 27.04,
+        "previous": 35.16,
+        "delta_pct": -23
       },
       "top_creative": {
         "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
@@ -98,21 +98,12 @@
   "top_creatives": [
     {
       "name": "Chega de tabu",
-      "impressions": 5788,
-      "reach": 5508,
-      "clicks": 64,
+      "impressions": 4679,
+      "reach": 4565,
+      "clicks": 55,
       "messages": 0,
-      "ctr": 1.11,
-      "thruplay": 1015
-    },
-    {
-      "name": "Quanto você gasta",
-      "impressions": 5450,
-      "reach": 3346,
-      "clicks": 23,
-      "messages": 2,
-      "ctr": 0.42,
-      "thruplay": 28
+      "ctr": 1.18,
+      "thruplay": 814
     },
     {
       "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
@@ -133,31 +124,22 @@
       "thruplay": 0
     },
     {
+      "name": "Quanto você gasta",
+      "impressions": 3533,
+      "reach": 2416,
+      "clicks": 15,
+      "messages": 2,
+      "ctr": 0.42,
+      "thruplay": 16
+    },
+    {
       "name": "BLACK | Arte 02 a partir de R$ 99,90",
-      "impressions": 2761,
-      "reach": 1619,
-      "clicks": 21,
+      "impressions": 1987,
+      "reach": 1297,
+      "clicks": 12,
       "messages": 0,
-      "ctr": 0.76,
+      "ctr": 0.6,
       "thruplay": 0
-    },
-    {
-      "name": "UNIDADE | 3 sessões (estático)",
-      "impressions": 1555,
-      "reach": 1049,
-      "clicks": 6,
-      "messages": 1,
-      "ctr": 0.39,
-      "thruplay": 0
-    },
-    {
-      "name": "A Black da Líder",
-      "impressions": 1504,
-      "reach": 1364,
-      "clicks": 62,
-      "messages": 0,
-      "ctr": 4.12,
-      "thruplay": 134
     },
     {
       "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
@@ -169,6 +151,15 @@
       "thruplay": 18
     },
     {
+      "name": "A Black da Líder",
+      "impressions": 1061,
+      "reach": 980,
+      "clicks": 41,
+      "messages": 0,
+      "ctr": 3.86,
+      "thruplay": 89
+    },
+    {
       "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
       "impressions": 987,
       "reach": 733,
@@ -178,26 +169,35 @@
       "thruplay": 22
     },
     {
+      "name": "UNIDADE | 3 sessões (estático)",
+      "impressions": 841,
+      "reach": 638,
+      "clicks": 2,
+      "messages": 1,
+      "ctr": 0.24,
+      "thruplay": 0
+    },
+    {
       "name": "2026-11-26_F_REEL_OFERTA-3sessoes_Reel 3 sessões grátis (21-11)",
-      "impressions": 645,
-      "reach": 474,
-      "clicks": 4,
+      "impressions": 509,
+      "reach": 373,
+      "clicks": 3,
       "messages": 0,
-      "ctr": 0.62,
-      "thruplay": 34
+      "ctr": 0.59,
+      "thruplay": 27
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 57,
-      "male_pct": 43,
+      "female_pct": 56,
+      "male_pct": 44,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
       "25-34": 31,
-      "35-44": 26,
-      "45-54": 16,
+      "35-44": 25,
+      "45-54": 17,
       "55-64": 13,
       "65+": 14
     }
@@ -209,6 +209,6 @@
     "account_disabled": false
   },
   "auto_flags": [
-    "balance_low"
+    "spend_delta_over_50"
   ]
 }
