@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_919673088419931",
+    "account_name": "BIOMA Silvio Amaral",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-06T16:48:31.681Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-11-29",
+      "until": "2026-12-05",
+      "label_pt": "29 nov a 5 dez"
+    },
+    "previous": {
+      "since": "2026-11-22",
+      "until": "2026-11-28"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 667.31,
+      "previous": 594.07,
+      "delta_pct": 12
+    },
+    "impressions": {
+      "current": 25661,
+      "previous": 19575,
+      "delta_pct": 31
+    },
+    "reach": {
+      "current": 14093,
+      "previous": 9201,
+      "delta_pct": 53
+    },
+    "clicks": {
+      "current": 633,
+      "previous": 500,
+      "delta_pct": 27
+    },
+    "ctr": {
+      "current": 2.47,
+      "previous": 2.55,
+      "delta_pct": -3
+    },
+    "cpc": {
+      "current": 1.05,
+      "previous": 1.19,
+      "delta_pct": -12
+    },
+    "thruplay": {
+      "current": 703,
+      "previous": 478,
+      "delta_pct": 47
+    },
+    "frequency": {
+      "current": 1.82,
+      "previous": 2.13,
+      "delta_pct": -15
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 32,
+        "previous": 38,
+        "delta_pct": -16
+      },
+      "cost": {
+        "current": 20.85,
+        "previous": 15.63,
+        "delta_pct": 33
+      },
+      "top_creative": {
+        "name": "Castanho + tons",
+        "value": 10
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Castanho + tons",
+      "impressions": 8981,
+      "reach": 5693,
+      "clicks": 161,
+      "messages": 10,
+      "ctr": 1.79,
+      "thruplay": 156
+    },
+    {
+      "name": "2026-11-12_FUNDO_REELS_PROVA-quente_ombros",
+      "impressions": 3961,
+      "reach": 3187,
+      "clicks": 142,
+      "messages": 7,
+      "ctr": 3.58,
+      "thruplay": 339
+    },
+    {
+      "name": "Compilado loiros",
+      "impressions": 2248,
+      "reach": 1606,
+      "clicks": 25,
+      "messages": 0,
+      "ctr": 1.11,
+      "thruplay": 51
+    },
+    {
+      "name": "2026-11-12_FUNDO_FOTO_PROVA-frio_loiro-luminoso",
+      "impressions": 1837,
+      "reach": 1284,
+      "clicks": 44,
+      "messages": 4,
+      "ctr": 2.4,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-12_FUNDO_FOTO_PROVA-Cada_mulher",
+      "impressions": 1379,
+      "reach": 1056,
+      "clicks": 51,
+      "messages": 0,
+      "ctr": 3.7,
+      "thruplay": 0
+    },
+    {
+      "name": "Castanho + tons — Cópia",
+      "impressions": 1206,
+      "reach": 867,
+      "clicks": 41,
+      "messages": 5,
+      "ctr": 3.4,
+      "thruplay": 32
+    },
+    {
+      "name": "Comprimento",
+      "impressions": 1156,
+      "reach": 1103,
+      "clicks": 64,
+      "messages": 0,
+      "ctr": 5.54,
+      "thruplay": 108
+    },
+    {
+      "name": "MP | NUTRIÇÃO DETOX B · Começa na raiz",
+      "impressions": 980,
+      "reach": 773,
+      "clicks": 9,
+      "messages": 0,
+      "ctr": 0.92,
+      "thruplay": 1
+    },
+    {
+      "name": "MP | REDUTORES A · Menos volume, mais leveza",
+      "impressions": 750,
+      "reach": 608,
+      "clicks": 30,
+      "messages": 1,
+      "ctr": 4,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-12_FUNDO_FOTO_PROVA-quente_loiro-luminoso",
+      "impressions": 614,
+      "reach": 409,
+      "clicks": 25,
+      "messages": 1,
+      "ctr": 4.07,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 98,
+      "male_pct": 2,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 12,
+      "25-34": 24,
+      "35-44": 22,
+      "45-54": 21,
+      "55-64": 14,
+      "65+": 7
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 2360.67,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

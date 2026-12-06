@@ -4,47 +4,47 @@
     "account_name": "MORINGA Hair",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-05T16:48:50.245Z",
+    "generated_at": "2026-12-06T16:48:53.137Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-28",
-      "until": "2026-12-04",
-      "label_pt": "28 nov a 4 dez"
+      "since": "2026-11-29",
+      "until": "2026-12-05",
+      "label_pt": "29 nov a 5 dez"
     },
     "previous": {
-      "since": "2026-11-21",
-      "until": "2026-11-27"
+      "since": "2026-11-22",
+      "until": "2026-11-28"
     }
   },
   "totals": {
     "spend": {
-      "current": 330.29,
-      "previous": 388.93,
-      "delta_pct": -15
+      "current": 307.9,
+      "previous": 416.18,
+      "delta_pct": -26
     },
     "impressions": {
-      "current": 16054,
-      "previous": 16990,
-      "delta_pct": -6
+      "current": 15424,
+      "previous": 17884,
+      "delta_pct": -14
     },
     "reach": {
-      "current": 9086,
-      "previous": 9291,
-      "delta_pct": -2
+      "current": 8844,
+      "previous": 9592,
+      "delta_pct": -8
     },
     "clicks": {
-      "current": 787,
-      "previous": 797,
-      "delta_pct": -1
+      "current": 726,
+      "previous": 858,
+      "delta_pct": -15
     },
     "ctr": {
-      "current": 4.9,
-      "previous": 4.69,
-      "delta_pct": 4
+      "current": 4.71,
+      "previous": 4.8,
+      "delta_pct": -2
     },
     "cpc": {
       "current": 0.42,
@@ -52,31 +52,31 @@
       "delta_pct": -14
     },
     "thruplay": {
-      "current": 1438,
-      "previous": 1714,
-      "delta_pct": -16
+      "current": 1314,
+      "previous": 1835,
+      "delta_pct": -28
     },
     "frequency": {
-      "current": 1.77,
-      "previous": 1.83,
-      "delta_pct": -3
+      "current": 1.74,
+      "previous": 1.86,
+      "delta_pct": -6
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 49,
-        "previous": 79,
-        "delta_pct": -38
+        "current": 41,
+        "previous": 91,
+        "delta_pct": -55
       },
       "cost": {
-        "current": 6.74,
-        "previous": 4.92,
-        "delta_pct": 37
+        "current": 7.51,
+        "previous": 4.57,
+        "delta_pct": 64
       },
       "top_creative": {
-        "name": "Últimos dias BLACK",
-        "value": 23
+        "name": "FUNDO_Ha-cabelos",
+        "value": 22
       }
     },
     "instagram_visits": {
@@ -97,40 +97,40 @@
   },
   "top_creatives": [
     {
-      "name": "Últimos dias BLACK",
-      "impressions": 4628,
-      "reach": 3378,
-      "clicks": 212,
-      "messages": 23,
-      "ctr": 4.58,
-      "thruplay": 484
-    },
-    {
       "name": "FUNDO_Ha-cabelos",
-      "impressions": 2867,
-      "reach": 1675,
-      "clicks": 129,
-      "messages": 19,
-      "ctr": 4.5,
-      "thruplay": 199
+      "impressions": 3799,
+      "reach": 2206,
+      "clicks": 154,
+      "messages": 22,
+      "ctr": 4.05,
+      "thruplay": 260
     },
     {
-      "name": "MEIO_LJa-aproveitou-Black",
-      "impressions": 2867,
-      "reach": 2410,
-      "clicks": 182,
-      "messages": 1,
-      "ctr": 6.35,
-      "thruplay": 262
+      "name": "Últimos dias BLACK",
+      "impressions": 3644,
+      "reach": 2846,
+      "clicks": 162,
+      "messages": 12,
+      "ctr": 4.45,
+      "thruplay": 381
     },
     {
       "name": "Lumière Point",
-      "impressions": 2148,
-      "reach": 1845,
-      "clicks": 117,
+      "impressions": 2600,
+      "reach": 2168,
+      "clicks": 142,
       "messages": 0,
-      "ctr": 5.45,
-      "thruplay": 144
+      "ctr": 5.46,
+      "thruplay": 171
+    },
+    {
+      "name": "MEIO_LJa-aproveitou-Black",
+      "impressions": 2067,
+      "reach": 1818,
+      "clicks": 135,
+      "messages": 1,
+      "ctr": 6.53,
+      "thruplay": 191
     },
     {
       "name": "Stories extensão Black",
@@ -142,49 +142,49 @@
       "thruplay": 114
     },
     {
-      "name": "Última chance BLACK",
-      "impressions": 812,
-      "reach": 583,
-      "clicks": 20,
-      "messages": 2,
-      "ctr": 2.46,
-      "thruplay": 79
+      "name": "Naturalíssima",
+      "impressions": 518,
+      "reach": 401,
+      "clicks": 19,
+      "messages": 0,
+      "ctr": 3.67,
+      "thruplay": 46
     },
     {
       "name": "Black Moringa 2026",
-      "impressions": 715,
-      "reach": 645,
-      "clicks": 36,
+      "impressions": 419,
+      "reach": 381,
+      "clicks": 19,
       "messages": 0,
-      "ctr": 5.03,
-      "thruplay": 77
-    },
-    {
-      "name": "Naturalíssima",
-      "impressions": 395,
-      "reach": 309,
-      "clicks": 14,
-      "messages": 0,
-      "ctr": 3.54,
-      "thruplay": 34
+      "ctr": 4.53,
+      "thruplay": 43
     },
     {
       "name": "2026-11-17_FUNDO_REELS_PROVA-SOCIAL-produto_Lumiere-Karynne",
       "impressions": 324,
       "reach": 243,
       "clicks": 15,
-      "messages": 4,
+      "messages": 3,
       "ctr": 4.63,
       "thruplay": 21
     },
     {
-      "name": "Lumière Point",
-      "impressions": 205,
-      "reach": 112,
-      "clicks": 8,
-      "messages": 0,
-      "ctr": 3.9,
-      "thruplay": 18
+      "name": "Última chance BLACK",
+      "impressions": 313,
+      "reach": 241,
+      "clicks": 6,
+      "messages": 1,
+      "ctr": 1.92,
+      "thruplay": 26
+    },
+    {
+      "name": "2026-12-03_FUNDO_REELS_SAZONAL-consc_Natal-Lumiere",
+      "impressions": 260,
+      "reach": 135,
+      "clicks": 6,
+      "messages": 1,
+      "ctr": 2.31,
+      "thruplay": 7
     }
   ],
   "demographics": {
@@ -195,16 +195,16 @@
     },
     "age": {
       "18-24": 0,
-      "25-34": 9,
+      "25-34": 10,
       "35-44": 15,
       "45-54": 28,
-      "55-64": 25,
-      "65+": 23
+      "55-64": 26,
+      "65+": 22
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 52.18,
+    "balance_brl": 93.11,
     "balance_low": false,
     "account_disabled": false
   },

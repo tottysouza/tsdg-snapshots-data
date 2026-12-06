@@ -4,20 +4,20 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-05T16:49:08.052Z",
+    "generated_at": "2026-12-06T16:49:06.270Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-28",
-      "until": "2026-12-04",
-      "label_pt": "28 nov a 4 dez"
+      "since": "2026-11-29",
+      "until": "2026-12-05",
+      "label_pt": "29 nov a 5 dez"
     },
     "previous": {
-      "since": "2026-11-21",
-      "until": "2026-11-27"
+      "since": "2026-11-22",
+      "until": "2026-11-28"
     }
   },
   "totals": {
@@ -65,14 +65,14 @@
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 5,
-        "previous": 4,
-        "delta_pct": 25
+        "current": 4,
+        "previous": 5,
+        "delta_pct": -20
       },
       "cost": {
-        "current": 1179.34,
-        "previous": 2397.34,
-        "delta_pct": -51
+        "current": 1474.17,
+        "previous": 1917.87,
+        "delta_pct": -23
       },
       "top_creative": {
         "name": "Anuncio @grupoortobomconquista",
