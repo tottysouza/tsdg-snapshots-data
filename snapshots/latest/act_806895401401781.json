@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Bragança",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-06T16:48:54.849Z",
+    "generated_at": "2026-12-07T21:23:54.686Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-29",
-      "until": "2026-12-05",
-      "label_pt": "29 nov a 5 dez"
+      "since": "2026-11-30",
+      "until": "2026-12-06",
+      "label_pt": "30 nov a 6 dez"
     },
     "previous": {
-      "since": "2026-11-22",
-      "until": "2026-11-28"
+      "since": "2026-11-23",
+      "until": "2026-11-29"
     }
   },
   "totals": {
     "spend": {
-      "current": 113.55,
-      "previous": 685.33,
-      "delta_pct": -83
+      "current": 7.05,
+      "previous": 661.64,
+      "delta_pct": -99
     },
     "impressions": {
-      "current": 10205,
-      "previous": 59507,
-      "delta_pct": -83
+      "current": 644,
+      "previous": 56524,
+      "delta_pct": -99
     },
     "reach": {
-      "current": 8342,
-      "previous": 32485,
-      "delta_pct": -74
+      "current": 619,
+      "previous": 31638,
+      "delta_pct": -98
     },
     "clicks": {
-      "current": 111,
-      "previous": 635,
-      "delta_pct": -83
+      "current": 6,
+      "previous": 608,
+      "delta_pct": -99
     },
     "ctr": {
-      "current": 1.09,
-      "previous": 1.07,
-      "delta_pct": 2
+      "current": 0.93,
+      "previous": 1.08,
+      "delta_pct": -14
     },
     "cpc": {
-      "current": 1.02,
-      "previous": 1.08,
-      "delta_pct": -6
+      "current": 1.18,
+      "previous": 1.09,
+      "delta_pct": 8
     },
     "thruplay": {
-      "current": 365,
-      "previous": 1889,
-      "delta_pct": -81
+      "current": 47,
+      "previous": 1835,
+      "delta_pct": -97
     },
     "frequency": {
-      "current": 1.22,
-      "previous": 1.83,
-      "delta_pct": -33
+      "current": 1.04,
+      "previous": 1.79,
+      "delta_pct": -42
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 9,
-        "previous": 66,
-        "delta_pct": -86
+        "current": 2,
+        "previous": 61,
+        "delta_pct": -97
       },
       "cost": {
-        "current": 12.62,
-        "previous": 10.38,
-        "delta_pct": 22
+        "current": 3.52,
+        "previous": 10.85,
+        "delta_pct": -68
       },
       "top_creative": {
-        "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
-        "value": 4
+        "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
+        "value": 2
       }
     },
     "instagram_visits": {
@@ -97,109 +97,109 @@
   },
   "top_creatives": [
     {
-      "name": "Mudamos para te atender",
-      "impressions": 2881,
-      "reach": 2539,
-      "clicks": 44,
+      "name": "[NOV] TOPO 3 sessões",
+      "impressions": 150,
+      "reach": 149,
+      "clicks": 1,
       "messages": 0,
-      "ctr": 1.53,
-      "thruplay": 0
-    },
-    {
-      "name": "[NOV] 3 sessões grátis",
-      "impressions": 2485,
-      "reach": 2249,
-      "clicks": 18,
-      "messages": 1,
-      "ctr": 0.72,
+      "ctr": 0.67,
       "thruplay": 43
     },
     {
-      "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
-      "impressions": 2100,
-      "reach": 1794,
-      "clicks": 19,
-      "messages": 4,
-      "ctr": 0.9,
-      "thruplay": 39
-    },
-    {
-      "name": "[NOV] TOPO 3 sessões",
-      "impressions": 866,
-      "reach": 854,
-      "clicks": 10,
-      "messages": 0,
-      "ctr": 1.15,
-      "thruplay": 254
-    },
-    {
-      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
-      "impressions": 533,
-      "reach": 393,
-      "clicks": 11,
-      "messages": 3,
-      "ctr": 2.06,
-      "thruplay": 0
-    },
-    {
-      "name": "[BLACK+] 09 meia perna",
-      "impressions": 348,
-      "reach": 307,
-      "clicks": 4,
-      "messages": 0,
-      "ctr": 1.15,
-      "thruplay": 0
-    },
-    {
-      "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
-      "impressions": 286,
-      "reach": 209,
+      "name": "A Black da Líder",
+      "impressions": 145,
+      "reach": 139,
       "clicks": 2,
-      "messages": 1,
-      "ctr": 0.7,
-      "thruplay": 0
-    },
-    {
-      "name": "AD01 | Consultor | Copy A emocional | arte oficial",
-      "impressions": 226,
-      "reach": 185,
-      "clicks": 1,
       "messages": 0,
-      "ctr": 0.44,
+      "ctr": 1.38,
       "thruplay": 0
     },
     {
-      "name": "[ÚLTIMOS DIAS] 09 meia perna",
-      "impressions": 153,
-      "reach": 134,
+      "name": "Mudamos para te atender",
+      "impressions": 130,
+      "reach": 128,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
       "thruplay": 0
     },
     {
-      "name": "A Black da Líder",
-      "impressions": 146,
-      "reach": 140,
-      "clicks": 2,
+      "name": "[NOV] 3 sessões grátis",
+      "impressions": 77,
+      "reach": 74,
+      "clicks": 0,
       "messages": 0,
-      "ctr": 1.37,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
+      "impressions": 40,
+      "reach": 40,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 2.5,
+      "thruplay": 0
+    },
+    {
+      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
+      "impressions": 35,
+      "reach": 31,
+      "clicks": 2,
+      "messages": 2,
+      "ctr": 5.71,
+      "thruplay": 0
+    },
+    {
+      "name": "[BLACK+] 09 meia perna",
+      "impressions": 19,
+      "reach": 17,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
+      "impressions": 16,
+      "reach": 15,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "AD01 | Consultor | Copy A emocional | arte oficial",
+      "impressions": 15,
+      "reach": 15,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "[ÚLTIMOS DIAS] 09 meia perna",
+      "impressions": 9,
+      "reach": 9,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
       "thruplay": 0
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 75,
-      "male_pct": 24,
-      "unknown_pct": 1
+      "female_pct": 83,
+      "male_pct": 17,
+      "unknown_pct": 0
     },
     "age": {
-      "18-24": 3,
-      "25-34": 33,
-      "35-44": 27,
-      "45-54": 17,
-      "55-64": 11,
-      "65+": 10
+      "18-24": 2,
+      "25-34": 25,
+      "35-44": 21,
+      "45-54": 22,
+      "55-64": 14,
+      "65+": 16
     }
   },
   "campaigns_active": [],
@@ -209,6 +209,7 @@
     "account_disabled": false
   },
   "auto_flags": [
-    "spend_delta_over_50"
+    "spend_delta_over_50",
+    "creative_concentration_over_80"
   ]
 }

@@ -4,75 +4,75 @@
     "account_name": "LACES Origens",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-06T16:48:39.667Z",
+    "generated_at": "2026-12-07T21:23:32.767Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-29",
-      "until": "2026-12-05",
-      "label_pt": "29 nov a 5 dez"
+      "since": "2026-11-30",
+      "until": "2026-12-06",
+      "label_pt": "30 nov a 6 dez"
     },
     "previous": {
-      "since": "2026-11-22",
-      "until": "2026-11-28"
+      "since": "2026-11-23",
+      "until": "2026-11-29"
     }
   },
   "totals": {
     "spend": {
-      "current": 370.38,
-      "previous": 522.91,
-      "delta_pct": -29
+      "current": 359.61,
+      "previous": 511.55,
+      "delta_pct": -30
     },
     "impressions": {
-      "current": 4554,
-      "previous": 6275,
-      "delta_pct": -27
+      "current": 4962,
+      "previous": 6057,
+      "delta_pct": -18
     },
     "reach": {
-      "current": 2978,
-      "previous": 3006,
-      "delta_pct": -1
+      "current": 3220,
+      "previous": 2923,
+      "delta_pct": 10
     },
     "clicks": {
-      "current": 148,
-      "previous": 182,
-      "delta_pct": -19
+      "current": 152,
+      "previous": 181,
+      "delta_pct": -16
     },
     "ctr": {
-      "current": 3.25,
-      "previous": 2.9,
-      "delta_pct": 12
+      "current": 3.06,
+      "previous": 2.99,
+      "delta_pct": 2
     },
     "cpc": {
-      "current": 2.5,
-      "previous": 2.87,
-      "delta_pct": -13
+      "current": 2.37,
+      "previous": 2.83,
+      "delta_pct": -16
     },
     "thruplay": {
-      "current": 380,
-      "previous": 292,
-      "delta_pct": 30
+      "current": 330,
+      "previous": 289,
+      "delta_pct": 14
     },
     "frequency": {
-      "current": 1.53,
-      "previous": 2.09,
-      "delta_pct": -27
+      "current": 1.54,
+      "previous": 2.07,
+      "delta_pct": -26
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 11,
-        "previous": 22,
-        "delta_pct": -50
+        "current": 15,
+        "previous": 19,
+        "delta_pct": -21
       },
       "cost": {
-        "current": 33.67,
-        "previous": 23.77,
-        "delta_pct": 42
+        "current": 23.97,
+        "previous": 26.92,
+        "delta_pct": -11
       },
       "top_creative": {
         "name": "Contei para vocês",
@@ -98,93 +98,93 @@
   "top_creatives": [
     {
       "name": "Contei para vocês",
-      "impressions": 1955,
-      "reach": 1524,
-      "clicks": 63,
+      "impressions": 1724,
+      "reach": 1388,
+      "clicks": 58,
       "messages": 5,
-      "ctr": 3.22,
-      "thruplay": 232
+      "ctr": 3.36,
+      "thruplay": 200
     },
     {
       "name": "Contei para vocês",
-      "impressions": 796,
-      "reach": 611,
-      "clicks": 35,
+      "impressions": 775,
+      "reach": 603,
+      "clicks": 31,
       "messages": 2,
-      "ctr": 4.4,
-      "thruplay": 118
+      "ctr": 4,
+      "thruplay": 103
     },
     {
-      "name": "SMH | Estático Monique",
-      "impressions": 340,
-      "reach": 226,
-      "clicks": 15,
+      "name": "2026-12-07_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor",
+      "impressions": 393,
+      "reach": 305,
+      "clicks": 16,
+      "messages": 3,
+      "ctr": 4.07,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-07_F_EST_COMUNIDADE_B_TemQuemAcompanhe",
+      "impressions": 353,
+      "reach": 287,
+      "clicks": 3,
       "messages": 0,
-      "ctr": 4.41,
-      "thruplay": 1
+      "ctr": 0.85,
+      "thruplay": 0
     },
     {
       "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
-      "impressions": 340,
-      "reach": 263,
+      "impressions": 323,
+      "reach": 251,
       "clicks": 14,
       "messages": 1,
-      "ctr": 4.12,
+      "ctr": 4.33,
       "thruplay": 10
     },
     {
-      "name": "GF | Estático Revitalize",
-      "impressions": 251,
-      "reach": 202,
+      "name": "2026-12-07_F_EST_COR_A_AnoNovoCorNova",
+      "impressions": 171,
+      "reach": 144,
+      "clicks": 4,
+      "messages": 1,
+      "ctr": 2.34,
+      "thruplay": 0
+    },
+    {
+      "name": "SMH | Estático Monique",
+      "impressions": 170,
+      "reach": 126,
+      "clicks": 8,
+      "messages": 0,
+      "ctr": 4.71,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-04_F_REEL_AUTORIDADE-morno_CabelosSaudaveis",
+      "impressions": 155,
+      "reach": 113,
       "clicks": 5,
-      "messages": 2,
-      "ctr": 1.99,
+      "messages": 0,
+      "ctr": 3.23,
+      "thruplay": 7
+    },
+    {
+      "name": "2026-12-07_F_EST_COMUNIDADE_C_VeraoPassaCuidadoFica",
+      "impressions": 142,
+      "reach": 112,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 0.7,
       "thruplay": 0
     },
     {
       "name": "2026-11-17_FUNDO_REELS_AUTORIDADE-morno_especialistas",
-      "impressions": 138,
-      "reach": 98,
+      "impressions": 132,
+      "reach": 95,
       "clicks": 1,
       "messages": 0,
-      "ctr": 0.72,
-      "thruplay": 8
-    },
-    {
-      "name": "2026-11-04_F_REEL_AUTORIDADE-morno_CabelosSaudaveis",
-      "impressions": 129,
-      "reach": 80,
-      "clicks": 5,
-      "messages": 0,
-      "ctr": 3.88,
-      "thruplay": 8
-    },
-    {
-      "name": "2026-12-07_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor",
-      "impressions": 98,
-      "reach": 92,
-      "clicks": 2,
-      "messages": 0,
-      "ctr": 2.04,
-      "thruplay": 0
-    },
-    {
-      "name": "2026-12-07_F_EST_COR_A_AnoNovoCorNova",
-      "impressions": 90,
-      "reach": 86,
-      "clicks": 1,
-      "messages": 0,
-      "ctr": 1.11,
-      "thruplay": 0
-    },
-    {
-      "name": "2026-11-03_F_CAR_OFERTA-quente_AgendaNovembro",
-      "impressions": 84,
-      "reach": 65,
-      "clicks": 2,
-      "messages": 0,
-      "ctr": 2.38,
-      "thruplay": 0
+      "ctr": 0.76,
+      "thruplay": 7
     }
   ],
   "demographics": {
@@ -195,16 +195,16 @@
     },
     "age": {
       "18-24": 0,
-      "25-34": 10,
-      "35-44": 19,
-      "45-54": 27,
-      "55-64": 25,
-      "65+": 18
+      "25-34": 12,
+      "35-44": 21,
+      "45-54": 28,
+      "55-64": 22,
+      "65+": 16
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 384.18,
+    "balance_brl": 461.84,
     "balance_low": false,
     "account_disabled": false
   },
