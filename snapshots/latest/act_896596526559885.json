@@ -4,45 +4,45 @@
     "account_name": "VIRGO Cases",
     "segment": "TECH",
     "template": "VIRGO",
-    "generated_at": "2026-12-07T21:23:57.940Z",
+    "generated_at": "2026-12-08T20:02:08.924Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-11-30",
-      "until": "2026-12-06",
-      "label_pt": "30 nov a 6 dez"
+      "since": "2026-12-01",
+      "until": "2026-12-07",
+      "label_pt": "1 dez a 7 dez"
     },
     "previous": {
-      "since": "2026-11-23",
-      "until": "2026-11-29"
+      "since": "2026-11-24",
+      "until": "2026-11-30"
     }
   },
   "totals": {
     "spend": {
-      "current": 621.6,
+      "current": 682.19,
       "previous": 0,
       "delta_pct": null
     },
     "impressions": {
-      "current": 45693,
+      "current": 49593,
       "previous": 0,
       "delta_pct": null
     },
     "reach": {
-      "current": 30994,
+      "current": 33129,
       "previous": 0,
       "delta_pct": null
     },
     "clicks": {
-      "current": 3085,
+      "current": 3334,
       "previous": 0,
       "delta_pct": null
     },
     "ctr": {
-      "current": 6.75,
+      "current": 6.72,
       "previous": null,
       "delta_pct": null
     },
@@ -52,12 +52,12 @@
       "delta_pct": null
     },
     "thruplay": {
-      "current": 556,
+      "current": 599,
       "previous": 0,
       "delta_pct": null
     },
     "frequency": {
-      "current": 1.47,
+      "current": 1.5,
       "previous": 0,
       "delta_pct": null
     }
@@ -70,7 +70,7 @@
         "delta_pct": null
       },
       "cost": {
-        "current": 621.6,
+        "current": 682.19,
         "previous": null,
         "delta_pct": null
       },
@@ -118,11 +118,11 @@
   "top_creatives": [
     {
       "name": "Depois de alguns dias",
-      "impressions": 33378,
-      "reach": 26446,
-      "clicks": 2339,
+      "impressions": 36036,
+      "reach": 28162,
+      "clicks": 2549,
       "messages": 0,
-      "ctr": 7.01,
+      "ctr": 7.07,
       "thruplay": 2
     },
     {
@@ -145,12 +145,21 @@
     },
     {
       "name": "RMKT · \"Coleção merece\" 3/6/10",
-      "impressions": 1506,
-      "reach": 783,
-      "clicks": 75,
+      "impressions": 2249,
+      "reach": 987,
+      "clicks": 96,
       "messages": 0,
-      "ctr": 4.98,
-      "thruplay": 45
+      "ctr": 4.27,
+      "thruplay": 59
+    },
+    {
+      "name": "AQ · \"A forma\" vídeo (post IG) v3",
+      "impressions": 1600,
+      "reach": 1126,
+      "clicks": 86,
+      "messages": 0,
+      "ctr": 5.38,
+      "thruplay": 105
     },
     {
       "name": "Coleção merece",
@@ -162,49 +171,40 @@
       "thruplay": 3
     },
     {
-      "name": "AQ · \"A forma\" vídeo (post IG) v3",
-      "impressions": 1186,
-      "reach": 869,
-      "clicks": 70,
+      "name": "AQ · \"10\" Coleção/tempo (estático campeão)",
+      "impressions": 769,
+      "reach": 517,
+      "clicks": 31,
       "messages": 0,
-      "ctr": 5.9,
-      "thruplay": 78
+      "ctr": 4.03,
+      "thruplay": 16
     },
     {
       "name": "RMKT · \"10\" Coleção/tempo",
-      "impressions": 732,
-      "reach": 379,
+      "impressions": 739,
+      "reach": 381,
       "clicks": 46,
       "messages": 1,
-      "ctr": 6.28,
+      "ctr": 6.22,
       "thruplay": 23
     },
     {
-      "name": "AQ · \"10\" Coleção/tempo (estático campeão)",
-      "impressions": 723,
-      "reach": 500,
-      "clicks": 30,
-      "messages": 0,
-      "ctr": 4.15,
-      "thruplay": 15
-    },
-    {
       "name": "Elegância que acompanha",
-      "impressions": 650,
-      "reach": 608,
-      "clicks": 35,
+      "impressions": 654,
+      "reach": 609,
+      "clicks": 36,
       "messages": 0,
-      "ctr": 5.38,
+      "ctr": 5.5,
       "thruplay": 18
     },
     {
       "name": "AQ · \"Coleção merece\" 3/6/10",
-      "impressions": 588,
-      "reach": 425,
+      "impressions": 616,
+      "reach": 440,
       "clicks": 36,
       "messages": 0,
-      "ctr": 6.12,
-      "thruplay": 24
+      "ctr": 5.84,
+      "thruplay": 25
     }
   ],
   "demographics": {
@@ -224,7 +224,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 14.89,
+    "balance_brl": 90.06,
     "balance_low": false,
     "account_disabled": false
   },

@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_1813229102959243",
+    "account_name": "MORINGA Hair",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-08T20:02:05.574Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-01",
+      "until": "2026-12-07",
+      "label_pt": "1 dez a 7 dez"
+    },
+    "previous": {
+      "since": "2026-11-24",
+      "until": "2026-11-30"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 259.96,
+      "previous": 427.98,
+      "delta_pct": -39
+    },
+    "impressions": {
+      "current": 12354,
+      "previous": 19078,
+      "delta_pct": -35
+    },
+    "reach": {
+      "current": 6983,
+      "previous": 10274,
+      "delta_pct": -32
+    },
+    "clicks": {
+      "current": 566,
+      "previous": 971,
+      "delta_pct": -42
+    },
+    "ctr": {
+      "current": 4.58,
+      "previous": 5.09,
+      "delta_pct": -10
+    },
+    "cpc": {
+      "current": 0.46,
+      "previous": 0.44,
+      "delta_pct": 5
+    },
+    "thruplay": {
+      "current": 914,
+      "previous": 2026,
+      "delta_pct": -55
+    },
+    "frequency": {
+      "current": 1.77,
+      "previous": 1.86,
+      "delta_pct": -5
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 40,
+        "previous": 85,
+        "delta_pct": -53
+      },
+      "cost": {
+        "current": 6.5,
+        "previous": 5.04,
+        "delta_pct": 29
+      },
+      "top_creative": {
+        "name": "FUNDO_Ha-cabelos",
+        "value": 31
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "FUNDO_Ha-cabelos",
+      "impressions": 5306,
+      "reach": 3046,
+      "clicks": 236,
+      "messages": 31,
+      "ctr": 4.45,
+      "thruplay": 389
+    },
+    {
+      "name": "Lumière Point",
+      "impressions": 3826,
+      "reach": 3048,
+      "clicks": 201,
+      "messages": 0,
+      "ctr": 5.25,
+      "thruplay": 246
+    },
+    {
+      "name": "Naturalíssima",
+      "impressions": 885,
+      "reach": 647,
+      "clicks": 38,
+      "messages": 0,
+      "ctr": 4.29,
+      "thruplay": 79
+    },
+    {
+      "name": "Últimos dias BLACK",
+      "impressions": 520,
+      "reach": 460,
+      "clicks": 20,
+      "messages": 2,
+      "ctr": 3.85,
+      "thruplay": 52
+    },
+    {
+      "name": "2026-12-03_FUNDO_REELS_SAZONAL-consc_Natal-Lumiere",
+      "impressions": 474,
+      "reach": 215,
+      "clicks": 18,
+      "messages": 3,
+      "ctr": 3.8,
+      "thruplay": 23
+    },
+    {
+      "name": "2026-11-17_FUNDO_REELS_PROVA-SOCIAL-produto_Lumiere-Karynne",
+      "impressions": 324,
+      "reach": 243,
+      "clicks": 15,
+      "messages": 3,
+      "ctr": 4.63,
+      "thruplay": 21
+    },
+    {
+      "name": "Princesa iluminada",
+      "impressions": 268,
+      "reach": 176,
+      "clicks": 8,
+      "messages": 0,
+      "ctr": 2.99,
+      "thruplay": 32
+    },
+    {
+      "name": "MEIO_LJa-aproveitou-Black",
+      "impressions": 223,
+      "reach": 217,
+      "clicks": 13,
+      "messages": 0,
+      "ctr": 5.83,
+      "thruplay": 26
+    },
+    {
+      "name": "Lumière Point",
+      "impressions": 213,
+      "reach": 137,
+      "clicks": 7,
+      "messages": 1,
+      "ctr": 3.29,
+      "thruplay": 18
+    },
+    {
+      "name": "A novela natalina",
+      "impressions": 195,
+      "reach": 180,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 2.05,
+      "thruplay": 14
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 96,
+      "male_pct": 4,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 9,
+      "35-44": 15,
+      "45-54": 27,
+      "55-64": 27,
+      "65+": 23
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 201.99,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

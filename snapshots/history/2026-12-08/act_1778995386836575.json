@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_1778995386836575",
+    "account_name": "BIOMA Jackeline",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-08T20:00:15.071Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-01",
+      "until": "2026-12-07",
+      "label_pt": "1 dez a 7 dez"
+    },
+    "previous": {
+      "since": "2026-11-24",
+      "until": "2026-11-30"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 384.8,
+      "previous": 376.89,
+      "delta_pct": 2
+    },
+    "impressions": {
+      "current": 22297,
+      "previous": 20562,
+      "delta_pct": 8
+    },
+    "reach": {
+      "current": 16917,
+      "previous": 15343,
+      "delta_pct": 10
+    },
+    "clicks": {
+      "current": 988,
+      "previous": 920,
+      "delta_pct": 7
+    },
+    "ctr": {
+      "current": 4.43,
+      "previous": 4.47,
+      "delta_pct": -1
+    },
+    "cpc": {
+      "current": 0.39,
+      "previous": 0.41,
+      "delta_pct": -5
+    },
+    "thruplay": {
+      "current": 2260,
+      "previous": 1977,
+      "delta_pct": 14
+    },
+    "frequency": {
+      "current": 1.32,
+      "previous": 1.34,
+      "delta_pct": -1
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 12,
+        "previous": 18,
+        "delta_pct": -33
+      },
+      "cost": {
+        "current": 32.07,
+        "previous": 20.94,
+        "delta_pct": 53
+      },
+      "top_creative": {
+        "name": "Corte",
+        "value": 11
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Corte",
+      "impressions": 8845,
+      "reach": 6714,
+      "clicks": 222,
+      "messages": 11,
+      "ctr": 2.51,
+      "thruplay": 350
+    },
+    {
+      "name": "Seu cabelo - reconhecimento",
+      "impressions": 5800,
+      "reach": 5522,
+      "clicks": 117,
+      "messages": 0,
+      "ctr": 2.02,
+      "thruplay": 1124
+    },
+    {
+      "name": "Quem vive",
+      "impressions": 3989,
+      "reach": 2774,
+      "clicks": 570,
+      "messages": 0,
+      "ctr": 14.29,
+      "thruplay": 0
+    },
+    {
+      "name": "O poder da transformação",
+      "impressions": 1973,
+      "reach": 1370,
+      "clicks": 40,
+      "messages": 1,
+      "ctr": 2.03,
+      "thruplay": 137
+    },
+    {
+      "name": "Um pouco que vivi",
+      "impressions": 490,
+      "reach": 244,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 0.61,
+      "thruplay": 387
+    },
+    {
+      "name": "Sextou",
+      "impressions": 401,
+      "reach": 377,
+      "clicks": 20,
+      "messages": 0,
+      "ctr": 4.99,
+      "thruplay": 9
+    },
+    {
+      "name": "Beleza à brasileira",
+      "impressions": 267,
+      "reach": 118,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 234
+    },
+    {
+      "name": "Tem lugares",
+      "impressions": 262,
+      "reach": 239,
+      "clicks": 10,
+      "messages": 0,
+      "ctr": 3.82,
+      "thruplay": 4
+    },
+    {
+      "name": "Já pode mandar",
+      "impressions": 152,
+      "reach": 90,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 0.66,
+      "thruplay": 2
+    },
+    {
+      "name": "Nosso jardim floresceu",
+      "impressions": 65,
+      "reach": 60,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 3.08,
+      "thruplay": 11
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 99,
+      "male_pct": 1,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 38,
+      "35-44": 29,
+      "45-54": 9,
+      "55-64": 11,
+      "65+": 12
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 1246.81,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "creative_concentration_over_80"
+  ]
+}
