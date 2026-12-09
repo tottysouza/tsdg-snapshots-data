@@ -1,0 +1,235 @@
+{
+  "meta": {
+    "account_id": "act_896596526559885",
+    "account_name": "VIRGO Cases",
+    "segment": "TECH",
+    "template": "VIRGO",
+    "generated_at": "2026-12-09T23:05:10.807Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-02",
+      "until": "2026-12-08",
+      "label_pt": "2 dez a 8 dez"
+    },
+    "previous": {
+      "since": "2026-11-25",
+      "until": "2026-12-01"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 659.6,
+      "previous": 148.1,
+      "delta_pct": 345
+    },
+    "impressions": {
+      "current": 45578,
+      "previous": 9194,
+      "delta_pct": 396
+    },
+    "reach": {
+      "current": 30980,
+      "previous": 7699,
+      "delta_pct": 302
+    },
+    "clicks": {
+      "current": 3130,
+      "previous": 571,
+      "delta_pct": 448
+    },
+    "ctr": {
+      "current": 6.87,
+      "previous": 6.21,
+      "delta_pct": 11
+    },
+    "cpc": {
+      "current": 0.21,
+      "previous": 0.26,
+      "delta_pct": -19
+    },
+    "thruplay": {
+      "current": 532,
+      "previous": 155,
+      "delta_pct": 243
+    },
+    "frequency": {
+      "current": 1.47,
+      "previous": 1.19,
+      "delta_pct": 24
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 3,
+        "previous": 0,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": 219.87,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "RMKT · Felipe Watches + cupom",
+        "value": 2
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_purchases": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "revenue": null,
+      "roi": null
+    }
+  },
+  "top_creatives": [
+    {
+      "name": "Depois de alguns dias",
+      "impressions": 31275,
+      "reach": 24187,
+      "clicks": 2271,
+      "messages": 0,
+      "ctr": 7.26,
+      "thruplay": 0
+    },
+    {
+      "name": "RMKT · Felipe Watches + cupom",
+      "impressions": 3189,
+      "reach": 1418,
+      "clicks": 196,
+      "messages": 2,
+      "ctr": 6.15,
+      "thruplay": 153
+    },
+    {
+      "name": "Coleção merece",
+      "impressions": 3175,
+      "reach": 2796,
+      "clicks": 255,
+      "messages": 0,
+      "ctr": 8.03,
+      "thruplay": 3
+    },
+    {
+      "name": "AQ · \"Cada peça\" (post IG) · out/26",
+      "impressions": 2624,
+      "reach": 1606,
+      "clicks": 154,
+      "messages": 0,
+      "ctr": 5.87,
+      "thruplay": 178
+    },
+    {
+      "name": "RMKT · \"Coleção merece\" 3/6/10",
+      "impressions": 1784,
+      "reach": 806,
+      "clicks": 73,
+      "messages": 0,
+      "ctr": 4.09,
+      "thruplay": 42
+    },
+    {
+      "name": "AQ · \"A forma\" vídeo (post IG) v3",
+      "impressions": 1542,
+      "reach": 1102,
+      "clicks": 80,
+      "messages": 0,
+      "ctr": 5.19,
+      "thruplay": 107
+    },
+    {
+      "name": "RMKT · \"10\" Coleção/tempo",
+      "impressions": 557,
+      "reach": 293,
+      "clicks": 33,
+      "messages": 1,
+      "ctr": 5.92,
+      "thruplay": 12
+    },
+    {
+      "name": "AQ · \"Coleção merece\" 3/6/10",
+      "impressions": 490,
+      "reach": 377,
+      "clicks": 28,
+      "messages": 0,
+      "ctr": 5.71,
+      "thruplay": 21
+    },
+    {
+      "name": "AQ · \"10\" Coleção/tempo (estático campeão)",
+      "impressions": 475,
+      "reach": 324,
+      "clicks": 16,
+      "messages": 0,
+      "ctr": 3.37,
+      "thruplay": 9
+    },
+    {
+      "name": "NATAL · \"Cada peça\" (post IG)",
+      "impressions": 253,
+      "reach": 198,
+      "clicks": 10,
+      "messages": 0,
+      "ctr": 3.95,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 53,
+      "male_pct": 47,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 31,
+      "35-44": 35,
+      "45-54": 22,
+      "55-64": 9,
+      "65+": 3
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 186.51,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "balance_low"
+  ]
+}

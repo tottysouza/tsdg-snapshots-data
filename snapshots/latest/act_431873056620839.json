@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Campolim",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-08T20:02:23.807Z",
+    "generated_at": "2026-12-09T23:05:16.695Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-01",
-      "until": "2026-12-07",
-      "label_pt": "1 dez a 7 dez"
+      "since": "2026-12-02",
+      "until": "2026-12-08",
+      "label_pt": "2 dez a 8 dez"
     },
     "previous": {
-      "since": "2026-11-24",
-      "until": "2026-11-30"
+      "since": "2026-11-25",
+      "until": "2026-12-01"
     }
   },
   "totals": {
     "spend": {
-      "current": 456.61,
-      "previous": 503.02,
-      "delta_pct": -9
+      "current": 427.22,
+      "previous": 492.22,
+      "delta_pct": -13
     },
     "impressions": {
-      "current": 40020,
-      "previous": 36622,
-      "delta_pct": 9
+      "current": 37718,
+      "previous": 37819,
+      "delta_pct": 0
     },
     "reach": {
-      "current": 29498,
-      "previous": 25675,
-      "delta_pct": 15
+      "current": 27391,
+      "previous": 26464,
+      "delta_pct": 4
     },
     "clicks": {
-      "current": 725,
-      "previous": 670,
-      "delta_pct": 8
+      "current": 722,
+      "previous": 650,
+      "delta_pct": 11
     },
     "ctr": {
-      "current": 1.81,
-      "previous": 1.83,
-      "delta_pct": -1
+      "current": 1.91,
+      "previous": 1.72,
+      "delta_pct": 11
     },
     "cpc": {
-      "current": 0.63,
-      "previous": 0.75,
-      "delta_pct": -16
+      "current": 0.59,
+      "previous": 0.76,
+      "delta_pct": -22
     },
     "thruplay": {
-      "current": 2797,
-      "previous": 2657,
-      "delta_pct": 5
+      "current": 2832,
+      "previous": 2615,
+      "delta_pct": 8
     },
     "frequency": {
-      "current": 1.36,
+      "current": 1.38,
       "previous": 1.43,
-      "delta_pct": -5
+      "delta_pct": -3
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 32,
-        "previous": 39,
-        "delta_pct": -18
+        "current": 33,
+        "previous": 27,
+        "delta_pct": 22
       },
       "cost": {
-        "current": 14.27,
-        "previous": 12.9,
-        "delta_pct": 11
+        "current": 12.95,
+        "previous": 18.23,
+        "delta_pct": -29
       },
       "top_creative": {
         "name": "Resgate",
-        "value": 19
+        "value": 20
       }
     },
     "instagram_visits": {
@@ -98,113 +98,113 @@
   "top_creatives": [
     {
       "name": "Resgate",
-      "impressions": 11474,
-      "reach": 7674,
-      "clicks": 86,
-      "messages": 19,
-      "ctr": 0.75,
+      "impressions": 11424,
+      "reach": 7516,
+      "clicks": 89,
+      "messages": 20,
+      "ctr": 0.78,
       "thruplay": 248
     },
     {
       "name": "De perto",
-      "impressions": 9750,
-      "reach": 8770,
-      "clicks": 32,
+      "impressions": 10236,
+      "reach": 9179,
+      "clicks": 42,
       "messages": 0,
-      "ctr": 0.33,
-      "thruplay": 1796
+      "ctr": 0.41,
+      "thruplay": 1891
     },
     {
       "name": "A sua pele merece",
-      "impressions": 9208,
-      "reach": 7161,
-      "clicks": 512,
+      "impressions": 9572,
+      "reach": 7402,
+      "clicks": 520,
       "messages": 0,
-      "ctr": 5.56,
-      "thruplay": 430
+      "ctr": 5.43,
+      "thruplay": 452
     },
     {
       "name": "Resgate — Cópia FEM",
-      "impressions": 6524,
-      "reach": 5136,
-      "clicks": 49,
-      "messages": 12,
-      "ctr": 0.75,
-      "thruplay": 122
+      "impressions": 3954,
+      "reach": 3101,
+      "clicks": 34,
+      "messages": 13,
+      "ctr": 0.86,
+      "thruplay": 77
     },
     {
       "name": "2026-12-04_FUNDO_REELS_BASTIDOR-quente_atendimento-personalizado",
-      "impressions": 889,
-      "reach": 658,
+      "impressions": 957,
+      "reach": 700,
       "clicks": 12,
       "messages": 0,
-      "ctr": 1.35,
-      "thruplay": 52
-    },
-    {
-      "name": "Pena que nao e meu caso",
-      "impressions": 872,
-      "reach": 757,
-      "clicks": 12,
-      "messages": 1,
-      "ctr": 1.38,
-      "thruplay": 55
+      "ctr": 1.25,
+      "thruplay": 56
     },
     {
       "name": "Segredos",
-      "impressions": 497,
-      "reach": 306,
+      "impressions": 418,
+      "reach": 248,
       "clicks": 7,
       "messages": 0,
-      "ctr": 1.41,
-      "thruplay": 15
+      "ctr": 1.67,
+      "thruplay": 12
     },
     {
       "name": "2026-12-04_FUNDO_REELS_OFERTA-quente_3-sessoes-reset",
-      "impressions": 362,
-      "reach": 251,
+      "impressions": 418,
+      "reach": 277,
       "clicks": 5,
       "messages": 0,
-      "ctr": 1.38,
-      "thruplay": 20
+      "ctr": 1.2,
+      "thruplay": 22
+    },
+    {
+      "name": "Pena que nao e meu caso",
+      "impressions": 280,
+      "reach": 256,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 0.71,
+      "thruplay": 15
     },
     {
       "name": "2026-12-04_FUNDO_REELS_PROVA-quente_depoimento-rodrigo",
-      "impressions": 126,
-      "reach": 83,
+      "impressions": 143,
+      "reach": 90,
       "clicks": 3,
       "messages": 0,
-      "ctr": 2.38,
-      "thruplay": 6
+      "ctr": 2.1,
+      "thruplay": 7
     },
     {
-      "name": "Eu deixando",
-      "impressions": 122,
-      "reach": 120,
-      "clicks": 0,
+      "name": "2026-12-04_TOPO_REELS_AUTORIDADE-frio_universidade-laser",
+      "impressions": 118,
+      "reach": 114,
+      "clicks": 2,
       "messages": 0,
-      "ctr": 0,
-      "thruplay": 19
+      "ctr": 1.69,
+      "thruplay": 24
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 50,
-      "male_pct": 50,
+      "female_pct": 49,
+      "male_pct": 51,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
-      "25-34": 34,
-      "35-44": 27,
+      "25-34": 32,
+      "35-44": 26,
       "45-54": 19,
-      "55-64": 11,
-      "65+": 9
+      "55-64": 12,
+      "65+": 10
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 35.65,
+    "balance_brl": 54.9,
     "balance_low": false,
     "account_disabled": false
   },

@@ -4,79 +4,79 @@
     "account_name": "BIOMA Jackeline",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-08T20:00:15.071Z",
+    "generated_at": "2026-12-09T23:03:46.329Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-01",
-      "until": "2026-12-07",
-      "label_pt": "1 dez a 7 dez"
+      "since": "2026-12-02",
+      "until": "2026-12-08",
+      "label_pt": "2 dez a 8 dez"
     },
     "previous": {
-      "since": "2026-11-24",
-      "until": "2026-11-30"
+      "since": "2026-11-25",
+      "until": "2026-12-01"
     }
   },
   "totals": {
     "spend": {
-      "current": 384.8,
-      "previous": 376.89,
-      "delta_pct": 2
+      "current": 379.24,
+      "previous": 379.75,
+      "delta_pct": 0
     },
     "impressions": {
-      "current": 22297,
-      "previous": 20562,
-      "delta_pct": 8
+      "current": 21926,
+      "previous": 20748,
+      "delta_pct": 6
     },
     "reach": {
-      "current": 16917,
-      "previous": 15343,
-      "delta_pct": 10
+      "current": 16295,
+      "previous": 15638,
+      "delta_pct": 4
     },
     "clicks": {
-      "current": 988,
-      "previous": 920,
-      "delta_pct": 7
+      "current": 925,
+      "previous": 948,
+      "delta_pct": -2
     },
     "ctr": {
-      "current": 4.43,
-      "previous": 4.47,
-      "delta_pct": -1
+      "current": 4.22,
+      "previous": 4.57,
+      "delta_pct": -8
     },
     "cpc": {
-      "current": 0.39,
-      "previous": 0.41,
-      "delta_pct": -5
+      "current": 0.41,
+      "previous": 0.4,
+      "delta_pct": 2
     },
     "thruplay": {
-      "current": 2260,
-      "previous": 1977,
-      "delta_pct": 14
+      "current": 2200,
+      "previous": 2045,
+      "delta_pct": 8
     },
     "frequency": {
-      "current": 1.32,
-      "previous": 1.34,
-      "delta_pct": -1
+      "current": 1.35,
+      "previous": 1.33,
+      "delta_pct": 2
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 12,
+        "current": 13,
         "previous": 18,
-        "delta_pct": -33
+        "delta_pct": -28
       },
       "cost": {
-        "current": 32.07,
-        "previous": 20.94,
-        "delta_pct": 53
+        "current": 29.17,
+        "previous": 21.1,
+        "delta_pct": 38
       },
       "top_creative": {
         "name": "Corte",
-        "value": 11
+        "value": 12
       }
     },
     "instagram_visits": {
@@ -98,48 +98,57 @@
   "top_creatives": [
     {
       "name": "Corte",
-      "impressions": 8845,
-      "reach": 6714,
-      "clicks": 222,
-      "messages": 11,
-      "ctr": 2.51,
-      "thruplay": 350
+      "impressions": 7909,
+      "reach": 6129,
+      "clicks": 200,
+      "messages": 12,
+      "ctr": 2.53,
+      "thruplay": 322
     },
     {
       "name": "Seu cabelo - reconhecimento",
-      "impressions": 5800,
-      "reach": 5522,
-      "clicks": 117,
+      "impressions": 5892,
+      "reach": 5414,
+      "clicks": 115,
       "messages": 0,
-      "ctr": 2.02,
-      "thruplay": 1124
+      "ctr": 1.95,
+      "thruplay": 1125
     },
     {
       "name": "Quem vive",
-      "impressions": 3989,
-      "reach": 2774,
-      "clicks": 570,
+      "impressions": 3798,
+      "reach": 2643,
+      "clicks": 513,
       "messages": 0,
-      "ctr": 14.29,
+      "ctr": 13.51,
       "thruplay": 0
     },
     {
       "name": "O poder da transformação",
-      "impressions": 1973,
-      "reach": 1370,
+      "impressions": 1807,
+      "reach": 1253,
       "clicks": 40,
       "messages": 1,
-      "ctr": 2.03,
-      "thruplay": 137
+      "ctr": 2.21,
+      "thruplay": 118
+    },
+    {
+      "name": "Curto com textura",
+      "impressions": 571,
+      "reach": 483,
+      "clicks": 13,
+      "messages": 0,
+      "ctr": 2.28,
+      "thruplay": 0
     },
     {
       "name": "Um pouco que vivi",
-      "impressions": 490,
-      "reach": 244,
+      "impressions": 491,
+      "reach": 263,
       "clicks": 3,
       "messages": 0,
       "ctr": 0.61,
-      "thruplay": 387
+      "thruplay": 360
     },
     {
       "name": "Sextou",
@@ -169,42 +178,33 @@
       "thruplay": 4
     },
     {
-      "name": "Já pode mandar",
-      "impressions": 152,
-      "reach": 90,
-      "clicks": 1,
+      "name": "Um bom corte começa antes da tesoura",
+      "impressions": 246,
+      "reach": 218,
+      "clicks": 4,
       "messages": 0,
-      "ctr": 0.66,
-      "thruplay": 2
-    },
-    {
-      "name": "Nosso jardim floresceu",
-      "impressions": 65,
-      "reach": 60,
-      "clicks": 2,
-      "messages": 0,
-      "ctr": 3.08,
-      "thruplay": 11
+      "ctr": 1.63,
+      "thruplay": 12
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 99,
-      "male_pct": 1,
+      "female_pct": 100,
+      "male_pct": 0,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
-      "25-34": 38,
+      "25-34": 37,
       "35-44": 29,
-      "45-54": 9,
-      "55-64": 11,
+      "45-54": 10,
+      "55-64": 12,
       "65+": 12
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 1246.81,
+    "balance_brl": 1312.38,
     "balance_low": false,
     "account_disabled": false
   },

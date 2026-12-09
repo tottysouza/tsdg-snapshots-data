@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "account_id": "act_1813229102959243",
+    "account_name": "MORINGA Hair",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-09T23:04:59.640Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-02",
+      "until": "2026-12-08",
+      "label_pt": "2 dez a 8 dez"
+    },
+    "previous": {
+      "since": "2026-11-25",
+      "until": "2026-12-01"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 247.57,
+      "previous": 423.45,
+      "delta_pct": -42
+    },
+    "impressions": {
+      "current": 11428,
+      "previous": 19374,
+      "delta_pct": -41
+    },
+    "reach": {
+      "current": 6534,
+      "previous": 10366,
+      "delta_pct": -37
+    },
+    "clicks": {
+      "current": 508,
+      "previous": 985,
+      "delta_pct": -48
+    },
+    "ctr": {
+      "current": 4.45,
+      "previous": 5.08,
+      "delta_pct": -12
+    },
+    "cpc": {
+      "current": 0.49,
+      "previous": 0.43,
+      "delta_pct": 14
+    },
+    "thruplay": {
+      "current": 822,
+      "previous": 1961,
+      "delta_pct": -58
+    },
+    "frequency": {
+      "current": 1.75,
+      "previous": 1.87,
+      "delta_pct": -6
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 36,
+        "previous": 74,
+        "delta_pct": -51
+      },
+      "cost": {
+        "current": 6.88,
+        "previous": 5.72,
+        "delta_pct": 20
+      },
+      "top_creative": {
+        "name": "FUNDO_Ha-cabelos",
+        "value": 31
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "FUNDO_Ha-cabelos",
+      "impressions": 6034,
+      "reach": 3375,
+      "clicks": 262,
+      "messages": 31,
+      "ctr": 4.34,
+      "thruplay": 445
+    },
+    {
+      "name": "Lumière Point",
+      "impressions": 2822,
+      "reach": 2329,
+      "clicks": 153,
+      "messages": 0,
+      "ctr": 5.42,
+      "thruplay": 181
+    },
+    {
+      "name": "Naturalíssima",
+      "impressions": 824,
+      "reach": 601,
+      "clicks": 37,
+      "messages": 0,
+      "ctr": 4.49,
+      "thruplay": 75
+    },
+    {
+      "name": "A novela natalina",
+      "impressions": 685,
+      "reach": 617,
+      "clicks": 26,
+      "messages": 0,
+      "ctr": 3.8,
+      "thruplay": 50
+    },
+    {
+      "name": "2026-12-03_FUNDO_REELS_SAZONAL-consc_Natal-Lumiere",
+      "impressions": 595,
+      "reach": 269,
+      "clicks": 19,
+      "messages": 3,
+      "ctr": 3.19,
+      "thruplay": 29
+    },
+    {
+      "name": "Princesa iluminada",
+      "impressions": 280,
+      "reach": 180,
+      "clicks": 8,
+      "messages": 0,
+      "ctr": 2.86,
+      "thruplay": 32
+    },
+    {
+      "name": "Lumière Point",
+      "impressions": 163,
+      "reach": 100,
+      "clicks": 3,
+      "messages": 1,
+      "ctr": 1.84,
+      "thruplay": 8
+    },
+    {
+      "name": "2026-11-17_FUNDO_REELS_PROVA-SOCIAL-produto_Lumiere-Karynne",
+      "impressions": 25,
+      "reach": 21,
+      "clicks": 0,
+      "messages": 1,
+      "ctr": 0,
+      "thruplay": 2
+    },
+    {
+      "name": "Últimos dias BLACK",
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 96,
+      "male_pct": 4,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 11,
+      "35-44": 15,
+      "45-54": 27,
+      "55-64": 26,
+      "65+": 21
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 255.06,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "creative_concentration_over_80"
+  ]
+}

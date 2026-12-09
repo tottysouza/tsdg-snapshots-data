@@ -4,41 +4,41 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-08T20:02:29.140Z",
+    "generated_at": "2026-12-09T23:05:23.424Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-01",
-      "until": "2026-12-07",
-      "label_pt": "1 dez a 7 dez"
+      "since": "2026-12-02",
+      "until": "2026-12-08",
+      "label_pt": "2 dez a 8 dez"
     },
     "previous": {
-      "since": "2026-11-24",
-      "until": "2026-11-30"
+      "since": "2026-11-25",
+      "until": "2026-12-01"
     }
   },
   "totals": {
     "spend": {
       "current": 0,
-      "previous": 15486.04,
+      "previous": 15465.07,
       "delta_pct": -100
     },
     "impressions": {
       "current": 0,
-      "previous": 1200186,
+      "previous": 1197987,
       "delta_pct": -100
     },
     "reach": {
       "current": 0,
-      "previous": 777968,
+      "previous": 776943,
       "delta_pct": -100
     },
     "clicks": {
       "current": 0,
-      "previous": 8848,
+      "previous": 8829,
       "delta_pct": -100
     },
     "ctr": {
@@ -53,7 +53,7 @@
     },
     "thruplay": {
       "current": 0,
-      "previous": 51065,
+      "previous": 50685,
       "delta_pct": -100
     },
     "frequency": {
@@ -66,12 +66,12 @@
     "whatsapp_messages": {
       "count": {
         "current": 0,
-        "previous": 7,
+        "previous": 9,
         "delta_pct": -100
       },
       "cost": {
         "current": null,
-        "previous": 2212.29,
+        "previous": 1718.34,
         "delta_pct": null
       },
       "top_creative": null
