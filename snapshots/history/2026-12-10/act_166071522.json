@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_166071522",
+    "account_name": "BIOMA Valéria Alleoni",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-11T01:04:10.551Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-03",
+      "until": "2026-12-09",
+      "label_pt": "3 dez a 9 dez"
+    },
+    "previous": {
+      "since": "2026-11-26",
+      "until": "2026-12-02"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 512.81,
+      "previous": 369.28,
+      "delta_pct": 39
+    },
+    "impressions": {
+      "current": 34373,
+      "previous": 24109,
+      "delta_pct": 43
+    },
+    "reach": {
+      "current": 20500,
+      "previous": 15979,
+      "delta_pct": 28
+    },
+    "clicks": {
+      "current": 906,
+      "previous": 692,
+      "delta_pct": 31
+    },
+    "ctr": {
+      "current": 2.64,
+      "previous": 2.87,
+      "delta_pct": -8
+    },
+    "cpc": {
+      "current": 0.57,
+      "previous": 0.53,
+      "delta_pct": 8
+    },
+    "thruplay": {
+      "current": 1732,
+      "previous": 1467,
+      "delta_pct": 18
+    },
+    "frequency": {
+      "current": 1.68,
+      "previous": 1.51,
+      "delta_pct": 11
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 27,
+        "previous": 20,
+        "delta_pct": 35
+      },
+      "cost": {
+        "current": 18.99,
+        "previous": 18.46,
+        "delta_pct": 3
+      },
+      "top_creative": {
+        "name": "2026-11-12_F_REEL_BASTIDOR-quente_NossaVibe",
+        "value": 5
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Ontem",
+      "impressions": 6545,
+      "reach": 5351,
+      "clicks": 171,
+      "messages": 0,
+      "ctr": 2.61,
+      "thruplay": 899
+    },
+    {
+      "name": "2026-12-03_M_CAR_OFERTA_CampanhasDezembro",
+      "impressions": 5096,
+      "reach": 4639,
+      "clicks": 91,
+      "messages": 0,
+      "ctr": 1.79,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_F_IMG_PROVA-solucao_CurtoAvermelhado",
+      "impressions": 2787,
+      "reach": 2130,
+      "clicks": 92,
+      "messages": 0,
+      "ctr": 3.3,
+      "thruplay": 0
+    },
+    {
+      "name": "Moreno iluminado",
+      "impressions": 2665,
+      "reach": 2349,
+      "clicks": 62,
+      "messages": 0,
+      "ctr": 2.33,
+      "thruplay": 8
+    },
+    {
+      "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
+      "impressions": 2012,
+      "reach": 1533,
+      "clicks": 70,
+      "messages": 3,
+      "ctr": 3.48,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_FUNDO_CAR_PROVA-quente_verao-referencias",
+      "impressions": 1712,
+      "reach": 861,
+      "clicks": 37,
+      "messages": 4,
+      "ctr": 2.16,
+      "thruplay": 0
+    },
+    {
+      "name": "Quase 50 anos",
+      "impressions": 1382,
+      "reach": 1331,
+      "clicks": 46,
+      "messages": 0,
+      "ctr": 3.33,
+      "thruplay": 372
+    },
+    {
+      "name": "2026-11-17_FUNDO_CAR_OBJECAO-morno_rotina-cuidados",
+      "impressions": 1260,
+      "reach": 485,
+      "clicks": 20,
+      "messages": 3,
+      "ctr": 1.59,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-09_F_IMG_DOR-problema_VidaCorrida",
+      "impressions": 1200,
+      "reach": 723,
+      "clicks": 56,
+      "messages": 1,
+      "ctr": 4.67,
+      "thruplay": 0
+    },
+    {
+      "name": "O Meu Corte Saudável",
+      "impressions": 1132,
+      "reach": 791,
+      "clicks": 40,
+      "messages": 3,
+      "ctr": 3.53,
+      "thruplay": 99
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 85,
+      "male_pct": 15,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 9,
+      "35-44": 13,
+      "45-54": 19,
+      "55-64": 28,
+      "65+": 32
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 768.53,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

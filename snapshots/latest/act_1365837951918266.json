@@ -4,61 +4,61 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-09T23:05:23.424Z",
+    "generated_at": "2026-12-11T01:04:48.329Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-02",
-      "until": "2026-12-08",
-      "label_pt": "2 dez a 8 dez"
+      "since": "2026-12-03",
+      "until": "2026-12-09",
+      "label_pt": "3 dez a 9 dez"
     },
     "previous": {
-      "since": "2026-11-25",
-      "until": "2026-12-01"
+      "since": "2026-11-26",
+      "until": "2026-12-02"
     }
   },
   "totals": {
     "spend": {
       "current": 0,
-      "previous": 15465.07,
+      "previous": 15266.85,
       "delta_pct": -100
     },
     "impressions": {
       "current": 0,
-      "previous": 1197987,
+      "previous": 1179813,
       "delta_pct": -100
     },
     "reach": {
       "current": 0,
-      "previous": 776943,
+      "previous": 771042,
       "delta_pct": -100
     },
     "clicks": {
       "current": 0,
-      "previous": 8829,
+      "previous": 8655,
       "delta_pct": -100
     },
     "ctr": {
       "current": null,
-      "previous": 0.74,
+      "previous": 0.73,
       "delta_pct": null
     },
     "cpc": {
       "current": 0,
-      "previous": 1.75,
+      "previous": 1.76,
       "delta_pct": -100
     },
     "thruplay": {
       "current": 0,
-      "previous": 50685,
+      "previous": 50007,
       "delta_pct": -100
     },
     "frequency": {
       "current": 0,
-      "previous": 1.54,
+      "previous": 1.53,
       "delta_pct": -100
     }
   },
@@ -71,7 +71,7 @@
       },
       "cost": {
         "current": null,
-        "previous": 1718.34,
+        "previous": 1696.32,
         "delta_pct": null
       },
       "top_creative": null

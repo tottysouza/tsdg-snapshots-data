@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "account_id": "act_1813229102959243",
+    "account_name": "MORINGA Hair",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-11T01:04:16.948Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-03",
+      "until": "2026-12-09",
+      "label_pt": "3 dez a 9 dez"
+    },
+    "previous": {
+      "since": "2026-11-26",
+      "until": "2026-12-02"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 290.24,
+      "previous": 387.09,
+      "delta_pct": -25
+    },
+    "impressions": {
+      "current": 13491,
+      "previous": 17701,
+      "delta_pct": -24
+    },
+    "reach": {
+      "current": 7568,
+      "previous": 9587,
+      "delta_pct": -21
+    },
+    "clicks": {
+      "current": 592,
+      "previous": 895,
+      "delta_pct": -34
+    },
+    "ctr": {
+      "current": 4.39,
+      "previous": 5.06,
+      "delta_pct": -13
+    },
+    "cpc": {
+      "current": 0.49,
+      "previous": 0.43,
+      "delta_pct": 14
+    },
+    "thruplay": {
+      "current": 964,
+      "previous": 1784,
+      "delta_pct": -46
+    },
+    "frequency": {
+      "current": 1.78,
+      "previous": 1.85,
+      "delta_pct": -4
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 38,
+        "previous": 68,
+        "delta_pct": -44
+      },
+      "cost": {
+        "current": 7.64,
+        "previous": 5.69,
+        "delta_pct": 34
+      },
+      "top_creative": {
+        "name": "FUNDO_Ha-cabelos",
+        "value": 34
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "FUNDO_Ha-cabelos",
+      "impressions": 6960,
+      "reach": 3774,
+      "clicks": 294,
+      "messages": 34,
+      "ctr": 4.22,
+      "thruplay": 523
+    },
+    {
+      "name": "Lumière Point",
+      "impressions": 2667,
+      "reach": 2198,
+      "clicks": 147,
+      "messages": 0,
+      "ctr": 5.51,
+      "thruplay": 162
+    },
+    {
+      "name": "A novela natalina",
+      "impressions": 1861,
+      "reach": 1591,
+      "clicks": 81,
+      "messages": 0,
+      "ctr": 4.35,
+      "thruplay": 128
+    },
+    {
+      "name": "Naturalíssima",
+      "impressions": 814,
+      "reach": 592,
+      "clicks": 37,
+      "messages": 0,
+      "ctr": 4.55,
+      "thruplay": 75
+    },
+    {
+      "name": "2026-12-03_FUNDO_REELS_SAZONAL-consc_Natal-Lumiere",
+      "impressions": 706,
+      "reach": 317,
+      "clicks": 21,
+      "messages": 3,
+      "ctr": 2.97,
+      "thruplay": 33
+    },
+    {
+      "name": "Princesa iluminada",
+      "impressions": 304,
+      "reach": 191,
+      "clicks": 9,
+      "messages": 0,
+      "ctr": 2.96,
+      "thruplay": 35
+    },
+    {
+      "name": "Lumière Point",
+      "impressions": 179,
+      "reach": 105,
+      "clicks": 3,
+      "messages": 1,
+      "ctr": 1.68,
+      "thruplay": 8
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 95,
+      "male_pct": 5,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 13,
+      "35-44": 16,
+      "45-54": 26,
+      "55-64": 25,
+      "65+": 20
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 302.06,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "creative_concentration_over_80"
+  ]
+}

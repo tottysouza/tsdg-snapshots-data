@@ -4,73 +4,73 @@
     "account_name": "VIRGO Cases",
     "segment": "TECH",
     "template": "VIRGO",
-    "generated_at": "2026-12-09T23:05:10.807Z",
+    "generated_at": "2026-12-11T01:04:35.560Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-02",
-      "until": "2026-12-08",
-      "label_pt": "2 dez a 8 dez"
+      "since": "2026-12-03",
+      "until": "2026-12-09",
+      "label_pt": "3 dez a 9 dez"
     },
     "previous": {
-      "since": "2026-11-25",
-      "until": "2026-12-01"
+      "since": "2026-11-26",
+      "until": "2026-12-02"
     }
   },
   "totals": {
     "spend": {
-      "current": 659.6,
-      "previous": 148.1,
-      "delta_pct": 345
+      "current": 704.32,
+      "previous": 301.58,
+      "delta_pct": 134
     },
     "impressions": {
-      "current": 45578,
-      "previous": 9194,
-      "delta_pct": 396
+      "current": 38201,
+      "previous": 22563,
+      "delta_pct": 69
     },
     "reach": {
-      "current": 30980,
-      "previous": 7699,
-      "delta_pct": 302
+      "current": 24756,
+      "previous": 17826,
+      "delta_pct": 39
     },
     "clicks": {
-      "current": 3130,
-      "previous": 571,
-      "delta_pct": 448
+      "current": 2607,
+      "previous": 1473,
+      "delta_pct": 77
     },
     "ctr": {
-      "current": 6.87,
-      "previous": 6.21,
-      "delta_pct": 11
+      "current": 6.82,
+      "previous": 6.53,
+      "delta_pct": 4
     },
     "cpc": {
-      "current": 0.21,
-      "previous": 0.26,
-      "delta_pct": -19
+      "current": 0.27,
+      "previous": 0.2,
+      "delta_pct": 35
     },
     "thruplay": {
-      "current": 532,
-      "previous": 155,
-      "delta_pct": 243
+      "current": 502,
+      "previous": 291,
+      "delta_pct": 73
     },
     "frequency": {
-      "current": 1.47,
-      "previous": 1.19,
-      "delta_pct": 24
+      "current": 1.54,
+      "previous": 1.27,
+      "delta_pct": 21
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 3,
+        "current": 4,
         "previous": 0,
         "delta_pct": null
       },
       "cost": {
-        "current": 219.87,
+        "current": 176.08,
         "previous": null,
         "delta_pct": null
       },
@@ -118,118 +118,117 @@
   "top_creatives": [
     {
       "name": "Depois de alguns dias",
-      "impressions": 31275,
-      "reach": 24187,
-      "clicks": 2271,
+      "impressions": 21257,
+      "reach": 16443,
+      "clicks": 1581,
       "messages": 0,
-      "ctr": 7.26,
+      "ctr": 7.44,
       "thruplay": 0
     },
     {
-      "name": "RMKT · Felipe Watches + cupom",
-      "impressions": 3189,
-      "reach": 1418,
-      "clicks": 196,
-      "messages": 2,
-      "ctr": 6.15,
-      "thruplay": 153
-    },
-    {
       "name": "Coleção merece",
-      "impressions": 3175,
-      "reach": 2796,
-      "clicks": 255,
+      "impressions": 5261,
+      "reach": 4414,
+      "clicks": 415,
       "messages": 0,
-      "ctr": 8.03,
-      "thruplay": 3
+      "ctr": 7.89,
+      "thruplay": 2
     },
     {
       "name": "AQ · \"Cada peça\" (post IG) · out/26",
-      "impressions": 2624,
-      "reach": 1606,
-      "clicks": 154,
-      "messages": 0,
-      "ctr": 5.87,
-      "thruplay": 178
+      "impressions": 3378,
+      "reach": 2036,
+      "clicks": 175,
+      "messages": 1,
+      "ctr": 5.18,
+      "thruplay": 223
+    },
+    {
+      "name": "RMKT · Felipe Watches + cupom",
+      "impressions": 2578,
+      "reach": 1205,
+      "clicks": 174,
+      "messages": 2,
+      "ctr": 6.75,
+      "thruplay": 102
     },
     {
       "name": "RMKT · \"Coleção merece\" 3/6/10",
-      "impressions": 1784,
-      "reach": 806,
-      "clicks": 73,
+      "impressions": 1745,
+      "reach": 794,
+      "clicks": 71,
       "messages": 0,
-      "ctr": 4.09,
-      "thruplay": 42
+      "ctr": 4.07,
+      "thruplay": 41
     },
     {
       "name": "AQ · \"A forma\" vídeo (post IG) v3",
-      "impressions": 1542,
-      "reach": 1102,
-      "clicks": 80,
+      "impressions": 1212,
+      "reach": 889,
+      "clicks": 57,
       "messages": 0,
-      "ctr": 5.19,
-      "thruplay": 107
+      "ctr": 4.7,
+      "thruplay": 81
+    },
+    {
+      "name": "NATAL · \"Cada peça\" (post IG)",
+      "impressions": 864,
+      "reach": 595,
+      "clicks": 30,
+      "messages": 0,
+      "ctr": 3.47,
+      "thruplay": 0
     },
     {
       "name": "RMKT · \"10\" Coleção/tempo",
-      "impressions": 557,
-      "reach": 293,
-      "clicks": 33,
+      "impressions": 721,
+      "reach": 365,
+      "clicks": 41,
       "messages": 1,
-      "ctr": 5.92,
+      "ctr": 5.69,
       "thruplay": 12
     },
     {
       "name": "AQ · \"Coleção merece\" 3/6/10",
-      "impressions": 490,
-      "reach": 377,
-      "clicks": 28,
+      "impressions": 518,
+      "reach": 379,
+      "clicks": 27,
       "messages": 0,
-      "ctr": 5.71,
+      "ctr": 5.21,
       "thruplay": 21
     },
     {
       "name": "AQ · \"10\" Coleção/tempo (estático campeão)",
-      "impressions": 475,
-      "reach": 324,
-      "clicks": 16,
+      "impressions": 348,
+      "reach": 240,
+      "clicks": 14,
       "messages": 0,
-      "ctr": 3.37,
-      "thruplay": 9
-    },
-    {
-      "name": "NATAL · \"Cada peça\" (post IG)",
-      "impressions": 253,
-      "reach": 198,
-      "clicks": 10,
-      "messages": 0,
-      "ctr": 3.95,
-      "thruplay": 0
+      "ctr": 4.02,
+      "thruplay": 7
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 53,
-      "male_pct": 47,
+      "female_pct": 51,
+      "male_pct": 49,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
-      "25-34": 31,
-      "35-44": 35,
-      "45-54": 22,
+      "25-34": 29,
+      "35-44": 36,
+      "45-54": 23,
       "55-64": 9,
       "65+": 3
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 186.51,
+    "balance_brl": 430.27,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
-    "spend_delta_over_50",
-    "balance_low"
+    "spend_delta_over_50"
   ]
 }

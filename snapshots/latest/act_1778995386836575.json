@@ -4,79 +4,79 @@
     "account_name": "BIOMA Jackeline",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-09T23:03:46.329Z",
+    "generated_at": "2026-12-11T01:03:00.539Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-02",
-      "until": "2026-12-08",
-      "label_pt": "2 dez a 8 dez"
+      "since": "2026-12-03",
+      "until": "2026-12-09",
+      "label_pt": "3 dez a 9 dez"
     },
     "previous": {
-      "since": "2026-11-25",
-      "until": "2026-12-01"
+      "since": "2026-11-26",
+      "until": "2026-12-02"
     }
   },
   "totals": {
     "spend": {
-      "current": 379.24,
-      "previous": 379.75,
-      "delta_pct": 0
-    },
-    "impressions": {
-      "current": 21926,
-      "previous": 20748,
-      "delta_pct": 6
-    },
-    "reach": {
-      "current": 16295,
-      "previous": 15638,
-      "delta_pct": 4
-    },
-    "clicks": {
-      "current": 925,
-      "previous": 948,
+      "current": 373.46,
+      "previous": 381.33,
       "delta_pct": -2
     },
+    "impressions": {
+      "current": 22054,
+      "previous": 21019,
+      "delta_pct": 5
+    },
+    "reach": {
+      "current": 16549,
+      "previous": 15705,
+      "delta_pct": 5
+    },
+    "clicks": {
+      "current": 850,
+      "previous": 933,
+      "delta_pct": -9
+    },
     "ctr": {
-      "current": 4.22,
-      "previous": 4.57,
-      "delta_pct": -8
+      "current": 3.85,
+      "previous": 4.44,
+      "delta_pct": -13
     },
     "cpc": {
-      "current": 0.41,
-      "previous": 0.4,
-      "delta_pct": 2
+      "current": 0.44,
+      "previous": 0.41,
+      "delta_pct": 7
     },
     "thruplay": {
-      "current": 2200,
-      "previous": 2045,
-      "delta_pct": 8
+      "current": 2120,
+      "previous": 2163,
+      "delta_pct": -2
     },
     "frequency": {
-      "current": 1.35,
-      "previous": 1.33,
-      "delta_pct": 2
+      "current": 1.33,
+      "previous": 1.34,
+      "delta_pct": -1
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
         "current": 13,
-        "previous": 18,
-        "delta_pct": -28
+        "previous": 17,
+        "delta_pct": -24
       },
       "cost": {
-        "current": 29.17,
-        "previous": 21.1,
-        "delta_pct": 38
+        "current": 28.73,
+        "previous": 22.43,
+        "delta_pct": 28
       },
       "top_creative": {
         "name": "Corte",
-        "value": 12
+        "value": 10
       }
     },
     "instagram_visits": {
@@ -98,93 +98,93 @@
   "top_creatives": [
     {
       "name": "Corte",
-      "impressions": 7909,
-      "reach": 6129,
-      "clicks": 200,
-      "messages": 12,
+      "impressions": 6840,
+      "reach": 5403,
+      "clicks": 173,
+      "messages": 10,
       "ctr": 2.53,
-      "thruplay": 322
+      "thruplay": 272
     },
     {
       "name": "Seu cabelo - reconhecimento",
-      "impressions": 5892,
-      "reach": 5414,
-      "clicks": 115,
+      "impressions": 6076,
+      "reach": 5547,
+      "clicks": 109,
       "messages": 0,
-      "ctr": 1.95,
-      "thruplay": 1125
+      "ctr": 1.79,
+      "thruplay": 1150
     },
     {
       "name": "Quem vive",
-      "impressions": 3798,
-      "reach": 2643,
-      "clicks": 513,
+      "impressions": 4106,
+      "reach": 3088,
+      "clicks": 452,
       "messages": 0,
-      "ctr": 13.51,
+      "ctr": 11.01,
       "thruplay": 0
     },
     {
       "name": "O poder da transformação",
-      "impressions": 1807,
-      "reach": 1253,
-      "clicks": 40,
+      "impressions": 1387,
+      "reach": 1011,
+      "clicks": 34,
       "messages": 1,
-      "ctr": 2.21,
-      "thruplay": 118
+      "ctr": 2.45,
+      "thruplay": 82
+    },
+    {
+      "name": "Um bom corte começa antes da tesoura",
+      "impressions": 1223,
+      "reach": 967,
+      "clicks": 26,
+      "messages": 2,
+      "ctr": 2.13,
+      "thruplay": 66
     },
     {
       "name": "Curto com textura",
-      "impressions": 571,
-      "reach": 483,
-      "clicks": 13,
+      "impressions": 746,
+      "reach": 621,
+      "clicks": 17,
       "messages": 0,
       "ctr": 2.28,
       "thruplay": 0
     },
     {
-      "name": "Um pouco que vivi",
-      "impressions": 491,
-      "reach": 263,
-      "clicks": 3,
-      "messages": 0,
-      "ctr": 0.61,
-      "thruplay": 360
-    },
-    {
       "name": "Sextou",
-      "impressions": 401,
-      "reach": 377,
-      "clicks": 20,
+      "impressions": 467,
+      "reach": 434,
+      "clicks": 22,
       "messages": 0,
-      "ctr": 4.99,
+      "ctr": 4.71,
       "thruplay": 9
     },
     {
-      "name": "Beleza à brasileira",
-      "impressions": 267,
-      "reach": 118,
-      "clicks": 0,
+      "name": "Um pouco que vivi",
+      "impressions": 457,
+      "reach": 263,
+      "clicks": 2,
       "messages": 0,
-      "ctr": 0,
-      "thruplay": 234
+      "ctr": 0.44,
+      "thruplay": 330
     },
     {
       "name": "Tem lugares",
-      "impressions": 262,
-      "reach": 239,
-      "clicks": 10,
+      "impressions": 241,
+      "reach": 221,
+      "clicks": 9,
       "messages": 0,
-      "ctr": 3.82,
+      "ctr": 3.73,
       "thruplay": 4
     },
     {
-      "name": "Um bom corte começa antes da tesoura",
-      "impressions": 246,
-      "reach": 218,
-      "clicks": 4,
+      "name": "Beleza à brasileira",
+      "impressions": 223,
+      "reach": 111,
+      "clicks": 0,
       "messages": 0,
-      "ctr": 1.63,
-      "thruplay": 12
+      "ctr": 0,
+      "thruplay": 191
     }
   ],
   "demographics": {
@@ -196,19 +196,17 @@
     "age": {
       "18-24": 0,
       "25-34": 37,
-      "35-44": 29,
-      "45-54": 10,
+      "35-44": 28,
+      "45-54": 11,
       "55-64": 12,
       "65+": 12
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 1312.38,
+    "balance_brl": 1400.12,
     "balance_low": false,
     "account_disabled": false
   },
-  "auto_flags": [
-    "creative_concentration_over_80"
-  ]
+  "auto_flags": []
 }

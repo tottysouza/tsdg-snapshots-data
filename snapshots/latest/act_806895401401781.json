@@ -4,61 +4,61 @@
     "account_name": "Espaçolaser Bragança",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-09T23:05:06.587Z",
+    "generated_at": "2026-12-11T01:04:30.970Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-02",
-      "until": "2026-12-08",
-      "label_pt": "2 dez a 8 dez"
+      "since": "2026-12-03",
+      "until": "2026-12-09",
+      "label_pt": "3 dez a 9 dez"
     },
     "previous": {
-      "since": "2026-11-25",
-      "until": "2026-12-01"
+      "since": "2026-11-26",
+      "until": "2026-12-02"
     }
   },
   "totals": {
     "spend": {
       "current": 0,
-      "previous": 432.29,
+      "previous": 340.97,
       "delta_pct": -100
     },
     "impressions": {
       "current": 0,
-      "previous": 36721,
+      "previous": 29055,
       "delta_pct": -100
     },
     "reach": {
       "current": 0,
-      "previous": 23272,
+      "previous": 19413,
       "delta_pct": -100
     },
     "clicks": {
       "current": 0,
-      "previous": 419,
+      "previous": 326,
       "delta_pct": -100
     },
     "ctr": {
       "current": null,
-      "previous": 1.14,
+      "previous": 1.12,
       "delta_pct": null
     },
     "cpc": {
       "current": 0,
-      "previous": 1.03,
+      "previous": 1.05,
       "delta_pct": -100
     },
     "thruplay": {
       "current": 0,
-      "previous": 1263,
+      "previous": 967,
       "delta_pct": -100
     },
     "frequency": {
       "current": 0,
-      "previous": 1.58,
+      "previous": 1.5,
       "delta_pct": -100
     }
   },
@@ -66,12 +66,12 @@
     "whatsapp_messages": {
       "count": {
         "current": 0,
-        "previous": 37,
+        "previous": 29,
         "delta_pct": -100
       },
       "cost": {
         "current": null,
-        "previous": 11.68,
+        "previous": 11.76,
         "delta_pct": null
       },
       "top_creative": null
@@ -110,7 +110,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 312.31,
+    "balance_brl": 40.93,
     "balance_low": false,
     "account_disabled": false
   },
