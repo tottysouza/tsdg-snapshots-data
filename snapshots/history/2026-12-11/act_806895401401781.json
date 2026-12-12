@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "account_id": "act_806895401401781",
+    "account_name": "Espaçolaser Bragança",
+    "segment": "LASER",
+    "template": "LASER",
+    "generated_at": "2026-12-12T01:09:40.194Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-04",
+      "until": "2026-12-10",
+      "label_pt": "4 dez a 10 dez"
+    },
+    "previous": {
+      "since": "2026-11-27",
+      "until": "2026-12-03"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 59.57,
+      "previous": 263.1,
+      "delta_pct": -77
+    },
+    "impressions": {
+      "current": 5092,
+      "previous": 22822,
+      "delta_pct": -78
+    },
+    "reach": {
+      "current": 4518,
+      "previous": 15934,
+      "delta_pct": -72
+    },
+    "clicks": {
+      "current": 57,
+      "previous": 258,
+      "delta_pct": -78
+    },
+    "ctr": {
+      "current": 1.12,
+      "previous": 1.13,
+      "delta_pct": -1
+    },
+    "cpc": {
+      "current": 1.05,
+      "previous": 1.02,
+      "delta_pct": 3
+    },
+    "thruplay": {
+      "current": 226,
+      "previous": 773,
+      "delta_pct": -71
+    },
+    "frequency": {
+      "current": 1.13,
+      "previous": 1.43,
+      "delta_pct": -21
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 6,
+        "previous": 26,
+        "delta_pct": -77
+      },
+      "cost": {
+        "current": 9.93,
+        "previous": 10.12,
+        "delta_pct": -2
+      },
+      "top_creative": {
+        "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
+        "value": 2
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
+      "impressions": 1436,
+      "reach": 1218,
+      "clicks": 7,
+      "messages": 2,
+      "ctr": 0.49,
+      "thruplay": 20
+    },
+    {
+      "name": "A Black da Líder",
+      "impressions": 1284,
+      "reach": 1231,
+      "clicks": 18,
+      "messages": 0,
+      "ctr": 1.4,
+      "thruplay": 1
+    },
+    {
+      "name": "[NOV] 3 sessões grátis",
+      "impressions": 853,
+      "reach": 769,
+      "clicks": 7,
+      "messages": 0,
+      "ctr": 0.82,
+      "thruplay": 19
+    },
+    {
+      "name": "[NOV] TOPO 3 sessões",
+      "impressions": 593,
+      "reach": 579,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 1.01,
+      "thruplay": 178
+    },
+    {
+      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
+      "impressions": 449,
+      "reach": 349,
+      "clicks": 7,
+      "messages": 2,
+      "ctr": 1.56,
+      "thruplay": 0
+    },
+    {
+      "name": "AD01 | Consultor | Copy A emocional | arte oficial",
+      "impressions": 255,
+      "reach": 192,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 1.96,
+      "thruplay": 0
+    },
+    {
+      "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
+      "impressions": 112,
+      "reach": 88,
+      "clicks": 5,
+      "messages": 2,
+      "ctr": 4.46,
+      "thruplay": 0
+    },
+    {
+      "name": "[BLACK 04] 01 80% OFF",
+      "impressions": 97,
+      "reach": 89,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 2.06,
+      "thruplay": 0
+    },
+    {
+      "name": "A Black da Líder",
+      "impressions": 13,
+      "reach": 13,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 8
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 72,
+      "male_pct": 28,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 4,
+      "25-34": 32,
+      "35-44": 26,
+      "45-54": 17,
+      "55-64": 11,
+      "65+": 10
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 97.28,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50"
+  ]
+}
