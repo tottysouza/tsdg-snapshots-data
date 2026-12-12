@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_166071522",
+    "account_name": "BIOMA Valéria Alleoni",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-12T23:42:15.006Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-05",
+      "until": "2026-12-11",
+      "label_pt": "5 dez a 11 dez"
+    },
+    "previous": {
+      "since": "2026-11-28",
+      "until": "2026-12-04"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 585.2,
+      "previous": 384.81,
+      "delta_pct": 52
+    },
+    "impressions": {
+      "current": 36457,
+      "previous": 27358,
+      "delta_pct": 33
+    },
+    "reach": {
+      "current": 20590,
+      "previous": 17959,
+      "delta_pct": 15
+    },
+    "clicks": {
+      "current": 958,
+      "previous": 752,
+      "delta_pct": 27
+    },
+    "ctr": {
+      "current": 2.63,
+      "previous": 2.75,
+      "delta_pct": -4
+    },
+    "cpc": {
+      "current": 0.61,
+      "previous": 0.51,
+      "delta_pct": 20
+    },
+    "thruplay": {
+      "current": 1800,
+      "previous": 1584,
+      "delta_pct": 14
+    },
+    "frequency": {
+      "current": 1.77,
+      "previous": 1.52,
+      "delta_pct": 16
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 35,
+        "previous": 21,
+        "delta_pct": 67
+      },
+      "cost": {
+        "current": 16.72,
+        "previous": 18.32,
+        "delta_pct": -9
+      },
+      "top_creative": {
+        "name": "O Meu Corte Saudável",
+        "value": 7
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-03_M_CAR_OFERTA_CampanhasDezembro",
+      "impressions": 6448,
+      "reach": 5284,
+      "clicks": 134,
+      "messages": 0,
+      "ctr": 2.08,
+      "thruplay": 0
+    },
+    {
+      "name": "Ontem",
+      "impressions": 5016,
+      "reach": 4337,
+      "clicks": 122,
+      "messages": 0,
+      "ctr": 2.43,
+      "thruplay": 674
+    },
+    {
+      "name": "2026-11-27_F_REEL_CONSULTORIA_CorteReferencia",
+      "impressions": 2714,
+      "reach": 1948,
+      "clicks": 49,
+      "messages": 0,
+      "ctr": 1.81,
+      "thruplay": 145
+    },
+    {
+      "name": "Moreno iluminado",
+      "impressions": 2477,
+      "reach": 2203,
+      "clicks": 60,
+      "messages": 0,
+      "ctr": 2.42,
+      "thruplay": 7
+    },
+    {
+      "name": "Quase 50 anos",
+      "impressions": 1739,
+      "reach": 1630,
+      "clicks": 58,
+      "messages": 0,
+      "ctr": 3.34,
+      "thruplay": 448
+    },
+    {
+      "name": "O Meu Corte Saudável",
+      "impressions": 1697,
+      "reach": 1033,
+      "clicks": 57,
+      "messages": 7,
+      "ctr": 3.36,
+      "thruplay": 137
+    },
+    {
+      "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
+      "impressions": 1491,
+      "reach": 1126,
+      "clicks": 66,
+      "messages": 4,
+      "ctr": 4.43,
+      "thruplay": 0
+    },
+    {
+      "name": "De Paris ao Rio",
+      "impressions": 1455,
+      "reach": 1406,
+      "clicks": 36,
+      "messages": 0,
+      "ctr": 2.47,
+      "thruplay": 255
+    },
+    {
+      "name": "2026-11-12_F_REEL_BASTIDOR-quente_NossaVibe",
+      "impressions": 1435,
+      "reach": 823,
+      "clicks": 54,
+      "messages": 4,
+      "ctr": 3.76,
+      "thruplay": 119
+    },
+    {
+      "name": "2026-11-17_F_IMG_PROVA-solucao_CurtoAvermelhado",
+      "impressions": 1357,
+      "reach": 1090,
+      "clicks": 46,
+      "messages": 0,
+      "ctr": 3.39,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 84,
+      "male_pct": 16,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 9,
+      "35-44": 13,
+      "45-54": 19,
+      "55-64": 27,
+      "65+": 32
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 917.89,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50"
+  ]
+}

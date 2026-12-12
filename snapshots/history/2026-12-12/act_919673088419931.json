@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_919673088419931",
+    "account_name": "BIOMA Silvio Amaral",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-12T23:41:26.931Z",
+    "fetch_status": "partial",
+    "fetch_source": "github_actions",
+    "notes": [
+      "previous: timeout 25s"
+    ]
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-05",
+      "until": "2026-12-11",
+      "label_pt": "5 dez a 11 dez"
+    },
+    "previous": {
+      "since": "2026-11-28",
+      "until": "2026-12-04"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 825.59,
+      "previous": null,
+      "delta_pct": null
+    },
+    "impressions": {
+      "current": 28747,
+      "previous": null,
+      "delta_pct": null
+    },
+    "reach": {
+      "current": 15401,
+      "previous": null,
+      "delta_pct": null
+    },
+    "clicks": {
+      "current": 757,
+      "previous": null,
+      "delta_pct": null
+    },
+    "ctr": {
+      "current": 2.63,
+      "previous": null,
+      "delta_pct": null
+    },
+    "cpc": {
+      "current": 1.09,
+      "previous": null,
+      "delta_pct": null
+    },
+    "thruplay": {
+      "current": 812,
+      "previous": null,
+      "delta_pct": null
+    },
+    "frequency": {
+      "current": 1.87,
+      "previous": null,
+      "delta_pct": null
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 34,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": 24.28,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "2026-11-12_FUNDO_REELS_PROVA-quente_ombros",
+        "value": 7
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Castanho + tons",
+      "impressions": 4997,
+      "reach": 3492,
+      "clicks": 109,
+      "messages": 5,
+      "ctr": 2.18,
+      "thruplay": 128
+    },
+    {
+      "name": "Comprimento",
+      "impressions": 3650,
+      "reach": 3307,
+      "clicks": 156,
+      "messages": 0,
+      "ctr": 4.27,
+      "thruplay": 316
+    },
+    {
+      "name": "MP | REDUTORES A · Menos volume, mais leveza",
+      "impressions": 3382,
+      "reach": 2060,
+      "clicks": 92,
+      "messages": 2,
+      "ctr": 2.72,
+      "thruplay": 4
+    },
+    {
+      "name": "2026-11-12_FUNDO_REELS_PROVA-quente_ombros",
+      "impressions": 3102,
+      "reach": 1916,
+      "clicks": 120,
+      "messages": 7,
+      "ctr": 3.87,
+      "thruplay": 283
+    },
+    {
+      "name": "MP | NUTRIÇÃO DETOX B · Começa na raiz",
+      "impressions": 2931,
+      "reach": 1924,
+      "clicks": 30,
+      "messages": 2,
+      "ctr": 1.02,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | LOIROS B · Cada loiro é único",
+      "impressions": 2758,
+      "reach": 1756,
+      "clicks": 53,
+      "messages": 6,
+      "ctr": 1.92,
+      "thruplay": 2
+    },
+    {
+      "name": "2026-11-12_FUNDO_FOTO_PROVA-frio_loiro-luminoso",
+      "impressions": 2084,
+      "reach": 1370,
+      "clicks": 42,
+      "messages": 1,
+      "ctr": 2.02,
+      "thruplay": 0
+    },
+    {
+      "name": "Castanho + tons — Cópia",
+      "impressions": 1851,
+      "reach": 943,
+      "clicks": 72,
+      "messages": 7,
+      "ctr": 3.89,
+      "thruplay": 54
+    },
+    {
+      "name": "MP | NUTRIÇÃO DETOX C · A partir de R$ 411",
+      "impressions": 773,
+      "reach": 486,
+      "clicks": 17,
+      "messages": 4,
+      "ctr": 2.2,
+      "thruplay": 2
+    },
+    {
+      "name": "MP | LOIROS A · Loiro iluminado, fio forte",
+      "impressions": 755,
+      "reach": 552,
+      "clicks": 13,
+      "messages": 0,
+      "ctr": 1.72,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 94,
+      "male_pct": 6,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 21,
+      "35-44": 25,
+      "45-54": 24,
+      "55-64": 18,
+      "65+": 12
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 3113.09,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}
