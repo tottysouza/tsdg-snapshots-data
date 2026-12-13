@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Bragança",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-12T23:42:22.093Z",
+    "generated_at": "2026-12-13T23:30:01.449Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-05",
-      "until": "2026-12-11",
-      "label_pt": "5 dez a 11 dez"
+      "since": "2026-12-06",
+      "until": "2026-12-12",
+      "label_pt": "6 dez a 12 dez"
     },
     "previous": {
-      "since": "2026-11-28",
-      "until": "2026-12-04"
+      "since": "2026-11-29",
+      "until": "2026-12-05"
     }
   },
   "totals": {
     "spend": {
-      "current": 158.59,
-      "previous": 182.49,
-      "delta_pct": -13
+      "current": 196.55,
+      "previous": 113.55,
+      "delta_pct": 73
     },
     "impressions": {
-      "current": 12949,
-      "previous": 16707,
-      "delta_pct": -22
+      "current": 15861,
+      "previous": 10205,
+      "delta_pct": 55
     },
     "reach": {
-      "current": 10110,
-      "previous": 12776,
-      "delta_pct": -21
+      "current": 11645,
+      "previous": 8342,
+      "delta_pct": 40
     },
     "clicks": {
-      "current": 135,
-      "previous": 178,
-      "delta_pct": -24
+      "current": 163,
+      "previous": 111,
+      "delta_pct": 47
     },
     "ctr": {
-      "current": 1.04,
-      "previous": 1.07,
-      "delta_pct": -3
+      "current": 1.03,
+      "previous": 1.09,
+      "delta_pct": -6
     },
     "cpc": {
-      "current": 1.17,
-      "previous": 1.03,
-      "delta_pct": 14
+      "current": 1.21,
+      "previous": 1.02,
+      "delta_pct": 19
     },
     "thruplay": {
-      "current": 481,
-      "previous": 569,
-      "delta_pct": -15
+      "current": 585,
+      "previous": 365,
+      "delta_pct": 60
     },
     "frequency": {
-      "current": 1.28,
-      "previous": 1.31,
-      "delta_pct": -2
+      "current": 1.36,
+      "previous": 1.22,
+      "delta_pct": 11
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 14,
-        "previous": 14,
-        "delta_pct": 0
+        "current": 20,
+        "previous": 9,
+        "delta_pct": 122
       },
       "cost": {
-        "current": 11.33,
-        "previous": 13.04,
-        "delta_pct": -13
+        "current": 9.83,
+        "previous": 12.62,
+        "delta_pct": -22
       },
       "top_creative": {
         "name": "[NOV] 3 sessões grátis",
-        "value": 5
+        "value": 7
       }
     },
     "instagram_visits": {
@@ -97,22 +97,31 @@
   },
   "top_creatives": [
     {
-      "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
-      "impressions": 2919,
-      "reach": 2291,
-      "clicks": 16,
-      "messages": 2,
-      "ctr": 0.55,
-      "thruplay": 49
+      "name": "[NOV] 3 sessões grátis",
+      "impressions": 3353,
+      "reach": 2586,
+      "clicks": 27,
+      "messages": 7,
+      "ctr": 0.81,
+      "thruplay": 74
     },
     {
-      "name": "[NOV] 3 sessões grátis",
-      "impressions": 2891,
-      "reach": 2315,
-      "clicks": 22,
-      "messages": 5,
-      "ctr": 0.76,
-      "thruplay": 62
+      "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
+      "impressions": 3307,
+      "reach": 2513,
+      "clicks": 16,
+      "messages": 2,
+      "ctr": 0.48,
+      "thruplay": 55
+    },
+    {
+      "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
+      "impressions": 2454,
+      "reach": 2031,
+      "clicks": 23,
+      "messages": 3,
+      "ctr": 0.94,
+      "thruplay": 151
     },
     {
       "name": "A Black da Líder",
@@ -124,13 +133,13 @@
       "thruplay": 1
     },
     {
-      "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
-      "impressions": 1031,
-      "reach": 900,
-      "clicks": 10,
-      "messages": 0,
-      "ctr": 0.97,
-      "thruplay": 65
+      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
+      "impressions": 1198,
+      "reach": 676,
+      "clicks": 20,
+      "messages": 4,
+      "ctr": 1.67,
+      "thruplay": 0
     },
     {
       "name": "Mudamos para te atender",
@@ -139,15 +148,6 @@
       "clicks": 12,
       "messages": 0,
       "ctr": 1.22,
-      "thruplay": 0
-    },
-    {
-      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
-      "impressions": 937,
-      "reach": 584,
-      "clicks": 14,
-      "messages": 4,
-      "ctr": 1.49,
       "thruplay": 0
     },
     {
@@ -161,20 +161,20 @@
     },
     {
       "name": "AD01 | Consultor | Copy A emocional | arte oficial",
-      "impressions": 568,
-      "reach": 355,
-      "clicks": 11,
-      "messages": 1,
-      "ctr": 1.94,
+      "impressions": 775,
+      "reach": 439,
+      "clicks": 14,
+      "messages": 2,
+      "ctr": 1.81,
       "thruplay": 0
     },
     {
       "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
-      "impressions": 406,
-      "reach": 277,
-      "clicks": 13,
+      "impressions": 577,
+      "reach": 348,
+      "clicks": 14,
       "messages": 2,
-      "ctr": 3.2,
+      "ctr": 2.43,
       "thruplay": 0
     },
     {
@@ -189,26 +189,27 @@
   ],
   "demographics": {
     "gender": {
-      "female_pct": 73,
-      "male_pct": 27,
-      "unknown_pct": 0
+      "female_pct": 70,
+      "male_pct": 29,
+      "unknown_pct": 1
     },
     "age": {
       "18-24": 4,
-      "25-34": 37,
+      "25-34": 39,
       "35-44": 27,
       "45-54": 16,
-      "55-64": 9,
-      "65+": 7
+      "55-64": 8,
+      "65+": 6
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 31.75,
+    "balance_brl": 44.1,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
+    "spend_delta_over_50",
     "balance_low"
   ]
 }
