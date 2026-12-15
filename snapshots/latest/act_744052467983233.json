@@ -4,79 +4,79 @@
     "account_name": "BIOMA Sense",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-13T23:28:47.749Z",
+    "generated_at": "2026-12-15T04:27:14.321Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-06",
-      "until": "2026-12-12",
-      "label_pt": "6 dez a 12 dez"
+      "since": "2026-12-08",
+      "until": "2026-12-14",
+      "label_pt": "8 dez a 14 dez"
     },
     "previous": {
-      "since": "2026-11-29",
-      "until": "2026-12-05"
+      "since": "2026-12-01",
+      "until": "2026-12-07"
     }
   },
   "totals": {
     "spend": {
-      "current": 209.22,
-      "previous": 209.98,
-      "delta_pct": 0
+      "current": 203.76,
+      "previous": 209.2,
+      "delta_pct": -3
     },
     "impressions": {
-      "current": 6839,
-      "previous": 7328,
+      "current": 6661,
+      "previous": 7194,
       "delta_pct": -7
     },
     "reach": {
-      "current": 4332,
-      "previous": 4767,
-      "delta_pct": -9
+      "current": 4256,
+      "previous": 4533,
+      "delta_pct": -6
     },
     "clicks": {
-      "current": 187,
-      "previous": 214,
-      "delta_pct": -13
+      "current": 169,
+      "previous": 244,
+      "delta_pct": -31
     },
     "ctr": {
-      "current": 2.73,
-      "previous": 2.92,
-      "delta_pct": -7
+      "current": 2.54,
+      "previous": 3.39,
+      "delta_pct": -25
     },
     "cpc": {
-      "current": 1.12,
-      "previous": 0.98,
-      "delta_pct": 14
+      "current": 1.21,
+      "previous": 0.86,
+      "delta_pct": 41
     },
     "thruplay": {
-      "current": 489,
-      "previous": 535,
-      "delta_pct": -9
+      "current": 453,
+      "previous": 547,
+      "delta_pct": -17
     },
     "frequency": {
-      "current": 1.58,
-      "previous": 1.54,
-      "delta_pct": 3
+      "current": 1.57,
+      "previous": 1.59,
+      "delta_pct": -1
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 16,
-        "previous": 13,
-        "delta_pct": 23
+        "current": 18,
+        "previous": 10,
+        "delta_pct": 80
       },
       "cost": {
-        "current": 13.08,
-        "previous": 16.15,
-        "delta_pct": -19
+        "current": 11.32,
+        "previous": 20.92,
+        "delta_pct": -46
       },
       "top_creative": {
         "name": "Tem lugares",
-        "value": 11
+        "value": 12
       }
     },
     "instagram_visits": {
@@ -98,35 +98,35 @@
   "top_creatives": [
     {
       "name": "Tem lugares",
-      "impressions": 3641,
-      "reach": 2998,
-      "clicks": 121,
-      "messages": 1,
-      "ctr": 3.32,
-      "thruplay": 264
+      "impressions": 3517,
+      "reach": 2981,
+      "clicks": 105,
+      "messages": 2,
+      "ctr": 2.99,
+      "thruplay": 254
     },
     {
       "name": "Tem lugares",
-      "impressions": 2769,
-      "reach": 1351,
-      "clicks": 56,
-      "messages": 11,
-      "ctr": 2.02,
-      "thruplay": 195
+      "impressions": 2698,
+      "reach": 1347,
+      "clicks": 54,
+      "messages": 12,
+      "ctr": 2,
+      "thruplay": 168
     },
     {
       "name": "Valorizar a Beleza",
-      "impressions": 402,
-      "reach": 166,
+      "impressions": 425,
+      "reach": 191,
       "clicks": 10,
       "messages": 4,
-      "ctr": 2.49,
-      "thruplay": 29
+      "ctr": 2.35,
+      "thruplay": 30
     },
     {
       "name": "Valorizar a beleza",
-      "impressions": 27,
-      "reach": 25,
+      "impressions": 21,
+      "reach": 21,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -135,22 +135,22 @@
   ],
   "demographics": {
     "gender": {
-      "female_pct": 95,
-      "male_pct": 4,
+      "female_pct": 94,
+      "male_pct": 5,
       "unknown_pct": 1
     },
     "age": {
       "18-24": 0,
-      "25-34": 24,
-      "35-44": 26,
+      "25-34": 25,
+      "35-44": 27,
       "45-54": 23,
-      "55-64": 17,
-      "65+": 10
+      "55-64": 16,
+      "65+": 9
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 48.22,
+    "balance_brl": 81.23,
     "balance_low": false,
     "account_disabled": false
   },

@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_2353518435060586",
+    "account_name": "BIOMA Elizete Corrêa",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-15T04:27:06.540Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-08",
+      "until": "2026-12-14",
+      "label_pt": "8 dez a 14 dez"
+    },
+    "previous": {
+      "since": "2026-12-01",
+      "until": "2026-12-07"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 449.63,
+      "previous": 454.79,
+      "delta_pct": -1
+    },
+    "impressions": {
+      "current": 29775,
+      "previous": 31092,
+      "delta_pct": -4
+    },
+    "reach": {
+      "current": 22355,
+      "previous": 24334,
+      "delta_pct": -8
+    },
+    "clicks": {
+      "current": 840,
+      "previous": 911,
+      "delta_pct": -8
+    },
+    "ctr": {
+      "current": 2.82,
+      "previous": 2.93,
+      "delta_pct": -4
+    },
+    "cpc": {
+      "current": 0.54,
+      "previous": 0.5,
+      "delta_pct": 8
+    },
+    "thruplay": {
+      "current": 6318,
+      "previous": 7268,
+      "delta_pct": -13
+    },
+    "frequency": {
+      "current": 1.33,
+      "previous": 1.28,
+      "delta_pct": 4
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 48,
+        "previous": 49,
+        "delta_pct": -2
+      },
+      "cost": {
+        "current": 9.37,
+        "previous": 9.28,
+        "delta_pct": 1
+      },
+      "top_creative": {
+        "name": "Morena iluminada",
+        "value": 26
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Sobre curtinho",
+      "impressions": 12009,
+      "reach": 10759,
+      "clicks": 56,
+      "messages": 0,
+      "ctr": 0.47,
+      "thruplay": 4756
+    },
+    {
+      "name": "Morena iluminada",
+      "impressions": 7641,
+      "reach": 4987,
+      "clicks": 310,
+      "messages": 26,
+      "ctr": 4.06,
+      "thruplay": 485
+    },
+    {
+      "name": "Devolvendo os cachos",
+      "impressions": 4201,
+      "reach": 2390,
+      "clicks": 266,
+      "messages": 13,
+      "ctr": 6.33,
+      "thruplay": 527
+    },
+    {
+      "name": "Sua transição",
+      "impressions": 3142,
+      "reach": 2599,
+      "clicks": 101,
+      "messages": 0,
+      "ctr": 3.21,
+      "thruplay": 169
+    },
+    {
+      "name": "Corte",
+      "impressions": 2123,
+      "reach": 1679,
+      "clicks": 94,
+      "messages": 8,
+      "ctr": 4.43,
+      "thruplay": 304
+    },
+    {
+      "name": "Começamos com — Cópia",
+      "impressions": 185,
+      "reach": 173,
+      "clicks": 7,
+      "messages": 1,
+      "ctr": 3.78,
+      "thruplay": 0
+    },
+    {
+      "name": "Protocolo terra fértil",
+      "impressions": 176,
+      "reach": 155,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 4
+    },
+    {
+      "name": "Coloração 100% vegetal",
+      "impressions": 164,
+      "reach": 152,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 63
+    },
+    {
+      "name": "E se você pudesse (color veg)",
+      "impressions": 77,
+      "reach": 72,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 5.19,
+      "thruplay": 6
+    },
+    {
+      "name": "O mês pegando fogo",
+      "impressions": 30,
+      "reach": 23,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 6.67,
+      "thruplay": 2
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 91,
+      "male_pct": 9,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 7,
+      "35-44": 12,
+      "45-54": 19,
+      "55-64": 29,
+      "65+": 33
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 184.39,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}
