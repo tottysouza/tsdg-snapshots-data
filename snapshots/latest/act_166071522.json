@@ -4,7 +4,7 @@
     "account_name": "BIOMA Valéria Alleoni",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T03:28:15.827Z",
+    "generated_at": "2026-12-16T18:39:57.367Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,29 +22,29 @@
   },
   "totals": {
     "spend": {
-      "current": 707.81,
+      "current": 708.44,
       "previous": 492.99,
       "delta_pct": 44
     },
     "impressions": {
-      "current": 40198,
+      "current": 40288,
       "previous": 35559,
       "delta_pct": 13
     },
     "reach": {
-      "current": 20209,
+      "current": 20222,
       "previous": 21527,
       "delta_pct": -6
     },
     "clicks": {
-      "current": 1055,
+      "current": 1058,
       "previous": 928,
       "delta_pct": 14
     },
     "ctr": {
-      "current": 2.62,
+      "current": 2.63,
       "previous": 2.61,
-      "delta_pct": 0
+      "delta_pct": 1
     },
     "cpc": {
       "current": 0.67,
@@ -52,7 +52,7 @@
       "delta_pct": 26
     },
     "thruplay": {
-      "current": 2020,
+      "current": 2021,
       "previous": 1929,
       "delta_pct": 5
     },
@@ -70,7 +70,7 @@
         "delta_pct": 83
       },
       "cost": {
-        "current": 13.35,
+        "current": 13.37,
         "previous": 17,
         "delta_pct": -21
       },
@@ -98,16 +98,16 @@
   "top_creatives": [
     {
       "name": "2026-12-03_M_CAR_OFERTA_CampanhasDezembro",
-      "impressions": 9724,
-      "reach": 6184,
-      "clicks": 205,
+      "impressions": 9761,
+      "reach": 6217,
+      "clicks": 206,
       "messages": 0,
       "ctr": 2.11,
       "thruplay": 0
     },
     {
       "name": "2026-11-27_F_REEL_CONSULTORIA_CorteReferencia",
-      "impressions": 4992,
+      "impressions": 4994,
       "reach": 3165,
       "clicks": 97,
       "messages": 5,
@@ -116,21 +116,21 @@
     },
     {
       "name": "Quase 50 anos",
-      "impressions": 3503,
-      "reach": 3298,
-      "clicks": 100,
+      "impressions": 3526,
+      "reach": 3311,
+      "clicks": 101,
       "messages": 1,
-      "ctr": 2.85,
+      "ctr": 2.86,
       "thruplay": 865
     },
     {
       "name": "O Meu Corte Saudável",
-      "impressions": 3288,
-      "reach": 1749,
+      "impressions": 3298,
+      "reach": 1756,
       "clicks": 113,
       "messages": 11,
-      "ctr": 3.44,
-      "thruplay": 267
+      "ctr": 3.43,
+      "thruplay": 268
     },
     {
       "name": "Ontem",
@@ -152,7 +152,7 @@
     },
     {
       "name": "2026-11-12_F_REEL_BASTIDOR-quente_NossaVibe",
-      "impressions": 2287,
+      "impressions": 2288,
       "reach": 1147,
       "clicks": 91,
       "messages": 8,
@@ -161,16 +161,16 @@
     },
     {
       "name": "2026-12-09_F_IMG_OFERTA_LoirosReveillon-A",
-      "impressions": 1987,
-      "reach": 972,
+      "impressions": 1991,
+      "reach": 975,
       "clicks": 51,
       "messages": 3,
-      "ctr": 2.57,
+      "ctr": 2.56,
       "thruplay": 0
     },
     {
       "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
-      "impressions": 1601,
+      "impressions": 1602,
       "reach": 1229,
       "clicks": 69,
       "messages": 3,
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 1257.95,
+    "balance_brl": 1313.77,
     "balance_low": false,
     "account_disabled": false
   },

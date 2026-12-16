@@ -4,7 +4,7 @@
     "account_name": "BIOMA Jackeline",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T03:26:38.131Z",
+    "generated_at": "2026-12-16T18:38:22.276Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,12 +22,12 @@
   },
   "totals": {
     "spend": {
-      "current": 481.74,
+      "current": 481.83,
       "previous": 379.24,
       "delta_pct": 27
     },
     "impressions": {
-      "current": 25935,
+      "current": 25951,
       "previous": 21927,
       "delta_pct": 18
     },
@@ -98,8 +98,8 @@
   "top_creatives": [
     {
       "name": "Seu cabelo - reconhecimento",
-      "impressions": 6448,
-      "reach": 5842,
+      "impressions": 6457,
+      "reach": 5845,
       "clicks": 109,
       "messages": 2,
       "ctr": 1.69,
@@ -107,8 +107,8 @@
     },
     {
       "name": "Curto com textura",
-      "impressions": 5206,
-      "reach": 3503,
+      "impressions": 5208,
+      "reach": 3506,
       "clicks": 146,
       "messages": 6,
       "ctr": 2.8,
@@ -116,7 +116,7 @@
     },
     {
       "name": "Um bom corte começa antes da tesoura",
-      "impressions": 3117,
+      "impressions": 3118,
       "reach": 2083,
       "clicks": 67,
       "messages": 6,
@@ -152,16 +152,16 @@
     },
     {
       "name": "Festas A | Make e penteado com a Jacke",
-      "impressions": 1170,
+      "impressions": 1171,
       "reach": 809,
       "clicks": 36,
       "messages": 3,
-      "ctr": 3.08,
+      "ctr": 3.07,
       "thruplay": 0
     },
     {
       "name": "Fim de ano A | Programação especial",
-      "impressions": 880,
+      "impressions": 881,
       "reach": 348,
       "clicks": 15,
       "messages": 1,
@@ -170,7 +170,7 @@
     },
     {
       "name": "Um pouco que vivi",
-      "impressions": 642,
+      "impressions": 643,
       "reach": 422,
       "clicks": 4,
       "messages": 0,
@@ -179,7 +179,7 @@
     },
     {
       "name": "Natal B | Presente que vira cuidado",
-      "impressions": 633,
+      "impressions": 634,
       "reach": 369,
       "clicks": 15,
       "messages": 3,
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 285.32,
+    "balance_brl": 336.2,
     "balance_low": false,
     "account_disabled": false
   },

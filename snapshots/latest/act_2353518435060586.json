@@ -4,7 +4,7 @@
     "account_name": "BIOMA Elizete Corrêa",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T03:26:34.818Z",
+    "generated_at": "2026-12-16T18:38:19.863Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,27 +22,27 @@
   },
   "totals": {
     "spend": {
-      "current": 457.89,
+      "current": 458.63,
       "previous": 456.69,
       "delta_pct": 0
     },
     "impressions": {
-      "current": 30113,
+      "current": 30166,
       "previous": 31189,
       "delta_pct": -3
     },
     "reach": {
-      "current": 22381,
+      "current": 22396,
       "previous": 24037,
       "delta_pct": -7
     },
     "clicks": {
-      "current": 873,
+      "current": 878,
       "previous": 914,
       "delta_pct": -4
     },
     "ctr": {
-      "current": 2.9,
+      "current": 2.91,
       "previous": 2.93,
       "delta_pct": -1
     },
@@ -52,7 +52,7 @@
       "delta_pct": 4
     },
     "thruplay": {
-      "current": 6350,
+      "current": 6358,
       "previous": 7128,
       "delta_pct": -11
     },
@@ -70,7 +70,7 @@
         "delta_pct": 10
       },
       "cost": {
-        "current": 8.64,
+        "current": 8.65,
         "previous": 9.51,
         "delta_pct": -9
       },
@@ -98,30 +98,30 @@
   "top_creatives": [
     {
       "name": "Sobre curtinho",
-      "impressions": 12107,
-      "reach": 10860,
+      "impressions": 12129,
+      "reach": 10893,
       "clicks": 64,
       "messages": 0,
       "ctr": 0.53,
-      "thruplay": 4782
+      "thruplay": 4787
     },
     {
       "name": "Morena iluminada",
-      "impressions": 7939,
-      "reach": 5120,
-      "clicks": 328,
+      "impressions": 7953,
+      "reach": 5133,
+      "clicks": 331,
       "messages": 28,
-      "ctr": 4.13,
+      "ctr": 4.16,
       "thruplay": 505
     },
     {
       "name": "Devolvendo os cachos",
-      "impressions": 4352,
-      "reach": 2536,
-      "clicks": 281,
+      "impressions": 4363,
+      "reach": 2542,
+      "clicks": 283,
       "messages": 14,
-      "ctr": 6.46,
-      "thruplay": 524
+      "ctr": 6.49,
+      "thruplay": 527
     },
     {
       "name": "Sua transição",
@@ -134,11 +134,11 @@
     },
     {
       "name": "Corte",
-      "impressions": 2177,
+      "impressions": 2183,
       "reach": 1677,
       "clicks": 95,
       "messages": 9,
-      "ctr": 4.36,
+      "ctr": 4.35,
       "thruplay": 312
     },
     {
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 259.24,
+    "balance_brl": 293.24,
     "balance_low": false,
     "account_disabled": false
   },

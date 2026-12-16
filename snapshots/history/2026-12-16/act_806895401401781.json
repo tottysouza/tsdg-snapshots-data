@@ -4,7 +4,7 @@
     "account_name": "Espaçolaser Bragança",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-16T03:28:25.279Z",
+    "generated_at": "2026-12-16T18:40:33.443Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,12 +22,12 @@
   },
   "totals": {
     "spend": {
-      "current": 354.37,
+      "current": 354.45,
       "previous": 0,
       "delta_pct": null
     },
     "impressions": {
-      "current": 29463,
+      "current": 29479,
       "previous": 0,
       "delta_pct": null
     },
@@ -98,8 +98,8 @@
   "top_creatives": [
     {
       "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
-      "impressions": 10511,
-      "reach": 7512,
+      "impressions": 10518,
+      "reach": 7526,
       "clicks": 86,
       "messages": 13,
       "ctr": 0.82,
@@ -107,7 +107,7 @@
     },
     {
       "name": "[NOV] 3 sessões grátis",
-      "impressions": 4534,
+      "impressions": 4535,
       "reach": 3140,
       "clicks": 33,
       "messages": 8,
@@ -116,7 +116,7 @@
     },
     {
       "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
-      "impressions": 4516,
+      "impressions": 4517,
       "reach": 3090,
       "clicks": 31,
       "messages": 7,
@@ -125,8 +125,8 @@
     },
     {
       "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
-      "impressions": 2329,
-      "reach": 1096,
+      "impressions": 2333,
+      "reach": 1098,
       "clicks": 35,
       "messages": 6,
       "ctr": 1.5,
@@ -134,11 +134,11 @@
     },
     {
       "name": "AD01 | Consultor | Copy A emocional | arte oficial",
-      "impressions": 1903,
+      "impressions": 1905,
       "reach": 910,
       "clicks": 38,
       "messages": 8,
-      "ctr": 2,
+      "ctr": 1.99,
       "thruplay": 0
     },
     {
@@ -152,7 +152,7 @@
     },
     {
       "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
-      "impressions": 1464,
+      "impressions": 1465,
       "reach": 700,
       "clicks": 35,
       "messages": 8,
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 59.25,
+    "balance_brl": 28.01,
     "balance_low": false,
     "account_disabled": false
   },

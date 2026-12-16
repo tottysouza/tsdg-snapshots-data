@@ -4,7 +4,7 @@
     "account_name": "BIOMA Casa Fio",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T03:26:28.682Z",
+    "generated_at": "2026-12-16T18:38:15.552Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,17 +22,17 @@
   },
   "totals": {
     "spend": {
-      "current": 416.15,
+      "current": 416.24,
       "previous": 380.42,
       "delta_pct": 9
     },
     "impressions": {
-      "current": 26563,
+      "current": 26591,
       "previous": 15731,
       "delta_pct": 69
     },
     "reach": {
-      "current": 19881,
+      "current": 19898,
       "previous": 8804,
       "delta_pct": 126
     },
@@ -52,7 +52,7 @@
       "delta_pct": 26
     },
     "thruplay": {
-      "current": 3977,
+      "current": 3981,
       "previous": 3604,
       "delta_pct": 10
     },
@@ -98,16 +98,16 @@
   "top_creatives": [
     {
       "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
-      "impressions": 13250,
-      "reach": 11422,
+      "impressions": 13276,
+      "reach": 11432,
       "clicks": 73,
       "messages": 0,
       "ctr": 0.55,
-      "thruplay": 2707
+      "thruplay": 2711
     },
     {
       "name": "Terra fértil — Cópia",
-      "impressions": 4640,
+      "impressions": 4641,
       "reach": 3274,
       "clicks": 130,
       "messages": 18,
@@ -151,21 +151,21 @@
       "thruplay": 0
     },
     {
+      "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
+      "impressions": 413,
+      "reach": 263,
+      "clicks": 4,
+      "messages": 1,
+      "ctr": 0.97,
+      "thruplay": 0
+    },
+    {
       "name": "Experiencias BIOMA",
       "impressions": 412,
       "reach": 371,
       "clicks": 18,
       "messages": 0,
       "ctr": 4.37,
-      "thruplay": 0
-    },
-    {
-      "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
-      "impressions": 412,
-      "reach": 263,
-      "clicks": 4,
-      "messages": 1,
-      "ctr": 0.97,
       "thruplay": 0
     },
     {
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 66.98,
+    "balance_brl": 28.69,
     "balance_low": false,
     "account_disabled": false
   },

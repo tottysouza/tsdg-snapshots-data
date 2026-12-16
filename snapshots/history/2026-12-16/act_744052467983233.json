@@ -4,7 +4,7 @@
     "account_name": "BIOMA Sense",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T03:26:44.739Z",
+    "generated_at": "2026-12-16T18:38:30.544Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -150,9 +150,11 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 89.13,
+    "balance_brl": 8.44,
     "balance_low": false,
     "account_disabled": false
   },
-  "auto_flags": []
+  "auto_flags": [
+    "balance_low"
+  ]
 }

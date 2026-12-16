@@ -1,20 +1,20 @@
 {
   "current": {
     "accountId": "act_1365837951918266",
-    "saldo": 248.07,
+    "saldo": 248.11,
     "dateRange": {
       "since": "2026-12-09",
       "until": "2026-12-15"
     },
     "kpis": {
-      "investimento": 248.07,
-      "impressoes": 48555,
+      "investimento": 248.11,
+      "impressoes": 48568,
       "alcance": 41263,
       "cliques": 474,
       "cpc": 0.52,
       "cpm": 5.11,
       "mensagens": 1,
-      "cpa": 248.07,
+      "cpa": 248.11,
       "thruplay": 2744,
       "frequencia": 1.18
     },
@@ -28,13 +28,13 @@
         "campanha": "boticario.natal",
         "adsetId": "120251815513550214",
         "adset": "Novo conjunto boticario.natal",
-        "thumbnail": "https://scontent-sea5-1.xx.fbcdn.net/v/t45.1600-4/882957168_122127822981422832_9077431232633327058_n.png?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_eui2=AeH08cOySGNpn4NGnXjmThQamIwuzCsoLp2YjC7MKygunYeick1SJrW1bYmALBzawDk_arxI0bkORz6hO2Qkpizq&_nc_ohc=YtOFmj2b48MQ7kNvwEHQJ22&_nc_oc=Adpt2ozAEe9AFWUKCpFoRqBVNcGdrfrYAsOigJ59UhR7nP94yOtEeGLMc5xIzK_LoDE&_nc_zt=1&_nc_ht=scontent-sea5-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=nb3E_OIR9GnZS7egSGR7EQ&_nc_tpa=Q5bMBQKVczMgPZsYwTHjwSqqO_6CuEnwQNTsNT8WrEwmPgA3G5iXQls4NXuCqbmcypH67amiqebCQDMaMMg&oh=00_AQWmEfdZ6ZFKseAMd1LthNJYEraZnYX3cASiZcLYE7wW9w&oe=6B27DB8F",
-        "impressoes": 48555,
+        "thumbnail": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.1600-4/882957168_122127822981422832_9077431232633327058_n.png?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_eui2=AeH08cOySGNpn4NGnXjmThQamIwuzCsoLp2YjC7MKygunYeick1SJrW1bYmALBzawDk_arxI0bkORz6hO2Qkpizq&_nc_ohc=YtOFmj2b48MQ7kNvwFc-IPH&_nc_oc=AdoufbMWyHqLr8hwZ3fx2AAwubkrzQWD15c8w5se38KcWHN5qe8yLT7Z0IYGieo32Yc&_nc_zt=1&_nc_ht=scontent-dfw5-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=Dz2NC3zp2LS3DIpVqipu3g&_nc_tpa=Q5bMBQJXKmTZFYQ2EzFMdADygYtmmXVFsuKCS889a4UEGjFpET4Jm6WQCUCXvdfU61uqLAGeLdu26qtk8DQ&oh=00_AQWlnVgploFF9QGIIp6hgWpKdsWJ239wF1DhJczxT7a9Ew&oe=6B28BC8F",
+        "impressoes": 48568,
         "alcance": 41263,
         "cliques": 474,
         "mensagens": 1,
         "thruplay": 2744,
-        "investimento": 248.07,
+        "investimento": 248.11,
         "cpc": 0.52,
         "ctr": 0.98
       }
@@ -53,7 +53,7 @@
       "65+": 8
     },
     "periodo": "custom",
-    "timestamp": "2026-12-16T03:28:43.979Z",
+    "timestamp": "2026-12-16T18:41:06.372Z",
     "prev": {
       "investimento": 0,
       "impressoes": 0,
@@ -69,13 +69,13 @@
   },
   "previous": {
     "accountId": "act_1365837951918266",
-    "saldo": 248.07,
+    "saldo": 248.11,
     "periodo": "custom",
     "dateRange": {
       "since": "2026-12-02",
       "until": "2026-12-08"
     },
-    "timestamp": "2026-12-16T03:28:35.706Z",
+    "timestamp": "2026-12-16T18:40:46.559Z",
     "kpis": {
       "investimento": 0,
       "impressoes": 0,

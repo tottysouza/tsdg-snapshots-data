@@ -4,7 +4,7 @@
     "account_name": "Espaçolaser Campolim",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-16T03:28:34.367Z",
+    "generated_at": "2026-12-16T18:40:45.464Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,12 +22,12 @@
   },
   "totals": {
     "spend": {
-      "current": 547.54,
+      "current": 547.95,
       "previous": 427.24,
       "delta_pct": 28
     },
     "impressions": {
-      "current": 39696,
+      "current": 39712,
       "previous": 37719,
       "delta_pct": 5
     },
@@ -70,9 +70,9 @@
         "delta_pct": -6
       },
       "cost": {
-        "current": 17.66,
+        "current": 17.68,
         "previous": 12.95,
-        "delta_pct": 36
+        "delta_pct": 37
       },
       "top_creative": {
         "name": "Resgate",
@@ -98,8 +98,8 @@
   "top_creatives": [
     {
       "name": "Resgate",
-      "impressions": 9945,
-      "reach": 7203,
+      "impressions": 9948,
+      "reach": 7208,
       "clicks": 56,
       "messages": 11,
       "ctr": 0.56,
@@ -107,8 +107,8 @@
     },
     {
       "name": "De perto",
-      "impressions": 9658,
-      "reach": 8559,
+      "impressions": 9661,
+      "reach": 8565,
       "clicks": 28,
       "messages": 0,
       "ctr": 0.29,
@@ -116,8 +116,8 @@
     },
     {
       "name": "Resgate — Cópia FEM",
-      "impressions": 6935,
-      "reach": 5162,
+      "impressions": 6937,
+      "reach": 5167,
       "clicks": 34,
       "messages": 7,
       "ctr": 0.49,
@@ -125,7 +125,7 @@
     },
     {
       "name": "A sua pele merece",
-      "impressions": 5839,
+      "impressions": 5841,
       "reach": 5191,
       "clicks": 306,
       "messages": 0,
@@ -134,17 +134,17 @@
     },
     {
       "name": "2026-12-04_MEIO_REELS_DESEJO-morno_liberdade-de-vestir",
-      "impressions": 2368,
+      "impressions": 2369,
       "reach": 2115,
       "clicks": 110,
       "messages": 0,
-      "ctr": 4.65,
+      "ctr": 4.64,
       "thruplay": 324
     },
     {
       "name": "2026-12-09_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
-      "impressions": 2297,
-      "reach": 1234,
+      "impressions": 2301,
+      "reach": 1236,
       "clicks": 29,
       "messages": 7,
       "ctr": 1.26,
@@ -161,7 +161,7 @@
     },
     {
       "name": "2026-12-04_FUNDO_REELS_BASTIDOR-quente_atendimento-personalizado",
-      "impressions": 586,
+      "impressions": 587,
       "reach": 407,
       "clicks": 6,
       "messages": 1,
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 95.6,
+    "balance_brl": 26.34,
     "balance_low": false,
     "account_disabled": false
   },

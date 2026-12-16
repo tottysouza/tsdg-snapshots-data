@@ -4,7 +4,7 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-16T03:28:43.988Z",
+    "generated_at": "2026-12-16T18:41:06.398Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,12 +22,12 @@
   },
   "totals": {
     "spend": {
-      "current": 248.07,
+      "current": 248.11,
       "previous": 0,
       "delta_pct": null
     },
     "impressions": {
-      "current": 48555,
+      "current": 48568,
       "previous": 0,
       "delta_pct": null
     },
@@ -70,7 +70,7 @@
         "delta_pct": null
       },
       "cost": {
-        "current": 248.07,
+        "current": 248.11,
         "previous": null,
         "delta_pct": null
       },
@@ -98,7 +98,7 @@
   "top_creatives": [
     {
       "name": "boticario.natal",
-      "impressions": 48555,
+      "impressions": 48568,
       "reach": 41263,
       "clicks": 474,
       "messages": 1,
@@ -123,7 +123,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 248.07,
+    "balance_brl": 248.11,
     "balance_low": false,
     "account_disabled": false
   },

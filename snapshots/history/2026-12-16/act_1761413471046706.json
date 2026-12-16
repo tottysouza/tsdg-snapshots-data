@@ -4,7 +4,7 @@
     "account_name": "BIOMA Uberaba",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T03:26:43.755Z",
+    "generated_at": "2026-12-16T18:38:34.763Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,14 +22,14 @@
   },
   "totals": {
     "spend": {
-      "current": 871.75,
+      "current": 871.86,
       "previous": 564.76,
       "delta_pct": 54
     },
     "impressions": {
-      "current": 57295,
+      "current": 57314,
       "previous": 46029,
-      "delta_pct": 24
+      "delta_pct": 25
     },
     "reach": {
       "current": 35033,
@@ -52,7 +52,7 @@
       "delta_pct": 29
     },
     "thruplay": {
-      "current": 4724,
+      "current": 4728,
       "previous": 4713,
       "delta_pct": 0
     },
@@ -98,7 +98,7 @@
   "top_creatives": [
     {
       "name": "Redutor · Vídeo limpo",
-      "impressions": 12539,
+      "impressions": 12541,
       "reach": 9060,
       "clicks": 549,
       "messages": 0,
@@ -116,12 +116,12 @@
     },
     {
       "name": "Tem cuidados",
-      "impressions": 10399,
+      "impressions": 10412,
       "reach": 7930,
       "clicks": 39,
       "messages": 0,
-      "ctr": 0.38,
-      "thruplay": 2109
+      "ctr": 0.37,
+      "thruplay": 2113
     },
     {
       "name": "Alto Ticket · Massagem Terapêutica",
@@ -134,7 +134,7 @@
     },
     {
       "name": "TRANSF_Transf Completa+HERA",
-      "impressions": 5078,
+      "impressions": 5079,
       "reach": 2644,
       "clicks": 112,
       "messages": 13,
@@ -152,8 +152,8 @@
     },
     {
       "name": "Autoconhecimento",
-      "impressions": 2186,
-      "reach": 1820,
+      "impressions": 2187,
+      "reach": 1823,
       "clicks": 79,
       "messages": 1,
       "ctr": 3.61,
@@ -170,7 +170,7 @@
     },
     {
       "name": "Seja bem-vindo",
-      "impressions": 1749,
+      "impressions": 1750,
       "reach": 1575,
       "clicks": 71,
       "messages": 1,
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 55.04,
+    "balance_brl": 44.82,
     "balance_low": false,
     "account_disabled": false
   },

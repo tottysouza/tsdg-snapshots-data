@@ -4,7 +4,7 @@
     "account_name": "MORINGA Hair",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T03:28:22.392Z",
+    "generated_at": "2026-12-16T18:40:11.400Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -177,11 +177,12 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 357.08,
+    "balance_brl": 2.52,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
-    "creative_concentration_over_80"
+    "creative_concentration_over_80",
+    "balance_low"
   ]
 }

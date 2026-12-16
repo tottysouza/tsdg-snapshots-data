@@ -4,7 +4,7 @@
     "account_name": "VIRGO Cases",
     "segment": "TECH",
     "template": "VIRGO",
-    "generated_at": "2026-12-16T03:28:30.577Z",
+    "generated_at": "2026-12-16T18:40:39.056Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,12 +22,12 @@
   },
   "totals": {
     "spend": {
-      "current": 819.51,
+      "current": 819.52,
       "previous": 659.6,
       "delta_pct": 24
     },
     "impressions": {
-      "current": 25802,
+      "current": 25804,
       "previous": 45578,
       "delta_pct": -43
     },
@@ -145,7 +145,7 @@
     },
     {
       "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
-      "impressions": 3346,
+      "impressions": 3348,
       "reach": 3195,
       "clicks": 112,
       "messages": 1,
@@ -224,11 +224,9 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 328.58,
+    "balance_brl": 369.32,
     "balance_low": false,
     "account_disabled": false
   },
-  "auto_flags": [
-    "balance_low"
-  ]
+  "auto_flags": []
 }

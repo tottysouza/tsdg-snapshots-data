@@ -4,7 +4,7 @@
     "account_name": "LACES Origens",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T03:27:37.287Z",
+    "generated_at": "2026-12-16T18:39:25.424Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
@@ -22,12 +22,12 @@
   },
   "totals": {
     "spend": {
-      "current": 439.47,
+      "current": 439.52,
       "previous": 408.01,
       "delta_pct": 8
     },
     "impressions": {
-      "current": 7874,
+      "current": 7879,
       "previous": 5747,
       "delta_pct": 37
     },
@@ -42,7 +42,7 @@
       "delta_pct": 8
     },
     "ctr": {
-      "current": 2.76,
+      "current": 2.75,
       "previous": 3.5,
       "delta_pct": -21
     },
@@ -57,7 +57,7 @@
       "delta_pct": -32
     },
     "frequency": {
-      "current": 1.7,
+      "current": 1.71,
       "previous": 1.58,
       "delta_pct": 8
     }
@@ -107,11 +107,11 @@
     },
     {
       "name": "Contei para vocês",
-      "impressions": 1538,
+      "impressions": 1541,
       "reach": 1292,
       "clicks": 58,
       "messages": 5,
-      "ctr": 3.77,
+      "ctr": 3.76,
       "thruplay": 160
     },
     {
@@ -143,11 +143,11 @@
     },
     {
       "name": "2026-11-28_FUNDO_IMG_OBJECAO-morno_comunidade-rotina (sub. TemQuemAcompanhe) 15/12",
-      "impressions": 263,
-      "reach": 237,
+      "impressions": 265,
+      "reach": 239,
       "clicks": 7,
       "messages": 0,
-      "ctr": 2.66,
+      "ctr": 2.64,
       "thruplay": 0
     },
     {
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 266.96,
+    "balance_brl": 319.01,
     "balance_low": false,
     "account_disabled": false
   },
