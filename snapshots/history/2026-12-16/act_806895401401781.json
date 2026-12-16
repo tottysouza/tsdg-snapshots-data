@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_806895401401781",
+    "account_name": "Espaçolaser Bragança",
+    "segment": "LASER",
+    "template": "LASER",
+    "generated_at": "2026-12-16T03:28:25.279Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-09",
+      "until": "2026-12-15",
+      "label_pt": "9 dez a 15 dez"
+    },
+    "previous": {
+      "since": "2026-12-02",
+      "until": "2026-12-08"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 354.37,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "impressions": {
+      "current": 29463,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "reach": {
+      "current": 18302,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "clicks": {
+      "current": 307,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "ctr": {
+      "current": 1.04,
+      "previous": null,
+      "delta_pct": null
+    },
+    "cpc": {
+      "current": 1.15,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "thruplay": {
+      "current": 1213,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "frequency": {
+      "current": 1.61,
+      "previous": 0,
+      "delta_pct": null
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 50,
+        "previous": 0,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": 7.09,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
+        "value": 13
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
+      "impressions": 10511,
+      "reach": 7512,
+      "clicks": 86,
+      "messages": 13,
+      "ctr": 0.82,
+      "thruplay": 711
+    },
+    {
+      "name": "[NOV] 3 sessões grátis",
+      "impressions": 4534,
+      "reach": 3140,
+      "clicks": 33,
+      "messages": 8,
+      "ctr": 0.73,
+      "thruplay": 109
+    },
+    {
+      "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
+      "impressions": 4516,
+      "reach": 3090,
+      "clicks": 31,
+      "messages": 7,
+      "ctr": 0.69,
+      "thruplay": 88
+    },
+    {
+      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
+      "impressions": 2329,
+      "reach": 1096,
+      "clicks": 35,
+      "messages": 6,
+      "ctr": 1.5,
+      "thruplay": 0
+    },
+    {
+      "name": "AD01 | Consultor | Copy A emocional | arte oficial",
+      "impressions": 1903,
+      "reach": 910,
+      "clicks": 38,
+      "messages": 8,
+      "ctr": 2,
+      "thruplay": 0
+    },
+    {
+      "name": "A Black da Líder",
+      "impressions": 1707,
+      "reach": 1565,
+      "clicks": 26,
+      "messages": 0,
+      "ctr": 1.52,
+      "thruplay": 1
+    },
+    {
+      "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
+      "impressions": 1464,
+      "reach": 700,
+      "clicks": 35,
+      "messages": 8,
+      "ctr": 2.39,
+      "thruplay": 0
+    },
+    {
+      "name": "Mudamos para te atender",
+      "impressions": 981,
+      "reach": 928,
+      "clicks": 12,
+      "messages": 0,
+      "ctr": 1.22,
+      "thruplay": 0
+    },
+    {
+      "name": "[NOV] TOPO 3 sessões",
+      "impressions": 845,
+      "reach": 823,
+      "clicks": 7,
+      "messages": 0,
+      "ctr": 0.83,
+      "thruplay": 274
+    },
+    {
+      "name": "[BLACK+] 09 meia perna",
+      "impressions": 235,
+      "reach": 211,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 0.43,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 63,
+      "male_pct": 36,
+      "unknown_pct": 1
+    },
+    "age": {
+      "18-24": 6,
+      "25-34": 44,
+      "35-44": 28,
+      "45-54": 14,
+      "55-64": 6,
+      "65+": 4
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 59.25,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}
