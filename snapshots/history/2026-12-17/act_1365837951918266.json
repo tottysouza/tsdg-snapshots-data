@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "account_id": "act_1365837951918266",
+    "account_name": "MIMO Live Sales",
+    "segment": "TECH",
+    "template": "MIMO",
+    "generated_at": "2026-12-17T14:52:21.749Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-10",
+      "until": "2026-12-16",
+      "label_pt": "10 dez a 16 dez"
+    },
+    "previous": {
+      "since": "2026-12-03",
+      "until": "2026-12-09"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 248.11,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "impressions": {
+      "current": 48568,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "reach": {
+      "current": 41263,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "clicks": {
+      "current": 474,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "ctr": {
+      "current": 0.98,
+      "previous": null,
+      "delta_pct": null
+    },
+    "cpc": {
+      "current": 0.52,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "thruplay": {
+      "current": 2744,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "frequency": {
+      "current": 1.18,
+      "previous": 0,
+      "delta_pct": null
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 1,
+        "previous": 0,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": 248.11,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "boticario.natal",
+        "value": 1
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "boticario.natal",
+      "impressions": 48568,
+      "reach": 41263,
+      "clicks": 474,
+      "messages": 1,
+      "ctr": 0.98,
+      "thruplay": 2744
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 77,
+      "male_pct": 23,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 12,
+      "25-34": 26,
+      "35-44": 24,
+      "45-54": 18,
+      "55-64": 13,
+      "65+": 8
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 248.11,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "creative_concentration_over_80"
+  ]
+}

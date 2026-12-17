@@ -4,79 +4,79 @@
     "account_name": "VIRGO Cases",
     "segment": "TECH",
     "template": "VIRGO",
-    "generated_at": "2026-12-16T18:40:39.056Z",
+    "generated_at": "2026-12-17T14:52:06.095Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-09",
-      "until": "2026-12-15",
-      "label_pt": "9 dez a 15 dez"
+      "since": "2026-12-10",
+      "until": "2026-12-16",
+      "label_pt": "10 dez a 16 dez"
     },
     "previous": {
-      "since": "2026-12-02",
-      "until": "2026-12-08"
+      "since": "2026-12-03",
+      "until": "2026-12-09"
     }
   },
   "totals": {
     "spend": {
-      "current": 819.52,
-      "previous": 659.6,
-      "delta_pct": 24
+      "current": 694.59,
+      "previous": 704.32,
+      "delta_pct": -1
     },
     "impressions": {
-      "current": 25804,
-      "previous": 45578,
-      "delta_pct": -43
+      "current": 23600,
+      "previous": 38201,
+      "delta_pct": -38
     },
     "reach": {
-      "current": 16138,
-      "previous": 30980,
-      "delta_pct": -48
+      "current": 15576,
+      "previous": 24756,
+      "delta_pct": -37
     },
     "clicks": {
-      "current": 1226,
-      "previous": 3130,
-      "delta_pct": -61
+      "current": 986,
+      "previous": 2607,
+      "delta_pct": -62
     },
     "ctr": {
-      "current": 4.75,
-      "previous": 6.87,
-      "delta_pct": -31
+      "current": 4.18,
+      "previous": 6.82,
+      "delta_pct": -39
     },
     "cpc": {
-      "current": 0.67,
-      "previous": 0.21,
-      "delta_pct": 219
+      "current": 0.7,
+      "previous": 0.27,
+      "delta_pct": 159
     },
     "thruplay": {
-      "current": 872,
-      "previous": 532,
-      "delta_pct": 64
+      "current": 974,
+      "previous": 502,
+      "delta_pct": 94
     },
     "frequency": {
-      "current": 1.6,
-      "previous": 1.47,
-      "delta_pct": 9
+      "current": 1.52,
+      "previous": 1.54,
+      "delta_pct": -1
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 7,
-        "previous": 3,
-        "delta_pct": 133
+        "current": 6,
+        "previous": 4,
+        "delta_pct": 50
       },
       "cost": {
-        "current": 117.07,
-        "previous": 219.87,
-        "delta_pct": -47
+        "current": 115.77,
+        "previous": 176.08,
+        "delta_pct": -34
       },
       "top_creative": {
         "name": "AQ · \"Cada peça\" (post IG) · out/26",
-        "value": 3
+        "value": 2
       }
     },
     "instagram_visits": {
@@ -117,114 +117,114 @@
   },
   "top_creatives": [
     {
-      "name": "RMKT · Felipe Watches + cupom",
-      "impressions": 4178,
-      "reach": 1516,
-      "clicks": 252,
+      "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
+      "impressions": 5386,
+      "reach": 4872,
+      "clicks": 180,
       "messages": 1,
-      "ctr": 6.03,
-      "thruplay": 107
-    },
-    {
-      "name": "AQ · \"Cada peça\" (post IG) · out/26",
-      "impressions": 4153,
-      "reach": 2406,
-      "clicks": 198,
-      "messages": 3,
-      "ctr": 4.77,
-      "thruplay": 272
+      "ctr": 3.34,
+      "thruplay": 439
     },
     {
       "name": "TOPO · \"A forma\" vídeo (post IG) v2",
-      "impressions": 3392,
-      "reach": 2877,
-      "clicks": 72,
+      "impressions": 4173,
+      "reach": 3640,
+      "clicks": 86,
       "messages": 0,
-      "ctr": 2.12,
-      "thruplay": 183
+      "ctr": 2.06,
+      "thruplay": 214
     },
     {
-      "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
-      "impressions": 3348,
-      "reach": 3195,
-      "clicks": 112,
+      "name": "RMKT · Felipe Watches + cupom",
+      "impressions": 3528,
+      "reach": 1292,
+      "clicks": 209,
       "messages": 1,
-      "ctr": 3.35,
-      "thruplay": 263
+      "ctr": 5.92,
+      "thruplay": 84
     },
     {
-      "name": "Depois de alguns dias",
-      "impressions": 2625,
-      "reach": 2374,
-      "clicks": 202,
-      "messages": 0,
-      "ctr": 7.7,
-      "thruplay": 0
-    },
-    {
-      "name": "Coleção merece",
-      "impressions": 2148,
-      "reach": 1920,
-      "clicks": 163,
-      "messages": 0,
-      "ctr": 7.59,
-      "thruplay": 0
+      "name": "AQ · \"Cada peça\" (post IG) · out/26",
+      "impressions": 3133,
+      "reach": 1894,
+      "clicks": 155,
+      "messages": 2,
+      "ctr": 4.95,
+      "thruplay": 203
     },
     {
       "name": "TOPO · \"No fim do dia / ritual\" carrossel (post IG) · dez/26",
-      "impressions": 2046,
-      "reach": 1716,
-      "clicks": 94,
+      "impressions": 2831,
+      "reach": 2277,
+      "clicks": 144,
       "messages": 1,
-      "ctr": 4.59,
+      "ctr": 5.09,
       "thruplay": 0
     },
     {
-      "name": "NATAL · \"Cada peça\" (post IG)",
-      "impressions": 1213,
-      "reach": 791,
-      "clicks": 46,
+      "name": "Depois de alguns dias",
+      "impressions": 1555,
+      "reach": 1420,
+      "clicks": 120,
       "messages": 0,
-      "ctr": 3.79,
+      "ctr": 7.72,
       "thruplay": 0
     },
     {
       "name": "TOPO · \"Alguns hábitos\" carrossel (post IG) · dez/26",
-      "impressions": 545,
-      "reach": 471,
-      "clicks": 20,
+      "impressions": 663,
+      "reach": 556,
+      "clicks": 26,
       "messages": 0,
-      "ctr": 3.67,
+      "ctr": 3.92,
+      "thruplay": 0
+    },
+    {
+      "name": "NATAL · \"Cada peça\" (post IG)",
+      "impressions": 602,
+      "reach": 434,
+      "clicks": 26,
+      "messages": 0,
+      "ctr": 4.32,
       "thruplay": 0
     },
     {
       "name": "TOPO · \"Elegância que acompanha\" (post IG) v2",
-      "impressions": 495,
-      "reach": 446,
-      "clicks": 5,
+      "impressions": 533,
+      "reach": 476,
+      "clicks": 6,
       "messages": 0,
-      "ctr": 1.01,
+      "ctr": 1.13,
       "thruplay": 4
+    },
+    {
+      "name": "QUENTE · \"Design que chama atenção\" reel (post IG) · dez/26",
+      "impressions": 504,
+      "reach": 450,
+      "clicks": 6,
+      "messages": 1,
+      "ctr": 1.19,
+      "thruplay": 15
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 28,
-      "male_pct": 72,
+      "female_pct": 19,
+      "male_pct": 81,
       "unknown_pct": 0
     },
     "age": {
-      "18-24": 3,
-      "25-34": 32,
-      "35-44": 34,
-      "45-54": 20,
+      "18-24": 4,
+      "25-34": 35,
+      "35-44": 32,
+      "45-54": 18,
       "55-64": 8,
       "65+": 4
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 369.32,
+    "balance_brl": 417.59,
     "balance_low": false,
     "account_disabled": false
   },

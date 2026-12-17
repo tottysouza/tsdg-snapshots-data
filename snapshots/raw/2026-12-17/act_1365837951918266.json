@@ -1,0 +1,118 @@
+{
+  "current": {
+    "accountId": "act_1365837951918266",
+    "saldo": 248.11,
+    "dateRange": {
+      "since": "2026-12-10",
+      "until": "2026-12-16"
+    },
+    "kpis": {
+      "investimento": 248.11,
+      "impressoes": 48568,
+      "alcance": 41263,
+      "cliques": 474,
+      "cpc": 0.52,
+      "cpm": 5.11,
+      "mensagens": 1,
+      "cpa": 248.11,
+      "thruplay": 2744,
+      "frequencia": 1.18
+    },
+    "ads": [
+      {
+        "id": "120251815513560214",
+        "nome": "boticario.natal",
+        "status": "ACTIVE",
+        "legenda": "instagram.com 2026-12-15-a82e15f29a6f62b16d7c5d3d46e2327b",
+        "campId": "120251815513540214",
+        "campanha": "boticario.natal",
+        "adsetId": "120251815513550214",
+        "adset": "Novo conjunto boticario.natal",
+        "thumbnail": "https://scontent-lga3-2.xx.fbcdn.net/v/t45.1600-4/882957168_122127822981422832_9077431232633327058_n.png?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_eui2=AeH08cOySGNpn4NGnXjmThQamIwuzCsoLp2YjC7MKygunYeick1SJrW1bYmALBzawDk_arxI0bkORz6hO2Qkpizq&_nc_ohc=YtOFmj2b48MQ7kNvwGLdfQH&_nc_oc=AdrzCtMkC5m8dGVklcxVo1e9020cpER8sOs93ij1o2zAjN7dJUJf4k540gPSd7z7ors&_nc_zt=1&_nc_ht=scontent-lga3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=WElROy5ztfl03lAIlN10tQ&_nc_tpa=Q5bMBQJWvpJUURnzH5MWaXJoYiBoI2SB6M-GBQjQBQ3rL6UmhPQIMQAo0X85dXgK3EZyMRckBwtloNVAgUc&oh=00_AQUjwyqnvVOcg8iCHie3Te0ZD89oX2cJS3K8ZdZRZgrc9A&oe=6B29D5CF",
+        "impressoes": 48568,
+        "alcance": 41263,
+        "cliques": 474,
+        "mensagens": 1,
+        "thruplay": 2744,
+        "investimento": 248.11,
+        "cpc": 0.52,
+        "ctr": 0.98
+      }
+    ],
+    "genero": {
+      "F": 77,
+      "M": 23,
+      "U": 0
+    },
+    "idade": {
+      "18-24": 12,
+      "25-34": 26,
+      "35-44": 24,
+      "45-54": 18,
+      "55-64": 13,
+      "65+": 8
+    },
+    "periodo": "custom",
+    "timestamp": "2026-12-17T14:52:21.738Z",
+    "prev": {
+      "investimento": 0,
+      "impressoes": 0,
+      "alcance": 0,
+      "cliques": 0,
+      "cpc": 0,
+      "cpm": 0,
+      "mensagens": 0,
+      "cpa": 0,
+      "thruplay": 0,
+      "frequencia": 0
+    }
+  },
+  "previous": {
+    "accountId": "act_1365837951918266",
+    "saldo": 248.11,
+    "periodo": "custom",
+    "dateRange": {
+      "since": "2026-12-03",
+      "until": "2026-12-09"
+    },
+    "timestamp": "2026-12-17T14:52:16.265Z",
+    "kpis": {
+      "investimento": 0,
+      "impressoes": 0,
+      "alcance": 0,
+      "cliques": 0,
+      "cpc": 0,
+      "cpm": 0,
+      "mensagens": 0,
+      "cpa": 0,
+      "thruplay": 0,
+      "frequencia": 0
+    },
+    "ads": [],
+    "genero": {
+      "F": 0,
+      "M": 0,
+      "U": 0
+    },
+    "idade": {
+      "18-24": 0,
+      "25-34": 0,
+      "35-44": 0,
+      "45-54": 0,
+      "55-64": 0,
+      "65+": 0
+    },
+    "prev": {
+      "investimento": 15266.85,
+      "impressoes": 1179813,
+      "alcance": 771042,
+      "cliques": 8655,
+      "cpc": 1.76,
+      "cpm": 12.94,
+      "mensagens": 9,
+      "cpa": 1696.32,
+      "thruplay": 50007,
+      "frequencia": 1.53
+    }
+  }
+}

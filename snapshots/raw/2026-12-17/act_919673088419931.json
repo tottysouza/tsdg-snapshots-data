@@ -1,0 +1,98 @@
+{
+  "current": {
+    "accountId": "act_919673088419931",
+    "saldo": 0,
+    "dateRange": {
+      "since": "2026-12-10",
+      "until": "2026-12-16"
+    },
+    "kpis": {
+      "investimento": 750.01,
+      "impressoes": 25356,
+      "alcance": 14447,
+      "cliques": 651,
+      "cpc": 1.15,
+      "cpm": 29.58,
+      "mensagens": 37,
+      "cpa": 20.27,
+      "thruplay": 830,
+      "frequencia": 1.76
+    },
+    "ads": [],
+    "genero": {
+      "F": 95,
+      "M": 5,
+      "U": 0
+    },
+    "idade": {
+      "18-24": 0,
+      "25-34": 23,
+      "35-44": 24,
+      "45-54": 23,
+      "55-64": 18,
+      "65+": 12
+    },
+    "periodo": "custom",
+    "timestamp": "2026-12-17T14:51:33.507Z",
+    "prev": {
+      "investimento": 799.85,
+      "impressoes": 28394,
+      "alcance": 14913,
+      "cliques": 769,
+      "cpc": 1.04,
+      "cpm": 28.17,
+      "mensagens": 36,
+      "cpa": 22.22,
+      "thruplay": 783,
+      "frequencia": 1.9
+    }
+  },
+  "previous": {
+    "accountId": "act_919673088419931",
+    "saldo": 0,
+    "dateRange": {
+      "since": "2026-12-03",
+      "until": "2026-12-09"
+    },
+    "kpis": {
+      "investimento": 799.85,
+      "impressoes": 28394,
+      "alcance": 14913,
+      "cliques": 769,
+      "cpc": 1.04,
+      "cpm": 28.17,
+      "mensagens": 36,
+      "cpa": 22.22,
+      "thruplay": 783,
+      "frequencia": 1.9
+    },
+    "ads": [],
+    "genero": {
+      "F": 94,
+      "M": 6,
+      "U": 0
+    },
+    "idade": {
+      "18-24": 1,
+      "25-34": 21,
+      "35-44": 25,
+      "45-54": 24,
+      "55-64": 18,
+      "65+": 11
+    },
+    "periodo": "custom",
+    "timestamp": "2026-12-17T14:51:32.887Z",
+    "prev": {
+      "investimento": 567.7,
+      "impressoes": 21378,
+      "alcance": 10762,
+      "cliques": 456,
+      "cpc": 1.24,
+      "cpm": 26.56,
+      "mensagens": 27,
+      "cpa": 21.03,
+      "thruplay": 580,
+      "frequencia": 1.99
+    }
+  }
+}

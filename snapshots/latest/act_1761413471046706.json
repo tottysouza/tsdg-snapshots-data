@@ -4,75 +4,75 @@
     "account_name": "BIOMA Uberaba",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T18:38:34.763Z",
+    "generated_at": "2026-12-17T14:51:29.151Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-09",
-      "until": "2026-12-15",
-      "label_pt": "9 dez a 15 dez"
+      "since": "2026-12-10",
+      "until": "2026-12-16",
+      "label_pt": "10 dez a 16 dez"
     },
     "previous": {
-      "since": "2026-12-02",
-      "until": "2026-12-08"
+      "since": "2026-12-03",
+      "until": "2026-12-09"
     }
   },
   "totals": {
     "spend": {
-      "current": 871.86,
-      "previous": 564.76,
-      "delta_pct": 54
+      "current": 932.67,
+      "previous": 611.39,
+      "delta_pct": 53
     },
     "impressions": {
-      "current": 57314,
-      "previous": 46029,
-      "delta_pct": 25
+      "current": 58583,
+      "previous": 49602,
+      "delta_pct": 18
     },
     "reach": {
-      "current": 35033,
-      "previous": 29309,
-      "delta_pct": 20
+      "current": 35702,
+      "previous": 31025,
+      "delta_pct": 15
     },
     "clicks": {
-      "current": 1330,
-      "previous": 1101,
-      "delta_pct": 21
+      "current": 1397,
+      "previous": 1188,
+      "delta_pct": 18
     },
     "ctr": {
-      "current": 2.32,
-      "previous": 2.39,
-      "delta_pct": -3
+      "current": 2.38,
+      "previous": 2.4,
+      "delta_pct": -1
     },
     "cpc": {
-      "current": 0.66,
+      "current": 0.67,
       "previous": 0.51,
-      "delta_pct": 29
+      "delta_pct": 31
     },
     "thruplay": {
-      "current": 4728,
-      "previous": 4713,
-      "delta_pct": 0
+      "current": 4847,
+      "previous": 4874,
+      "delta_pct": -1
     },
     "frequency": {
       "current": 1.64,
-      "previous": 1.57,
-      "delta_pct": 4
+      "previous": 1.6,
+      "delta_pct": 2
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 45,
-        "previous": 39,
-        "delta_pct": 15
+        "current": 51,
+        "previous": 38,
+        "delta_pct": 34
       },
       "cost": {
-        "current": 19.37,
-        "previous": 14.48,
-        "delta_pct": 34
+        "current": 18.29,
+        "previous": 16.09,
+        "delta_pct": 14
       },
       "top_creative": {
         "name": "HERA_Rozana",
@@ -98,103 +98,103 @@
   "top_creatives": [
     {
       "name": "Redutor · Vídeo limpo",
-      "impressions": 12541,
-      "reach": 9060,
-      "clicks": 549,
-      "messages": 0,
-      "ctr": 4.38,
-      "thruplay": 646
+      "impressions": 12604,
+      "reach": 9045,
+      "clicks": 556,
+      "messages": 1,
+      "ctr": 4.41,
+      "thruplay": 630
     },
     {
       "name": "Reflexo · Reel 03/12",
-      "impressions": 11502,
-      "reach": 7858,
-      "clicks": 197,
+      "impressions": 12192,
+      "reach": 8441,
+      "clicks": 202,
       "messages": 2,
-      "ctr": 1.71,
-      "thruplay": 386
+      "ctr": 1.66,
+      "thruplay": 401
     },
     {
       "name": "Tem cuidados",
-      "impressions": 10412,
-      "reach": 7930,
-      "clicks": 39,
+      "impressions": 10254,
+      "reach": 7912,
+      "clicks": 41,
       "messages": 0,
-      "ctr": 0.37,
-      "thruplay": 2113
+      "ctr": 0.4,
+      "thruplay": 2149
     },
     {
       "name": "Alto Ticket · Massagem Terapêutica",
-      "impressions": 5569,
-      "reach": 3310,
-      "clicks": 137,
-      "messages": 7,
-      "ctr": 2.46,
-      "thruplay": 238
+      "impressions": 6162,
+      "reach": 3515,
+      "clicks": 158,
+      "messages": 8,
+      "ctr": 2.56,
+      "thruplay": 256
     },
     {
       "name": "TRANSF_Transf Completa+HERA",
-      "impressions": 5079,
-      "reach": 2644,
-      "clicks": 112,
+      "impressions": 4922,
+      "reach": 2596,
+      "clicks": 109,
       "messages": 13,
       "ctr": 2.21,
-      "thruplay": 280
+      "thruplay": 292
     },
     {
       "name": "HERA_Rozana",
-      "impressions": 3429,
-      "reach": 2597,
-      "clicks": 45,
+      "impressions": 3542,
+      "reach": 2686,
+      "clicks": 52,
       "messages": 14,
-      "ctr": 1.31,
-      "thruplay": 280
+      "ctr": 1.47,
+      "thruplay": 307
     },
     {
       "name": "Autoconhecimento",
-      "impressions": 2187,
-      "reach": 1823,
-      "clicks": 79,
-      "messages": 1,
-      "ctr": 3.61,
-      "thruplay": 142
+      "impressions": 2267,
+      "reach": 1922,
+      "clicks": 84,
+      "messages": 2,
+      "ctr": 3.71,
+      "thruplay": 151
     },
     {
       "name": "Você sabia que em Uberaba",
-      "impressions": 1818,
-      "reach": 1499,
-      "clicks": 58,
-      "messages": 1,
-      "ctr": 3.19,
-      "thruplay": 147
+      "impressions": 1876,
+      "reach": 1507,
+      "clicks": 69,
+      "messages": 2,
+      "ctr": 3.68,
+      "thruplay": 160
     },
     {
       "name": "Seja bem-vindo",
-      "impressions": 1750,
-      "reach": 1575,
-      "clicks": 71,
+      "impressions": 1801,
+      "reach": 1630,
+      "clicks": 83,
       "messages": 1,
-      "ctr": 4.06,
-      "thruplay": 259
+      "ctr": 4.61,
+      "thruplay": 273
     },
     {
       "name": "TRANSF_Color Vegetal",
-      "impressions": 1446,
-      "reach": 951,
-      "clicks": 23,
-      "messages": 3,
-      "ctr": 1.59,
-      "thruplay": 163
+      "impressions": 1371,
+      "reach": 929,
+      "clicks": 19,
+      "messages": 4,
+      "ctr": 1.39,
+      "thruplay": 148
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 81,
-      "male_pct": 19,
+      "female_pct": 82,
+      "male_pct": 18,
       "unknown_pct": 0
     },
     "age": {
-      "18-24": 10,
+      "18-24": 11,
       "25-34": 29,
       "35-44": 22,
       "45-54": 16,
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 44.82,
+    "balance_brl": 69.22,
     "balance_low": false,
     "account_disabled": false
   },

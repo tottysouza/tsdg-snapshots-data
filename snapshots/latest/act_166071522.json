@@ -4,75 +4,75 @@
     "account_name": "BIOMA Valéria Alleoni",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-16T18:39:57.367Z",
+    "generated_at": "2026-12-17T14:51:50.740Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-09",
-      "until": "2026-12-15",
-      "label_pt": "9 dez a 15 dez"
+      "since": "2026-12-10",
+      "until": "2026-12-16",
+      "label_pt": "10 dez a 16 dez"
     },
     "previous": {
-      "since": "2026-12-02",
-      "until": "2026-12-08"
+      "since": "2026-12-03",
+      "until": "2026-12-09"
     }
   },
   "totals": {
     "spend": {
-      "current": 708.44,
-      "previous": 492.99,
-      "delta_pct": 44
+      "current": 699.73,
+      "previous": 512.81,
+      "delta_pct": 36
     },
     "impressions": {
-      "current": 40288,
-      "previous": 35559,
-      "delta_pct": 13
+      "current": 39696,
+      "previous": 34373,
+      "delta_pct": 15
     },
     "reach": {
-      "current": 20222,
-      "previous": 21527,
-      "delta_pct": -6
+      "current": 19857,
+      "previous": 20500,
+      "delta_pct": -3
     },
     "clicks": {
-      "current": 1058,
-      "previous": 928,
+      "current": 1031,
+      "previous": 906,
       "delta_pct": 14
     },
     "ctr": {
-      "current": 2.63,
-      "previous": 2.61,
-      "delta_pct": 1
+      "current": 2.6,
+      "previous": 2.64,
+      "delta_pct": -2
     },
     "cpc": {
-      "current": 0.67,
-      "previous": 0.53,
-      "delta_pct": 26
+      "current": 0.68,
+      "previous": 0.57,
+      "delta_pct": 19
     },
     "thruplay": {
-      "current": 2021,
-      "previous": 1929,
-      "delta_pct": 5
+      "current": 2052,
+      "previous": 1732,
+      "delta_pct": 18
     },
     "frequency": {
-      "current": 1.99,
-      "previous": 1.65,
-      "delta_pct": 21
+      "current": 2,
+      "previous": 1.68,
+      "delta_pct": 19
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 53,
-        "previous": 29,
-        "delta_pct": 83
+        "current": 51,
+        "previous": 27,
+        "delta_pct": 89
       },
       "cost": {
-        "current": 13.37,
-        "previous": 17,
-        "delta_pct": -21
+        "current": 13.72,
+        "previous": 18.99,
+        "delta_pct": -28
       },
       "top_creative": {
         "name": "O Meu Corte Saudável",
@@ -98,16 +98,16 @@
   "top_creatives": [
     {
       "name": "2026-12-03_M_CAR_OFERTA_CampanhasDezembro",
-      "impressions": 9761,
-      "reach": 6217,
-      "clicks": 206,
+      "impressions": 9742,
+      "reach": 6165,
+      "clicks": 202,
       "messages": 0,
-      "ctr": 2.11,
+      "ctr": 2.07,
       "thruplay": 0
     },
     {
       "name": "2026-11-27_F_REEL_CONSULTORIA_CorteReferencia",
-      "impressions": 4994,
+      "impressions": 4992,
       "reach": 3165,
       "clicks": 97,
       "messages": 5,
@@ -116,74 +116,74 @@
     },
     {
       "name": "Quase 50 anos",
-      "impressions": 3526,
-      "reach": 3311,
-      "clicks": 101,
+      "impressions": 3519,
+      "reach": 3304,
+      "clicks": 100,
       "messages": 1,
-      "ctr": 2.86,
-      "thruplay": 865
+      "ctr": 2.84,
+      "thruplay": 860
     },
     {
       "name": "O Meu Corte Saudável",
-      "impressions": 3298,
-      "reach": 1756,
+      "impressions": 3317,
+      "reach": 1768,
       "clicks": 113,
       "messages": 11,
-      "ctr": 3.43,
-      "thruplay": 268
-    },
-    {
-      "name": "Ontem",
-      "impressions": 2444,
-      "reach": 2220,
-      "clicks": 52,
-      "messages": 0,
-      "ctr": 2.13,
-      "thruplay": 320
+      "ctr": 3.41,
+      "thruplay": 270
     },
     {
       "name": "2026-12-09_F_IMG_OFERTA_AgendaDezembro",
-      "impressions": 2397,
-      "reach": 864,
-      "clicks": 74,
-      "messages": 4,
-      "ctr": 3.09,
+      "impressions": 2430,
+      "reach": 861,
+      "clicks": 68,
+      "messages": 5,
+      "ctr": 2.8,
       "thruplay": 0
     },
     {
+      "name": "Ontem",
+      "impressions": 2392,
+      "reach": 2185,
+      "clicks": 69,
+      "messages": 0,
+      "ctr": 2.88,
+      "thruplay": 341
+    },
+    {
       "name": "2026-11-12_F_REEL_BASTIDOR-quente_NossaVibe",
-      "impressions": 2288,
-      "reach": 1147,
+      "impressions": 2301,
+      "reach": 1150,
       "clicks": 91,
-      "messages": 8,
-      "ctr": 3.98,
-      "thruplay": 219
+      "messages": 6,
+      "ctr": 3.95,
+      "thruplay": 222
     },
     {
       "name": "2026-12-09_F_IMG_OFERTA_LoirosReveillon-A",
-      "impressions": 1991,
-      "reach": 975,
-      "clicks": 51,
+      "impressions": 1762,
+      "reach": 895,
+      "clicks": 43,
       "messages": 3,
-      "ctr": 2.56,
+      "ctr": 2.44,
       "thruplay": 0
     },
     {
       "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
-      "impressions": 1602,
-      "reach": 1229,
-      "clicks": 69,
+      "impressions": 1250,
+      "reach": 945,
+      "clicks": 59,
       "messages": 3,
-      "ctr": 4.31,
+      "ctr": 4.72,
       "thruplay": 0
     },
     {
-      "name": "2026-11-09_F_IMG_DOR-problema_VidaCorrida",
-      "impressions": 922,
-      "reach": 635,
-      "clicks": 43,
-      "messages": 3,
-      "ctr": 4.66,
+      "name": "2026-12-13_FUNDO_CAR_PROVA-quente_loiro-ao-acobreado (sub. CorteReferencia) 15/12",
+      "impressions": 1076,
+      "reach": 858,
+      "clicks": 15,
+      "messages": 0,
+      "ctr": 1.39,
       "thruplay": 0
     }
   ],
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 1313.77,
+    "balance_brl": 1391.73,
     "balance_low": false,
     "account_disabled": false
   },

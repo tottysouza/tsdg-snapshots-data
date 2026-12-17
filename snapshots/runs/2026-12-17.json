@@ -1,0 +1,21 @@
+{
+  "started_at": "2026-12-17T14:51:04.390Z",
+  "duration_ms": 77360,
+  "dates": {
+    "today": "2026-12-17",
+    "current": {
+      "since": "2026-12-10",
+      "until": "2026-12-16",
+      "label_pt": "10 dez a 16 dez"
+    },
+    "previous": {
+      "since": "2026-12-03",
+      "until": "2026-12-09"
+    }
+  },
+  "total": 19,
+  "ok": 19,
+  "partial": 0,
+  "failed": 0,
+  "failures": []
+}
