@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_1778995386836575",
+    "account_name": "BIOMA Jackeline",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-18T14:39:38.981Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-11",
+      "until": "2026-12-17",
+      "label_pt": "11 dez a 17 dez"
+    },
+    "previous": {
+      "since": "2026-12-04",
+      "until": "2026-12-10"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 499.01,
+      "previous": 403.45,
+      "delta_pct": 24
+    },
+    "impressions": {
+      "current": 25976,
+      "previous": 23000,
+      "delta_pct": 13
+    },
+    "reach": {
+      "current": 17921,
+      "previous": 17395,
+      "delta_pct": 3
+    },
+    "clicks": {
+      "current": 669,
+      "previous": 832,
+      "delta_pct": -20
+    },
+    "ctr": {
+      "current": 2.58,
+      "previous": 3.62,
+      "delta_pct": -29
+    },
+    "cpc": {
+      "current": 0.75,
+      "previous": 0.48,
+      "delta_pct": 56
+    },
+    "thruplay": {
+      "current": 2025,
+      "previous": 2106,
+      "delta_pct": -4
+    },
+    "frequency": {
+      "current": 1.45,
+      "previous": 1.32,
+      "delta_pct": 10
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 23,
+        "previous": 20,
+        "delta_pct": 15
+      },
+      "cost": {
+        "current": 21.7,
+        "previous": 20.17,
+        "delta_pct": 8
+      },
+      "top_creative": {
+        "name": "Curto com textura",
+        "value": 5
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Seu cabelo - reconhecimento",
+      "impressions": 6409,
+      "reach": 5819,
+      "clicks": 120,
+      "messages": 3,
+      "ctr": 1.87,
+      "thruplay": 1198
+    },
+    {
+      "name": "Curto com textura",
+      "impressions": 6021,
+      "reach": 4123,
+      "clicks": 160,
+      "messages": 5,
+      "ctr": 2.66,
+      "thruplay": 0
+    },
+    {
+      "name": "Tem lugares",
+      "impressions": 3479,
+      "reach": 2800,
+      "clicks": 163,
+      "messages": 0,
+      "ctr": 4.69,
+      "thruplay": 88
+    },
+    {
+      "name": "Um bom corte começa antes da tesoura",
+      "impressions": 2767,
+      "reach": 1956,
+      "clicks": 68,
+      "messages": 4,
+      "ctr": 2.46,
+      "thruplay": 191
+    },
+    {
+      "name": "Sextou",
+      "impressions": 1528,
+      "reach": 1384,
+      "clicks": 44,
+      "messages": 0,
+      "ctr": 2.88,
+      "thruplay": 28
+    },
+    {
+      "name": "Fim de ano A | Programação especial",
+      "impressions": 1152,
+      "reach": 381,
+      "clicks": 18,
+      "messages": 3,
+      "ctr": 1.56,
+      "thruplay": 0
+    },
+    {
+      "name": "Festas A | Make e penteado com a Jacke",
+      "impressions": 1050,
+      "reach": 734,
+      "clicks": 29,
+      "messages": 1,
+      "ctr": 2.76,
+      "thruplay": 0
+    },
+    {
+      "name": "Natal B | Presente que vira cuidado",
+      "impressions": 1029,
+      "reach": 564,
+      "clicks": 19,
+      "messages": 3,
+      "ctr": 1.85,
+      "thruplay": 0
+    },
+    {
+      "name": "Quem vive",
+      "impressions": 670,
+      "reach": 647,
+      "clicks": 14,
+      "messages": 0,
+      "ctr": 2.09,
+      "thruplay": 0
+    },
+    {
+      "name": "Um pouco que vivi",
+      "impressions": 641,
+      "reach": 398,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 0.78,
+      "thruplay": 460
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 98,
+      "male_pct": 2,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 34,
+      "35-44": 28,
+      "45-54": 14,
+      "55-64": 13,
+      "65+": 11
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 457.43,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

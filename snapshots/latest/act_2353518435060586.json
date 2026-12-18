@@ -4,79 +4,79 @@
     "account_name": "BIOMA Elizete Corrêa",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-17T14:51:24.671Z",
+    "generated_at": "2026-12-18T14:39:39.247Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-10",
-      "until": "2026-12-16",
-      "label_pt": "10 dez a 16 dez"
+      "since": "2026-12-11",
+      "until": "2026-12-17",
+      "label_pt": "11 dez a 17 dez"
     },
     "previous": {
-      "since": "2026-12-03",
-      "until": "2026-12-09"
+      "since": "2026-12-04",
+      "until": "2026-12-10"
     }
   },
   "totals": {
     "spend": {
-      "current": 453.99,
-      "previous": 453.73,
-      "delta_pct": 0
+      "current": 426.65,
+      "previous": 461.74,
+      "delta_pct": -8
     },
     "impressions": {
-      "current": 30480,
-      "previous": 30602,
-      "delta_pct": 0
+      "current": 29497,
+      "previous": 30343,
+      "delta_pct": -3
     },
     "reach": {
-      "current": 22922,
-      "previous": 23227,
-      "delta_pct": -1
+      "current": 21561,
+      "previous": 23315,
+      "delta_pct": -8
     },
     "clicks": {
-      "current": 859,
-      "previous": 916,
-      "delta_pct": -6
+      "current": 819,
+      "previous": 918,
+      "delta_pct": -11
     },
     "ctr": {
-      "current": 2.82,
-      "previous": 2.99,
-      "delta_pct": -6
+      "current": 2.78,
+      "previous": 3.03,
+      "delta_pct": -8
     },
     "cpc": {
-      "current": 0.53,
+      "current": 0.52,
       "previous": 0.5,
-      "delta_pct": 6
+      "delta_pct": 4
     },
     "thruplay": {
-      "current": 6549,
-      "previous": 6945,
-      "delta_pct": -6
+      "current": 6334,
+      "previous": 6887,
+      "delta_pct": -8
     },
     "frequency": {
-      "current": 1.33,
-      "previous": 1.32,
-      "delta_pct": 1
+      "current": 1.37,
+      "previous": 1.3,
+      "delta_pct": 5
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 49,
+        "current": 45,
         "previous": 49,
-        "delta_pct": 0
+        "delta_pct": -8
       },
       "cost": {
-        "current": 9.27,
-        "previous": 9.26,
-        "delta_pct": 0
+        "current": 9.48,
+        "previous": 9.42,
+        "delta_pct": 1
       },
       "top_creative": {
         "name": "Morena iluminada",
-        "value": 27
+        "value": 26
       }
     },
     "instagram_visits": {
@@ -98,89 +98,89 @@
   "top_creatives": [
     {
       "name": "Sobre curtinho",
-      "impressions": 12801,
-      "reach": 11213,
-      "clicks": 69,
+      "impressions": 12522,
+      "reach": 10820,
+      "clicks": 70,
       "messages": 0,
-      "ctr": 0.54,
-      "thruplay": 5049
+      "ctr": 0.56,
+      "thruplay": 4874
     },
     {
       "name": "Morena iluminada",
-      "impressions": 7905,
-      "reach": 5052,
-      "clicks": 331,
-      "messages": 27,
-      "ctr": 4.19,
-      "thruplay": 497
+      "impressions": 7570,
+      "reach": 4915,
+      "clicks": 309,
+      "messages": 26,
+      "ctr": 4.08,
+      "thruplay": 505
     },
     {
       "name": "Devolvendo os cachos",
-      "impressions": 4162,
-      "reach": 2502,
-      "clicks": 279,
-      "messages": 13,
-      "ctr": 6.7,
-      "thruplay": 489
+      "impressions": 3952,
+      "reach": 2480,
+      "clicks": 262,
+      "messages": 10,
+      "ctr": 6.63,
+      "thruplay": 445
     },
     {
       "name": "Sua transição",
-      "impressions": 3207,
-      "reach": 2741,
-      "clicks": 100,
+      "impressions": 3076,
+      "reach": 2666,
+      "clicks": 94,
       "messages": 1,
-      "ctr": 3.12,
-      "thruplay": 156
+      "ctr": 3.06,
+      "thruplay": 148
     },
     {
       "name": "Corte",
-      "impressions": 2072,
-      "reach": 1573,
-      "clicks": 74,
-      "messages": 7,
-      "ctr": 3.57,
-      "thruplay": 288
+      "impressions": 2056,
+      "reach": 1558,
+      "clicks": 77,
+      "messages": 8,
+      "ctr": 3.75,
+      "thruplay": 289
     },
     {
       "name": "Coloração 100% vegetal",
-      "impressions": 117,
-      "reach": 100,
+      "impressions": 110,
+      "reach": 92,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
-      "thruplay": 59
+      "thruplay": 62
     },
     {
       "name": "Protocolo terra fértil",
-      "impressions": 108,
-      "reach": 90,
+      "impressions": 102,
+      "reach": 85,
       "clicks": 1,
       "messages": 0,
-      "ctr": 0.93,
+      "ctr": 0.98,
       "thruplay": 2
     },
     {
       "name": "E se você pudesse (color veg)",
-      "impressions": 51,
-      "reach": 47,
+      "impressions": 50,
+      "reach": 46,
       "clicks": 3,
       "messages": 0,
-      "ctr": 5.88,
+      "ctr": 6,
       "thruplay": 3
     },
     {
       "name": "O mês pegando fogo",
-      "impressions": 30,
-      "reach": 23,
+      "impressions": 27,
+      "reach": 20,
       "clicks": 2,
       "messages": 0,
-      "ctr": 6.67,
+      "ctr": 7.41,
       "thruplay": 4
     },
     {
       "name": "Diagnóstico — Cópia",
-      "impressions": 23,
-      "reach": 18,
+      "impressions": 26,
+      "reach": 19,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -195,7 +195,7 @@
     },
     "age": {
       "18-24": 0,
-      "25-34": 7,
+      "25-34": 8,
       "35-44": 12,
       "45-54": 20,
       "55-64": 29,
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 332.73,
+    "balance_brl": 378.56,
     "balance_low": false,
     "account_disabled": false
   },

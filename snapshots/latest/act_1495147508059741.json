@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Caçapava",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-17T14:52:15.304Z",
+    "generated_at": "2026-12-18T14:41:10.159Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-10",
-      "until": "2026-12-16",
-      "label_pt": "10 dez a 16 dez"
+      "since": "2026-12-11",
+      "until": "2026-12-17",
+      "label_pt": "11 dez a 17 dez"
     },
     "previous": {
-      "since": "2026-12-03",
-      "until": "2026-12-09"
+      "since": "2026-12-04",
+      "until": "2026-12-10"
     }
   },
   "totals": {
     "spend": {
-      "current": 359.38,
-      "previous": 0,
-      "delta_pct": null
+      "current": 336.82,
+      "previous": 61.1,
+      "delta_pct": 451
     },
     "impressions": {
-      "current": 24746,
-      "previous": 0,
-      "delta_pct": null
+      "current": 20667,
+      "previous": 5476,
+      "delta_pct": 277
     },
     "reach": {
-      "current": 14194,
-      "previous": 0,
-      "delta_pct": null
+      "current": 11635,
+      "previous": 4890,
+      "delta_pct": 138
     },
     "clicks": {
-      "current": 212,
-      "previous": 0,
-      "delta_pct": null
+      "current": 167,
+      "previous": 56,
+      "delta_pct": 198
     },
     "ctr": {
-      "current": 0.86,
-      "previous": null,
-      "delta_pct": null
+      "current": 0.81,
+      "previous": 1.02,
+      "delta_pct": -21
     },
     "cpc": {
-      "current": 1.7,
-      "previous": 0,
-      "delta_pct": null
+      "current": 2.02,
+      "previous": 1.09,
+      "delta_pct": 85
     },
     "thruplay": {
-      "current": 780,
-      "previous": 0,
-      "delta_pct": null
+      "current": 598,
+      "previous": 221,
+      "delta_pct": 171
     },
     "frequency": {
-      "current": 1.74,
-      "previous": 0,
-      "delta_pct": null
+      "current": 1.78,
+      "previous": 1.12,
+      "delta_pct": 59
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 18,
-        "previous": 0,
-        "delta_pct": null
+        "current": 15,
+        "previous": 4,
+        "delta_pct": 275
       },
       "cost": {
-        "current": 19.97,
-        "previous": null,
-        "delta_pct": null
+        "current": 22.45,
+        "previous": 15.28,
+        "delta_pct": 47
       },
       "top_creative": {
         "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-        "value": 15
+        "value": 11
       }
     },
     "instagram_visits": {
@@ -98,57 +98,66 @@
   "top_creatives": [
     {
       "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-      "impressions": 15043,
-      "reach": 8424,
-      "clicks": 145,
-      "messages": 15,
-      "ctr": 0.96,
-      "thruplay": 348
+      "impressions": 13168,
+      "reach": 7347,
+      "clicks": 125,
+      "messages": 11,
+      "ctr": 0.95,
+      "thruplay": 319
     },
     {
       "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
-      "impressions": 4570,
-      "reach": 2968,
-      "clicks": 20,
+      "impressions": 4085,
+      "reach": 2673,
+      "clicks": 17,
       "messages": 3,
-      "ctr": 0.44,
-      "thruplay": 81
+      "ctr": 0.42,
+      "thruplay": 70
+    },
+    {
+      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
+      "impressions": 1139,
+      "reach": 664,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 0.53,
+      "thruplay": 42
     },
     {
       "name": "Liberdade nas axilas?",
-      "impressions": 1661,
-      "reach": 1554,
-      "clicks": 17,
+      "impressions": 639,
+      "reach": 620,
+      "clicks": 3,
       "messages": 0,
-      "ctr": 1.02,
+      "ctr": 0.47,
       "thruplay": 0
     },
     {
       "name": "Chega de tabu",
-      "impressions": 1275,
-      "reach": 1223,
-      "clicks": 13,
+      "impressions": 500,
+      "reach": 483,
+      "clicks": 6,
       "messages": 0,
-      "ctr": 1.02,
-      "thruplay": 265
+      "ctr": 1.2,
+      "thruplay": 131
     },
     {
-      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
-      "impressions": 1222,
-      "reach": 736,
-      "clicks": 5,
-      "messages": 0,
-      "ctr": 0.41,
-      "thruplay": 43
+      "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
+      "impressions": 471,
+      "reach": 412,
+      "clicks": 4,
+      "messages": 1,
+      "ctr": 0.85,
+      "thruplay": 17
     },
     {
       "name": "Fui conhecer",
-      "impressions": 383,
-      "reach": 340,
-      "clicks": 4,
+      "impressions": 218,
+      "reach": 198,
+      "clicks": 2,
       "messages": 0,
-      "ctr": 1.04,
-      "thruplay": 14
+      "ctr": 0.92,
+      "thruplay": 7
     },
     {
       "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
@@ -169,47 +178,38 @@
       "thruplay": 0
     },
     {
-      "name": "Depilar a região íntima",
-      "impressions": 122,
-      "reach": 115,
-      "clicks": 3,
+      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
+      "impressions": 29,
+      "reach": 24,
+      "clicks": 0,
       "messages": 0,
-      "ctr": 2.46,
-      "thruplay": 13
-    },
-    {
-      "name": "TOPO | Reel DfSoPr (nov)",
-      "impressions": 73,
-      "reach": 68,
-      "clicks": 1,
-      "messages": 0,
-      "ctr": 1.37,
-      "thruplay": 12
+      "ctr": 0,
+      "thruplay": 0
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 71,
-      "male_pct": 28,
+      "female_pct": 73,
+      "male_pct": 26,
       "unknown_pct": 1
     },
     "age": {
       "18-24": 0,
-      "25-34": 34,
-      "35-44": 32,
+      "25-34": 35,
+      "35-44": 33,
       "45-54": 21,
-      "55-64": 9,
-      "65+": 5
+      "55-64": 8,
+      "65+": 3
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 9.08,
+    "balance_brl": 10.79,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
-    "creative_concentration_over_80",
+    "spend_delta_over_50",
     "balance_low"
   ]
 }

@@ -4,77 +4,79 @@
     "account_name": "BIOMA Silvio Amaral",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-17T14:51:33.516Z",
-    "fetch_status": "ok",
+    "generated_at": "2026-12-18T14:40:31.752Z",
+    "fetch_status": "failed",
     "fetch_source": "github_actions",
-    "notes": []
+    "notes": [
+      "current: timeout 25s",
+      "previous: timeout 25s"
+    ]
   },
   "period": {
     "current": {
-      "since": "2026-12-10",
-      "until": "2026-12-16",
-      "label_pt": "10 dez a 16 dez"
+      "since": "2026-12-11",
+      "until": "2026-12-17",
+      "label_pt": "11 dez a 17 dez"
     },
     "previous": {
-      "since": "2026-12-03",
-      "until": "2026-12-09"
+      "since": "2026-12-04",
+      "until": "2026-12-10"
     }
   },
   "totals": {
     "spend": {
-      "current": 750.01,
-      "previous": 799.85,
-      "delta_pct": -6
+      "current": null,
+      "previous": null,
+      "delta_pct": null
     },
     "impressions": {
-      "current": 25356,
-      "previous": 28394,
-      "delta_pct": -11
+      "current": null,
+      "previous": null,
+      "delta_pct": null
     },
     "reach": {
-      "current": 14447,
-      "previous": 14913,
-      "delta_pct": -3
+      "current": null,
+      "previous": null,
+      "delta_pct": null
     },
     "clicks": {
-      "current": 651,
-      "previous": 769,
-      "delta_pct": -15
+      "current": null,
+      "previous": null,
+      "delta_pct": null
     },
     "ctr": {
-      "current": 2.57,
-      "previous": 2.71,
-      "delta_pct": -5
+      "current": null,
+      "previous": null,
+      "delta_pct": null
     },
     "cpc": {
-      "current": 1.15,
-      "previous": 1.04,
-      "delta_pct": 11
+      "current": null,
+      "previous": null,
+      "delta_pct": null
     },
     "thruplay": {
-      "current": 830,
-      "previous": 783,
-      "delta_pct": 6
+      "current": null,
+      "previous": null,
+      "delta_pct": null
     },
     "frequency": {
-      "current": 1.76,
-      "previous": 1.9,
-      "delta_pct": -7
+      "current": null,
+      "previous": null,
+      "delta_pct": null
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 37,
-        "previous": 36,
-        "delta_pct": 3
+        "current": null,
+        "previous": null,
+        "delta_pct": null
       },
       "cost": {
-        "current": 20.27,
-        "previous": 22.22,
-        "delta_pct": -9
-      },
-      "top_creative": null
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      }
     },
     "instagram_visits": {
       "count": {
@@ -86,35 +88,18 @@
         "current": null,
         "previous": null,
         "delta_pct": null
-      },
-      "top_creative": null
+      }
     },
     "site_visits": null,
     "site_purchases": null
   },
   "top_creatives": [],
-  "demographics": {
-    "gender": {
-      "female_pct": 95,
-      "male_pct": 5,
-      "unknown_pct": 0
-    },
-    "age": {
-      "18-24": 0,
-      "25-34": 23,
-      "35-44": 24,
-      "45-54": 23,
-      "55-64": 18,
-      "65+": 12
-    }
-  },
+  "demographics": null,
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 0,
+    "balance_brl": null,
     "balance_low": false,
     "account_disabled": false
   },
-  "auto_flags": [
-    "balance_low"
-  ]
+  "auto_flags": []
 }

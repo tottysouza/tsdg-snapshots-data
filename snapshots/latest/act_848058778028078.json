@@ -4,79 +4,79 @@
     "account_name": "BIOMA Casa Fio",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-17T14:51:13.077Z",
+    "generated_at": "2026-12-18T14:39:34.058Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-10",
-      "until": "2026-12-16",
-      "label_pt": "10 dez a 16 dez"
+      "since": "2026-12-11",
+      "until": "2026-12-17",
+      "label_pt": "11 dez a 17 dez"
     },
     "previous": {
-      "since": "2026-12-03",
-      "until": "2026-12-09"
+      "since": "2026-12-04",
+      "until": "2026-12-10"
     }
   },
   "totals": {
     "spend": {
-      "current": 411.3,
-      "previous": 380.92,
-      "delta_pct": 8
+      "current": 391.37,
+      "previous": 397.02,
+      "delta_pct": -1
     },
     "impressions": {
-      "current": 27395,
-      "previous": 16012,
-      "delta_pct": 71
+      "current": 26695,
+      "previous": 17921,
+      "delta_pct": 49
     },
     "reach": {
-      "current": 20757,
-      "previous": 9731,
-      "delta_pct": 113
+      "current": 20013,
+      "previous": 11935,
+      "delta_pct": 68
     },
     "clicks": {
-      "current": 604,
-      "previous": 684,
+      "current": 597,
+      "previous": 679,
       "delta_pct": -12
     },
     "ctr": {
-      "current": 2.2,
-      "previous": 4.27,
-      "delta_pct": -48
+      "current": 2.24,
+      "previous": 3.79,
+      "delta_pct": -41
     },
     "cpc": {
-      "current": 0.68,
-      "previous": 0.56,
-      "delta_pct": 21
+      "current": 0.66,
+      "previous": 0.58,
+      "delta_pct": 14
     },
     "thruplay": {
-      "current": 3950,
-      "previous": 3616,
-      "delta_pct": 9
+      "current": 3867,
+      "previous": 3749,
+      "delta_pct": 3
     },
     "frequency": {
-      "current": 1.32,
-      "previous": 1.65,
-      "delta_pct": -20
+      "current": 1.33,
+      "previous": 1.5,
+      "delta_pct": -11
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 30,
-        "previous": 30,
-        "delta_pct": 0
+        "current": 29,
+        "previous": 27,
+        "delta_pct": 7
       },
       "cost": {
-        "current": 13.71,
-        "previous": 12.7,
-        "delta_pct": 8
+        "current": 13.5,
+        "previous": 14.7,
+        "delta_pct": -8
       },
       "top_creative": {
         "name": "Terra fértil — Cópia",
-        "value": 15
+        "value": 14
       }
     },
     "instagram_visits": {
@@ -98,38 +98,38 @@
   "top_creatives": [
     {
       "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
-      "impressions": 14539,
-      "reach": 12310,
-      "clicks": 87,
+      "impressions": 14179,
+      "reach": 12139,
+      "clicks": 102,
       "messages": 0,
-      "ctr": 0.6,
-      "thruplay": 2969
+      "ctr": 0.72,
+      "thruplay": 2914
     },
     {
       "name": "Terra fértil — Cópia",
-      "impressions": 3836,
-      "reach": 2825,
-      "clicks": 109,
-      "messages": 15,
+      "impressions": 3731,
+      "reach": 2756,
+      "clicks": 106,
+      "messages": 14,
       "ctr": 2.84,
-      "thruplay": 278
+      "thruplay": 267
     },
     {
       "name": "Se você mora em Salvador",
-      "impressions": 3451,
-      "reach": 2964,
-      "clicks": 267,
-      "messages": 0,
-      "ctr": 7.74,
-      "thruplay": 645
+      "impressions": 3400,
+      "reach": 2915,
+      "clicks": 257,
+      "messages": 1,
+      "ctr": 7.56,
+      "thruplay": 648
     },
     {
-      "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
-      "impressions": 1501,
-      "reach": 1189,
-      "clicks": 29,
-      "messages": 5,
-      "ctr": 1.93,
+      "name": "MP | ESCOVA & MAKE · Pronta para as festas",
+      "impressions": 1201,
+      "reach": 674,
+      "clicks": 28,
+      "messages": 3,
+      "ctr": 2.33,
       "thruplay": 0
     },
     {
@@ -142,21 +142,30 @@
       "thruplay": 26
     },
     {
-      "name": "MP | ESCOVA & MAKE · Pronta para as festas",
-      "impressions": 734,
-      "reach": 483,
-      "clicks": 21,
-      "messages": 3,
-      "ctr": 2.86,
+      "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
+      "impressions": 797,
+      "reach": 683,
+      "clicks": 18,
+      "messages": 4,
+      "ctr": 2.26,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
+      "impressions": 771,
+      "reach": 513,
+      "clicks": 18,
+      "messages": 5,
+      "ctr": 2.33,
       "thruplay": 0
     },
     {
       "name": "MP | DETOX DAY 22.12 · Um dia para o couro cabeludo",
-      "impressions": 528,
-      "reach": 348,
+      "impressions": 541,
+      "reach": 354,
       "clicks": 15,
       "messages": 1,
-      "ctr": 2.84,
+      "ctr": 2.77,
       "thruplay": 0
     },
     {
@@ -170,27 +179,18 @@
     },
     {
       "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
-      "impressions": 394,
-      "reach": 261,
-      "clicks": 4,
-      "messages": 1,
-      "ctr": 1.02,
-      "thruplay": 0
-    },
-    {
-      "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
-      "impressions": 359,
-      "reach": 249,
-      "clicks": 12,
-      "messages": 2,
-      "ctr": 3.34,
+      "impressions": 217,
+      "reach": 165,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 0.92,
       "thruplay": 0
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 97,
-      "male_pct": 3,
+      "female_pct": 98,
+      "male_pct": 2,
       "unknown_pct": 0
     },
     "age": {
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 17.96,
+    "balance_brl": 57.11,
     "balance_low": false,
     "account_disabled": false
   },
