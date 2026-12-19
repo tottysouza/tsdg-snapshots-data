@@ -4,64 +4,63 @@
     "account_name": "BIOMA Silvio Amaral",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-18T14:40:31.752Z",
-    "fetch_status": "failed",
+    "generated_at": "2026-12-19T13:50:35.836Z",
+    "fetch_status": "partial",
     "fetch_source": "github_actions",
     "notes": [
-      "current: timeout 25s",
-      "previous: timeout 25s"
+      "current: timeout 25s"
     ]
   },
   "period": {
     "current": {
-      "since": "2026-12-11",
-      "until": "2026-12-17",
-      "label_pt": "11 dez a 17 dez"
+      "since": "2026-12-12",
+      "until": "2026-12-18",
+      "label_pt": "12 dez a 18 dez"
     },
     "previous": {
-      "since": "2026-12-04",
-      "until": "2026-12-10"
+      "since": "2026-12-05",
+      "until": "2026-12-11"
     }
   },
   "totals": {
     "spend": {
       "current": null,
-      "previous": null,
+      "previous": 825.59,
       "delta_pct": null
     },
     "impressions": {
       "current": null,
-      "previous": null,
+      "previous": 28747,
       "delta_pct": null
     },
     "reach": {
       "current": null,
-      "previous": null,
+      "previous": 15401,
       "delta_pct": null
     },
     "clicks": {
       "current": null,
-      "previous": null,
+      "previous": 757,
       "delta_pct": null
     },
     "ctr": {
       "current": null,
-      "previous": null,
+      "previous": 2.63,
       "delta_pct": null
     },
     "cpc": {
       "current": null,
-      "previous": null,
+      "previous": 1.09,
       "delta_pct": null
     },
     "thruplay": {
       "current": null,
-      "previous": null,
+      "previous": 812,
       "delta_pct": null
     },
     "frequency": {
       "current": null,
-      "previous": null,
+      "previous": 1.87,
       "delta_pct": null
     }
   },
@@ -69,12 +68,12 @@
     "whatsapp_messages": {
       "count": {
         "current": null,
-        "previous": null,
+        "previous": 34,
         "delta_pct": null
       },
       "cost": {
         "current": null,
-        "previous": null,
+        "previous": 24.28,
         "delta_pct": null
       }
     },

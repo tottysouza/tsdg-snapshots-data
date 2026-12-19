@@ -4,30 +4,30 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-18T14:41:17.204Z",
+    "generated_at": "2026-12-19T13:51:14.046Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-11",
-      "until": "2026-12-17",
-      "label_pt": "11 dez a 17 dez"
+      "since": "2026-12-12",
+      "until": "2026-12-18",
+      "label_pt": "12 dez a 18 dez"
     },
     "previous": {
-      "since": "2026-12-04",
-      "until": "2026-12-10"
+      "since": "2026-12-05",
+      "until": "2026-12-11"
     }
   },
   "totals": {
     "spend": {
-      "current": 2088.01,
+      "current": 2088.04,
       "previous": 0,
       "delta_pct": null
     },
     "impressions": {
-      "current": 301265,
+      "current": 301269,
       "previous": 0,
       "delta_pct": null
     },
@@ -52,7 +52,7 @@
       "delta_pct": null
     },
     "thruplay": {
-      "current": 14645,
+      "current": 14647,
       "previous": 0,
       "delta_pct": null
     },
@@ -70,7 +70,7 @@
         "delta_pct": null
       },
       "cost": {
-        "current": 1044.01,
+        "current": 1044.02,
         "previous": null,
         "delta_pct": null
       },
@@ -116,25 +116,25 @@
     },
     {
       "name": "Novo anúncio boticario_navegantes",
-      "impressions": 34560,
-      "reach": 29303,
+      "impressions": 34561,
+      "reach": 29321,
       "clicks": 395,
       "messages": 1,
       "ctr": 1.14,
-      "thruplay": 2040
+      "thruplay": 2041
     },
     {
       "name": "Novo anúncio São Joaquim da Barra",
-      "impressions": 33854,
+      "impressions": 33855,
       "reach": 25620,
       "clicks": 304,
       "messages": 0,
       "ctr": 0.9,
-      "thruplay": 1366
+      "thruplay": 1367
     },
     {
       "name": "oboticario_teresina anuncio",
-      "impressions": 32148,
+      "impressions": 32149,
       "reach": 26666,
       "clicks": 359,
       "messages": 0,
@@ -170,7 +170,7 @@
     },
     {
       "name": "Novo anúncio boticario_stacruzrn",
-      "impressions": 21757,
+      "impressions": 21758,
       "reach": 12452,
       "clicks": 340,
       "messages": 0,
@@ -195,7 +195,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 2088.01,
+    "balance_brl": 2088.04,
     "balance_low": false,
     "account_disabled": false
   },

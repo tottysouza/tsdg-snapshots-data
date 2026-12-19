@@ -4,60 +4,60 @@
     "account_name": "BIOMA Yu Tin Tin",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-18T14:40:39.487Z",
+    "generated_at": "2026-12-19T13:50:45.637Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-11",
-      "until": "2026-12-17",
-      "label_pt": "11 dez a 17 dez"
+      "since": "2026-12-12",
+      "until": "2026-12-18",
+      "label_pt": "12 dez a 18 dez"
     },
     "previous": {
-      "since": "2026-12-04",
-      "until": "2026-12-10"
+      "since": "2026-12-05",
+      "until": "2026-12-11"
     }
   },
   "totals": {
     "spend": {
-      "current": 54.96,
+      "current": 117.18,
       "previous": 0,
       "delta_pct": null
     },
     "impressions": {
-      "current": 5067,
+      "current": 10795,
       "previous": 0,
       "delta_pct": null
     },
     "reach": {
-      "current": 4561,
+      "current": 9187,
       "previous": 0,
       "delta_pct": null
     },
     "clicks": {
-      "current": 133,
+      "current": 307,
       "previous": 0,
       "delta_pct": null
     },
     "ctr": {
-      "current": 2.62,
+      "current": 2.84,
       "previous": null,
       "delta_pct": null
     },
     "cpc": {
-      "current": 0.41,
+      "current": 0.38,
       "previous": 0,
       "delta_pct": null
     },
     "thruplay": {
-      "current": 675,
+      "current": 1646,
       "previous": 0,
       "delta_pct": null
     },
     "frequency": {
-      "current": 1.11,
+      "current": 1.18,
       "previous": 0,
       "delta_pct": null
     }
@@ -65,18 +65,18 @@
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 3,
+        "current": 7,
         "previous": 0,
         "delta_pct": null
       },
       "cost": {
-        "current": 18.32,
+        "current": 16.74,
         "previous": null,
         "delta_pct": null
       },
       "top_creative": {
-        "name": "2026-12-17_FUNDO_REELS_AUTORIDADE-morno_cada-cabelo-historia-ellen",
-        "value": 2
+        "name": "2026-12-17_FUNDO_REELS_BASTIDOR-quente_hair-spa-boa-companhia",
+        "value": 3
       }
     },
     "instagram_visits": {
@@ -98,88 +98,90 @@
   "top_creatives": [
     {
       "name": "2026-11-02_T_REEL_PROVA-inconsciente_Debutante",
-      "impressions": 2001,
-      "reach": 1949,
-      "clicks": 18,
+      "impressions": 4519,
+      "reach": 4485,
+      "clicks": 41,
       "messages": 0,
-      "ctr": 0.9,
-      "thruplay": 405
+      "ctr": 0.91,
+      "thruplay": 987
     },
     {
       "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_sextou-tin",
-      "impressions": 1547,
-      "reach": 1478,
-      "clicks": 87,
+      "impressions": 3323,
+      "reach": 3057,
+      "clicks": 211,
       "messages": 0,
-      "ctr": 5.62,
-      "thruplay": 196
+      "ctr": 6.35,
+      "thruplay": 533
     },
     {
       "name": "2026-12-17_FUNDO_REELS_BASTIDOR-quente_hair-spa-boa-companhia",
-      "impressions": 941,
-      "reach": 707,
-      "clicks": 16,
-      "messages": 1,
-      "ctr": 1.7,
-      "thruplay": 44
-    },
-    {
-      "name": "2026-12-17_FUNDO_REELS_AUTORIDADE-morno_cada-cabelo-historia-ellen",
-      "impressions": 201,
-      "reach": 129,
-      "clicks": 3,
-      "messages": 2,
-      "ctr": 1.49,
-      "thruplay": 13
-    },
-    {
-      "name": "2026-12-17_FUNDO_REELS_TRANSFORMACAO-quente_barbearia-corte",
-      "impressions": 185,
-      "reach": 162,
-      "clicks": 1,
-      "messages": 0,
-      "ctr": 0.54,
-      "thruplay": 8
+      "impressions": 1676,
+      "reach": 998,
+      "clicks": 26,
+      "messages": 3,
+      "ctr": 1.55,
+      "thruplay": 68
     },
     {
       "name": "2026-12-17_FUNDO_REELS_PROVA-quente_evoluindo-loiro",
-      "impressions": 163,
-      "reach": 106,
-      "clicks": 8,
+      "impressions": 487,
+      "reach": 287,
+      "clicks": 18,
+      "messages": 2,
+      "ctr": 3.7,
+      "thruplay": 12
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_AUTORIDADE-morno_cada-cabelo-historia-ellen",
+      "impressions": 482,
+      "reach": 220,
+      "clicks": 5,
+      "messages": 2,
+      "ctr": 1.04,
+      "thruplay": 31
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_TRANSFORMACAO-quente_barbearia-corte",
+      "impressions": 264,
+      "reach": 196,
+      "clicks": 6,
       "messages": 0,
-      "ctr": 4.91,
-      "thruplay": 5
+      "ctr": 2.27,
+      "thruplay": 9
     },
     {
       "name": "2026-12-17_TOPO_REELS_PROVA-frio_evoluindo-loiro",
-      "impressions": 29,
-      "reach": 29,
+      "impressions": 44,
+      "reach": 44,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
-      "thruplay": 4
+      "thruplay": 6
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 69,
-      "male_pct": 31,
+      "female_pct": 66,
+      "male_pct": 34,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
-      "25-34": 35,
-      "35-44": 17,
-      "45-54": 12,
-      "55-64": 14,
-      "65+": 21
+      "25-34": 36,
+      "35-44": 16,
+      "45-54": 11,
+      "55-64": 15,
+      "65+": 22
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 27.31,
+    "balance_brl": 14.42,
     "balance_low": false,
     "account_disabled": false
   },
-  "auto_flags": []
+  "auto_flags": [
+    "balance_low"
+  ]
 }

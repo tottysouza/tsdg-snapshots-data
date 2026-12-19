@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_1813229102959243",
+    "account_name": "MORINGA Hair",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-19T13:50:56.189Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-12",
+      "until": "2026-12-18",
+      "label_pt": "12 dez a 18 dez"
+    },
+    "previous": {
+      "since": "2026-12-05",
+      "until": "2026-12-11"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 231.15,
+      "previous": 308.09,
+      "delta_pct": -25
+    },
+    "impressions": {
+      "current": 9775,
+      "previous": 13662,
+      "delta_pct": -28
+    },
+    "reach": {
+      "current": 7196,
+      "previous": 7885,
+      "delta_pct": -9
+    },
+    "clicks": {
+      "current": 471,
+      "previous": 592,
+      "delta_pct": -20
+    },
+    "ctr": {
+      "current": 4.82,
+      "previous": 4.33,
+      "delta_pct": 11
+    },
+    "cpc": {
+      "current": 0.49,
+      "previous": 0.52,
+      "delta_pct": -6
+    },
+    "thruplay": {
+      "current": 755,
+      "previous": 968,
+      "delta_pct": -22
+    },
+    "frequency": {
+      "current": 1.36,
+      "previous": 1.73,
+      "delta_pct": -21
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 26,
+        "previous": 37,
+        "delta_pct": -30
+      },
+      "cost": {
+        "current": 8.89,
+        "previous": 8.33,
+        "delta_pct": 7
+      },
+      "top_creative": {
+        "name": "FUNDO_Ha-cabelos",
+        "value": 22
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "FUNDO_Ha-cabelos",
+      "impressions": 4675,
+      "reach": 3224,
+      "clicks": 193,
+      "messages": 22,
+      "ctr": 4.13,
+      "thruplay": 378
+    },
+    {
+      "name": "A novela natalina",
+      "impressions": 2255,
+      "reach": 2056,
+      "clicks": 130,
+      "messages": 0,
+      "ctr": 5.76,
+      "thruplay": 171
+    },
+    {
+      "name": "Lumière Point",
+      "impressions": 870,
+      "reach": 847,
+      "clicks": 55,
+      "messages": 0,
+      "ctr": 6.32,
+      "thruplay": 54
+    },
+    {
+      "name": "2026-12-16_MEIO_REELS_PROVA-morno_princesa-iluminada",
+      "impressions": 716,
+      "reach": 686,
+      "clicks": 36,
+      "messages": 0,
+      "ctr": 5.03,
+      "thruplay": 66
+    },
+    {
+      "name": "2026-12-03_FUNDO_REELS_SAZONAL-consc_Natal-Lumiere",
+      "impressions": 570,
+      "reach": 294,
+      "clicks": 14,
+      "messages": 3,
+      "ctr": 2.46,
+      "thruplay": 37
+    },
+    {
+      "name": "Lumière Point",
+      "impressions": 239,
+      "reach": 163,
+      "clicks": 17,
+      "messages": 1,
+      "ctr": 7.11,
+      "thruplay": 18
+    },
+    {
+      "name": "Naturalíssima",
+      "impressions": 184,
+      "reach": 175,
+      "clicks": 18,
+      "messages": 0,
+      "ctr": 9.78,
+      "thruplay": 12
+    },
+    {
+      "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_natal-que-lute-ep3",
+      "impressions": 102,
+      "reach": 95,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 2.94,
+      "thruplay": 6
+    },
+    {
+      "name": "Princesa iluminada",
+      "impressions": 99,
+      "reach": 58,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 4.04,
+      "thruplay": 9
+    },
+    {
+      "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_natal-que-lute-ep2",
+      "impressions": 55,
+      "reach": 51,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 3
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 94,
+      "male_pct": 6,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 16,
+      "35-44": 18,
+      "45-54": 26,
+      "55-64": 23,
+      "65+": 17
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 223.08,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "creative_concentration_over_80"
+  ]
+}
