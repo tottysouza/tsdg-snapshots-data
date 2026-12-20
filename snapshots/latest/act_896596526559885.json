@@ -4,62 +4,62 @@
     "account_name": "VIRGO Cases",
     "segment": "TECH",
     "template": "VIRGO",
-    "generated_at": "2026-12-19T13:51:03.156Z",
+    "generated_at": "2026-12-20T14:04:16.018Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-12",
-      "until": "2026-12-18",
-      "label_pt": "12 dez a 18 dez"
+      "since": "2026-12-13",
+      "until": "2026-12-19",
+      "label_pt": "13 dez a 19 dez"
     },
     "previous": {
-      "since": "2026-12-05",
-      "until": "2026-12-11"
+      "since": "2026-12-06",
+      "until": "2026-12-12"
     }
   },
   "totals": {
     "spend": {
-      "current": 511.39,
-      "previous": 844.07,
-      "delta_pct": -39
+      "current": 452.48,
+      "previous": 856.8,
+      "delta_pct": -47
     },
     "impressions": {
-      "current": 22642,
-      "previous": 35168,
-      "delta_pct": -36
+      "current": 22133,
+      "previous": 31722,
+      "delta_pct": -30
     },
     "reach": {
-      "current": 16052,
-      "previous": 22430,
-      "delta_pct": -28
+      "current": 16267,
+      "previous": 19464,
+      "delta_pct": -16
     },
     "clicks": {
-      "current": 813,
-      "previous": 2202,
-      "delta_pct": -63
+      "current": 777,
+      "previous": 1956,
+      "delta_pct": -60
     },
     "ctr": {
-      "current": 3.59,
-      "previous": 6.26,
+      "current": 3.51,
+      "previous": 6.17,
       "delta_pct": -43
     },
     "cpc": {
-      "current": 0.63,
-      "previous": 0.38,
-      "delta_pct": 66
+      "current": 0.58,
+      "previous": 0.44,
+      "delta_pct": 32
     },
     "thruplay": {
-      "current": 1057,
-      "previous": 618,
-      "delta_pct": 71
+      "current": 1088,
+      "previous": 642,
+      "delta_pct": 69
     },
     "frequency": {
-      "current": 1.41,
-      "previous": 1.57,
-      "delta_pct": -10
+      "current": 1.36,
+      "previous": 1.63,
+      "delta_pct": -17
     }
   },
   "conversions": {
@@ -70,13 +70,13 @@
         "delta_pct": 0
       },
       "cost": {
-        "current": 102.28,
-        "previous": 168.81,
-        "delta_pct": -39
+        "current": 90.5,
+        "previous": 171.36,
+        "delta_pct": -47
       },
       "top_creative": {
         "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
-        "value": 1
+        "value": 2
       }
     },
     "instagram_visits": {
@@ -118,84 +118,75 @@
   "top_creatives": [
     {
       "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
-      "impressions": 8067,
-      "reach": 6701,
-      "clicks": 263,
-      "messages": 1,
-      "ctr": 3.26,
-      "thruplay": 673
+      "impressions": 8945,
+      "reach": 7195,
+      "clicks": 305,
+      "messages": 2,
+      "ctr": 3.41,
+      "thruplay": 765
     },
     {
       "name": "TOPO · \"A forma\" vídeo (post IG) v2",
-      "impressions": 4700,
-      "reach": 4336,
-      "clicks": 81,
+      "impressions": 4721,
+      "reach": 4290,
+      "clicks": 77,
       "messages": 0,
-      "ctr": 1.72,
-      "thruplay": 217
+      "ctr": 1.63,
+      "thruplay": 209
     },
     {
       "name": "TOPO · \"No fim do dia / ritual\" carrossel (post IG) · dez/26",
-      "impressions": 4182,
-      "reach": 3172,
-      "clicks": 219,
+      "impressions": 4228,
+      "reach": 3198,
+      "clicks": 220,
       "messages": 1,
-      "ctr": 5.24,
+      "ctr": 5.2,
       "thruplay": 0
     },
     {
       "name": "RMKT · Felipe Watches + cupom",
-      "impressions": 1891,
-      "reach": 895,
-      "clicks": 107,
+      "impressions": 1221,
+      "reach": 672,
+      "clicks": 72,
       "messages": 1,
-      "ctr": 5.66,
-      "thruplay": 37
+      "ctr": 5.9,
+      "thruplay": 25
     },
     {
       "name": "AQ · \"Cada peça\" (post IG) · out/26",
-      "impressions": 1574,
-      "reach": 1095,
-      "clicks": 82,
-      "messages": 1,
-      "ctr": 5.21,
-      "thruplay": 98
+      "impressions": 1011,
+      "reach": 770,
+      "clicks": 49,
+      "messages": 0,
+      "ctr": 4.85,
+      "thruplay": 63
     },
     {
       "name": "TOPO · \"Alguns hábitos\" carrossel (post IG) · dez/26",
-      "impressions": 918,
-      "reach": 747,
-      "clicks": 37,
+      "impressions": 937,
+      "reach": 760,
+      "clicks": 38,
       "messages": 0,
-      "ctr": 4.03,
+      "ctr": 4.06,
       "thruplay": 0
     },
     {
       "name": "QUENTE · \"Design que chama atenção\" reel (post IG) · dez/26",
-      "impressions": 549,
-      "reach": 486,
-      "clicks": 9,
+      "impressions": 579,
+      "reach": 508,
+      "clicks": 11,
       "messages": 1,
-      "ctr": 1.64,
-      "thruplay": 22
+      "ctr": 1.9,
+      "thruplay": 23
     },
     {
       "name": "TOPO · \"Elegância que acompanha\" (post IG) v2",
-      "impressions": 436,
-      "reach": 397,
-      "clicks": 5,
+      "impressions": 335,
+      "reach": 310,
+      "clicks": 3,
       "messages": 0,
-      "ctr": 1.15,
+      "ctr": 0.9,
       "thruplay": 3
-    },
-    {
-      "name": "RMKT · \"10\" Coleção/tempo",
-      "impressions": 123,
-      "reach": 93,
-      "clicks": 4,
-      "messages": 0,
-      "ctr": 3.25,
-      "thruplay": 0
     },
     {
       "name": "QUENTE · \"No fim do dia / ritual\" carrossel (post IG) · dez/26",
@@ -205,26 +196,35 @@
       "messages": 0,
       "ctr": 1.68,
       "thruplay": 0
+    },
+    {
+      "name": "RMKT · \"10\" Coleção/tempo",
+      "impressions": 27,
+      "reach": 23,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 16,
-      "male_pct": 84,
+      "female_pct": 18,
+      "male_pct": 82,
       "unknown_pct": 0
     },
     "age": {
-      "18-24": 6,
+      "18-24": 7,
       "25-34": 39,
-      "35-44": 28,
-      "45-54": 15,
+      "35-44": 27,
+      "45-54": 14,
       "55-64": 8,
       "65+": 5
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 518.96,
+    "balance_brl": 538.44,
     "balance_low": false,
     "account_disabled": false
   },

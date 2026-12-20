@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Bragança",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-19T13:50:58.348Z",
+    "generated_at": "2026-12-20T14:04:12.146Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-12",
-      "until": "2026-12-18",
-      "label_pt": "12 dez a 18 dez"
+      "since": "2026-12-13",
+      "until": "2026-12-19",
+      "label_pt": "13 dez a 19 dez"
     },
     "previous": {
-      "since": "2026-12-05",
-      "until": "2026-12-11"
+      "since": "2026-12-06",
+      "until": "2026-12-12"
     }
   },
   "totals": {
     "spend": {
-      "current": 325.99,
-      "previous": 158.59,
-      "delta_pct": 106
+      "current": 345.75,
+      "previous": 196.55,
+      "delta_pct": 76
     },
     "impressions": {
-      "current": 30990,
-      "previous": 12949,
-      "delta_pct": 139
+      "current": 36260,
+      "previous": 15862,
+      "delta_pct": 129
     },
     "reach": {
-      "current": 18649,
-      "previous": 10110,
-      "delta_pct": 84
+      "current": 22494,
+      "previous": 11645,
+      "delta_pct": 93
     },
     "clicks": {
-      "current": 337,
-      "previous": 135,
-      "delta_pct": 150
+      "current": 413,
+      "previous": 163,
+      "delta_pct": 153
     },
     "ctr": {
-      "current": 1.09,
-      "previous": 1.04,
-      "delta_pct": 5
+      "current": 1.14,
+      "previous": 1.03,
+      "delta_pct": 11
     },
     "cpc": {
-      "current": 0.97,
-      "previous": 1.17,
-      "delta_pct": -17
+      "current": 0.84,
+      "previous": 1.21,
+      "delta_pct": -31
     },
     "thruplay": {
-      "current": 1479,
-      "previous": 481,
-      "delta_pct": 207
+      "current": 1869,
+      "previous": 585,
+      "delta_pct": 219
     },
     "frequency": {
-      "current": 1.66,
-      "previous": 1.28,
-      "delta_pct": 30
+      "current": 1.61,
+      "previous": 1.36,
+      "delta_pct": 18
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 54,
-        "previous": 14,
-        "delta_pct": 286
+        "current": 57,
+        "previous": 20,
+        "delta_pct": 185
       },
       "cost": {
-        "current": 6.04,
-        "previous": 11.33,
-        "delta_pct": -47
+        "current": 6.07,
+        "previous": 9.83,
+        "delta_pct": -38
       },
       "top_creative": {
         "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
-        "value": 16
+        "value": 18
       }
     },
     "instagram_visits": {
@@ -98,75 +98,75 @@
   "top_creatives": [
     {
       "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
-      "impressions": 16049,
-      "reach": 11159,
-      "clicks": 126,
-      "messages": 16,
+      "impressions": 16607,
+      "reach": 11581,
+      "clicks": 132,
+      "messages": 18,
       "ctr": 0.79,
-      "thruplay": 1069
+      "thruplay": 1117
+    },
+    {
+      "name": "Mudamos para te atender",
+      "impressions": 5307,
+      "reach": 4265,
+      "clicks": 81,
+      "messages": 0,
+      "ctr": 1.53,
+      "thruplay": 0
     },
     {
       "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
-      "impressions": 3357,
-      "reach": 2253,
-      "clicks": 26,
+      "impressions": 3809,
+      "reach": 2669,
+      "clicks": 30,
       "messages": 6,
-      "ctr": 0.77,
-      "thruplay": 76
+      "ctr": 0.79,
+      "thruplay": 99
     },
     {
       "name": "[NOV] 3 sessões grátis",
-      "impressions": 2679,
-      "reach": 1782,
+      "impressions": 2805,
+      "reach": 2011,
       "clicks": 23,
-      "messages": 6,
-      "ctr": 0.86,
-      "thruplay": 77
+      "messages": 4,
+      "ctr": 0.82,
+      "thruplay": 76
     },
     {
       "name": "AD01 | Consultor | Copy A emocional | arte oficial",
-      "impressions": 2227,
-      "reach": 1078,
-      "clicks": 51,
-      "messages": 14,
+      "impressions": 2271,
+      "reach": 1102,
+      "clicks": 52,
+      "messages": 15,
       "ctr": 2.29,
       "thruplay": 0
     },
     {
-      "name": "Mudamos para te atender",
-      "impressions": 2201,
-      "reach": 2022,
-      "clicks": 32,
-      "messages": 0,
-      "ctr": 1.45,
-      "thruplay": 0
-    },
-    {
       "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
-      "impressions": 1922,
-      "reach": 890,
-      "clicks": 48,
-      "messages": 10,
-      "ctr": 2.5,
-      "thruplay": 0
-    },
-    {
-      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
-      "impressions": 1832,
-      "reach": 964,
-      "clicks": 26,
-      "messages": 2,
-      "ctr": 1.42,
+      "impressions": 1902,
+      "reach": 907,
+      "clicks": 49,
+      "messages": 12,
+      "ctr": 2.58,
       "thruplay": 0
     },
     {
       "name": "[NOV] TOPO 3 sessões",
-      "impressions": 693,
-      "reach": 686,
-      "clicks": 5,
+      "impressions": 1792,
+      "reach": 1639,
+      "clicks": 24,
       "messages": 0,
-      "ctr": 0.72,
-      "thruplay": 257
+      "ctr": 1.34,
+      "thruplay": 577
+    },
+    {
+      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
+      "impressions": 1737,
+      "reach": 921,
+      "clicks": 22,
+      "messages": 2,
+      "ctr": 1.27,
+      "thruplay": 0
     },
     {
       "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
@@ -180,22 +180,22 @@
   ],
   "demographics": {
     "gender": {
-      "female_pct": 58,
-      "male_pct": 41,
-      "unknown_pct": 1
+      "female_pct": 57,
+      "male_pct": 43,
+      "unknown_pct": 0
     },
     "age": {
-      "18-24": 6,
-      "25-34": 48,
-      "35-44": 27,
-      "45-54": 12,
-      "55-64": 4,
-      "65+": 3
+      "18-24": 5,
+      "25-34": 45,
+      "35-44": 26,
+      "45-54": 13,
+      "55-64": 6,
+      "65+": 5
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 14.56,
+    "balance_brl": 19.96,
     "balance_low": false,
     "account_disabled": false
   },

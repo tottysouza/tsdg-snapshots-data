@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "account_id": "act_1495147508059741",
+    "account_name": "Espaçolaser Caçapava",
+    "segment": "LASER",
+    "template": "LASER",
+    "generated_at": "2026-12-20T14:04:20.081Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-13",
+      "until": "2026-12-19",
+      "label_pt": "13 dez a 19 dez"
+    },
+    "previous": {
+      "since": "2026-12-06",
+      "until": "2026-12-12"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 300.62,
+      "previous": 180.55,
+      "delta_pct": 67
+    },
+    "impressions": {
+      "current": 15504,
+      "previous": 14083,
+      "delta_pct": 10
+    },
+    "reach": {
+      "current": 9103,
+      "previous": 10055,
+      "delta_pct": -9
+    },
+    "clicks": {
+      "current": 104,
+      "previous": 133,
+      "delta_pct": -22
+    },
+    "ctr": {
+      "current": 0.67,
+      "previous": 0.94,
+      "delta_pct": -29
+    },
+    "cpc": {
+      "current": 2.89,
+      "previous": 1.36,
+      "delta_pct": 113
+    },
+    "thruplay": {
+      "current": 377,
+      "previous": 551,
+      "delta_pct": -32
+    },
+    "frequency": {
+      "current": 1.7,
+      "previous": 1.4,
+      "delta_pct": 21
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 11,
+        "previous": 10,
+        "delta_pct": 10
+      },
+      "cost": {
+        "current": 27.33,
+        "previous": 18.05,
+        "delta_pct": 51
+      },
+      "top_creative": {
+        "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
+        "value": 6
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
+      "impressions": 7464,
+      "reach": 4403,
+      "clicks": 69,
+      "messages": 6,
+      "ctr": 0.92,
+      "thruplay": 168
+    },
+    {
+      "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
+      "impressions": 3205,
+      "reach": 2500,
+      "clicks": 18,
+      "messages": 3,
+      "ctr": 0.56,
+      "thruplay": 111
+    },
+    {
+      "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
+      "impressions": 3058,
+      "reach": 2147,
+      "clicks": 12,
+      "messages": 2,
+      "ctr": 0.39,
+      "thruplay": 50
+    },
+    {
+      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
+      "impressions": 928,
+      "reach": 517,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 0.54,
+      "thruplay": 33
+    },
+    {
+      "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
+      "impressions": 390,
+      "reach": 357,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 10
+    },
+    {
+      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
+      "impressions": 167,
+      "reach": 147,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 5
+    },
+    {
+      "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
+      "impressions": 150,
+      "reach": 144,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
+      "impressions": 65,
+      "reach": 54,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
+      "impressions": 39,
+      "reach": 31,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
+      "impressions": 38,
+      "reach": 37,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 74,
+      "male_pct": 25,
+      "unknown_pct": 1
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 37,
+      "35-44": 35,
+      "45-54": 21,
+      "55-64": 6,
+      "65+": 2
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 11.12,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "balance_low"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "account_id": "act_1073344743202770",
+    "account_name": "BIOMA Yu Tin Tin",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-20T14:03:55.558Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-13",
+      "until": "2026-12-19",
+      "label_pt": "13 dez a 19 dez"
+    },
+    "previous": {
+      "since": "2026-12-06",
+      "until": "2026-12-12"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 164.09,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "impressions": {
+      "current": 16035,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "reach": {
+      "current": 13271,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "clicks": {
+      "current": 430,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "ctr": {
+      "current": 2.68,
+      "previous": null,
+      "delta_pct": null
+    },
+    "cpc": {
+      "current": 0.38,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "thruplay": {
+      "current": 2549,
+      "previous": 0,
+      "delta_pct": null
+    },
+    "frequency": {
+      "current": 1.21,
+      "previous": 0,
+      "delta_pct": null
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 11,
+        "previous": 0,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": 14.92,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "2026-12-17_FUNDO_REELS_BASTIDOR-quente_hair-spa-boa-companhia",
+        "value": 5
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-11-02_T_REEL_PROVA-inconsciente_Debutante",
+      "impressions": 7354,
+      "reach": 7056,
+      "clicks": 61,
+      "messages": 0,
+      "ctr": 0.83,
+      "thruplay": 1602
+    },
+    {
+      "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_sextou-tin",
+      "impressions": 4569,
+      "reach": 3969,
+      "clicks": 297,
+      "messages": 0,
+      "ctr": 6.5,
+      "thruplay": 778
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_BASTIDOR-quente_hair-spa-boa-companhia",
+      "impressions": 2244,
+      "reach": 1155,
+      "clicks": 31,
+      "messages": 5,
+      "ctr": 1.38,
+      "thruplay": 89
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_PROVA-quente_evoluindo-loiro",
+      "impressions": 775,
+      "reach": 429,
+      "clicks": 27,
+      "messages": 4,
+      "ctr": 3.48,
+      "thruplay": 18
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_AUTORIDADE-morno_cada-cabelo-historia-ellen",
+      "impressions": 740,
+      "reach": 281,
+      "clicks": 8,
+      "messages": 2,
+      "ctr": 1.08,
+      "thruplay": 45
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_TRANSFORMACAO-quente_barbearia-corte",
+      "impressions": 303,
+      "reach": 220,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 1.98,
+      "thruplay": 11
+    },
+    {
+      "name": "2026-12-17_TOPO_REELS_PROVA-frio_evoluindo-loiro",
+      "impressions": 50,
+      "reach": 49,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 6
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 65,
+      "male_pct": 35,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 34,
+      "35-44": 14,
+      "45-54": 11,
+      "55-64": 16,
+      "65+": 24
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 12.78,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}
