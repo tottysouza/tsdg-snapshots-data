@@ -4,78 +4,78 @@
     "account_name": "BIOMA Valéria Alleoni",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-20T14:04:05.089Z",
+    "generated_at": "2026-12-21T17:34:24.719Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-13",
-      "until": "2026-12-19",
-      "label_pt": "13 dez a 19 dez"
+      "since": "2026-12-14",
+      "until": "2026-12-20",
+      "label_pt": "14 dez a 20 dez"
     },
     "previous": {
-      "since": "2026-12-06",
-      "until": "2026-12-12"
+      "since": "2026-12-07",
+      "until": "2026-12-13"
     }
   },
   "totals": {
     "spend": {
-      "current": 663.56,
-      "previous": 604.68,
-      "delta_pct": 10
-    },
-    "impressions": {
-      "current": 40840,
-      "previous": 37442,
-      "delta_pct": 9
-    },
-    "reach": {
-      "current": 20420,
-      "previous": 20994,
-      "delta_pct": -3
-    },
-    "clicks": {
-      "current": 1084,
-      "previous": 982,
-      "delta_pct": 10
-    },
-    "ctr": {
-      "current": 2.65,
-      "previous": 2.62,
+      "current": 643.52,
+      "previous": 636.8,
       "delta_pct": 1
     },
+    "impressions": {
+      "current": 40532,
+      "previous": 39637,
+      "delta_pct": 2
+    },
+    "reach": {
+      "current": 20333,
+      "previous": 21458,
+      "delta_pct": -5
+    },
+    "clicks": {
+      "current": 1099,
+      "previous": 1025,
+      "delta_pct": 7
+    },
+    "ctr": {
+      "current": 2.71,
+      "previous": 2.59,
+      "delta_pct": 5
+    },
     "cpc": {
-      "current": 0.61,
+      "current": 0.59,
       "previous": 0.62,
-      "delta_pct": -2
+      "delta_pct": -5
     },
     "thruplay": {
-      "current": 1882,
-      "previous": 1666,
-      "delta_pct": 13
+      "current": 1688,
+      "previous": 1787,
+      "delta_pct": -6
     },
     "frequency": {
-      "current": 2,
-      "previous": 1.78,
-      "delta_pct": 12
+      "current": 1.99,
+      "previous": 1.85,
+      "delta_pct": 8
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 49,
-        "previous": 40,
-        "delta_pct": 23
+        "current": 50,
+        "previous": 43,
+        "delta_pct": 16
       },
       "cost": {
-        "current": 13.54,
-        "previous": 15.12,
-        "delta_pct": -10
+        "current": 12.87,
+        "previous": 14.81,
+        "delta_pct": -13
       },
       "top_creative": {
-        "name": "O Meu Corte Saudável",
+        "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
         "value": 7
       }
     },
@@ -98,92 +98,92 @@
   "top_creatives": [
     {
       "name": "2026-12-03_M_CAR_OFERTA_CampanhasDezembro",
-      "impressions": 10072,
-      "reach": 6760,
-      "clicks": 189,
+      "impressions": 9513,
+      "reach": 6721,
+      "clicks": 186,
       "messages": 0,
-      "ctr": 1.88,
+      "ctr": 1.96,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-09_F_IMG_OFERTA_AgendaDezembro",
+      "impressions": 3580,
+      "reach": 1328,
+      "clicks": 111,
+      "messages": 6,
+      "ctr": 3.1,
+      "thruplay": 0
+    },
+    {
+      "name": "Ontem",
+      "impressions": 3279,
+      "reach": 2901,
+      "clicks": 99,
+      "messages": 0,
+      "ctr": 3.02,
+      "thruplay": 468
+    },
+    {
+      "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
+      "impressions": 2636,
+      "reach": 1782,
+      "clicks": 109,
+      "messages": 7,
+      "ctr": 4.14,
       "thruplay": 0
     },
     {
       "name": "Quase 50 anos",
-      "impressions": 3520,
-      "reach": 3306,
-      "clicks": 119,
+      "impressions": 2501,
+      "reach": 2370,
+      "clicks": 96,
       "messages": 1,
-      "ctr": 3.38,
-      "thruplay": 853
-    },
-    {
-      "name": "2026-12-09_F_IMG_OFERTA_AgendaDezembro",
-      "impressions": 3152,
-      "reach": 1154,
-      "clicks": 101,
-      "messages": 5,
-      "ctr": 3.2,
-      "thruplay": 0
-    },
-    {
-      "name": "2026-11-27_F_REEL_CONSULTORIA_CorteReferencia",
-      "impressions": 2928,
-      "reach": 1997,
-      "clicks": 60,
-      "messages": 4,
-      "ctr": 2.05,
-      "thruplay": 148
-    },
-    {
-      "name": "Ontem",
-      "impressions": 2702,
-      "reach": 2403,
-      "clicks": 86,
-      "messages": 0,
-      "ctr": 3.18,
-      "thruplay": 401
+      "ctr": 3.84,
+      "thruplay": 599
     },
     {
       "name": "O Meu Corte Saudável",
-      "impressions": 2669,
-      "reach": 1582,
-      "clicks": 88,
-      "messages": 7,
-      "ctr": 3.3,
-      "thruplay": 219
-    },
-    {
-      "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
-      "impressions": 2182,
-      "reach": 1541,
-      "clicks": 94,
+      "impressions": 2224,
+      "reach": 1390,
+      "clicks": 73,
       "messages": 5,
-      "ctr": 4.31,
-      "thruplay": 0
+      "ctr": 3.28,
+      "thruplay": 184
     },
     {
-      "name": "2026-11-12_F_REEL_BASTIDOR-quente_NossaVibe",
-      "impressions": 1592,
-      "reach": 873,
-      "clicks": 66,
-      "messages": 5,
-      "ctr": 4.15,
-      "thruplay": 155
+      "name": "2026-11-27_F_REEL_CONSULTORIA_CorteReferencia",
+      "impressions": 1739,
+      "reach": 1258,
+      "clicks": 38,
+      "messages": 3,
+      "ctr": 2.19,
+      "thruplay": 88
     },
     {
-      "name": "2026-12-09_F_IMG_OFERTA_LoirosReveillon-A",
-      "impressions": 1443,
-      "reach": 785,
-      "clicks": 32,
-      "messages": 2,
-      "ctr": 2.22,
-      "thruplay": 0
+      "name": "De Paris ao Rio",
+      "impressions": 1680,
+      "reach": 1550,
+      "clicks": 30,
+      "messages": 0,
+      "ctr": 1.79,
+      "thruplay": 255
     },
     {
       "name": "2026-12-13_FUNDO_CAR_PROVA-quente_loiro-ao-acobreado (sub. CorteReferencia) 15/12",
-      "impressions": 1282,
-      "reach": 988,
-      "clicks": 22,
+      "impressions": 1422,
+      "reach": 1090,
+      "clicks": 24,
       "messages": 0,
-      "ctr": 1.72,
+      "ctr": 1.69,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-09_F_IMG_OFERTA_LoirosReveillon-A",
+      "impressions": 1382,
+      "reach": 733,
+      "clicks": 31,
+      "messages": 3,
+      "ctr": 2.24,
       "thruplay": 0
     }
   ],
@@ -199,12 +199,12 @@
       "35-44": 15,
       "45-54": 19,
       "55-64": 26,
-      "65+": 29
+      "65+": 30
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 1603.92,
+    "balance_brl": 1700.3,
     "balance_low": false,
     "account_disabled": false
   },
