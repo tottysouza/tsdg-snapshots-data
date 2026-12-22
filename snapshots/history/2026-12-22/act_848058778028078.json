@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_848058778028078",
+    "account_name": "BIOMA Casa Fio",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-22T15:32:08.261Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-15",
+      "until": "2026-12-21",
+      "label_pt": "15 dez a 21 dez"
+    },
+    "previous": {
+      "since": "2026-12-08",
+      "until": "2026-12-14"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 343.68,
+      "previous": 390.53,
+      "delta_pct": -12
+    },
+    "impressions": {
+      "current": 28740,
+      "previous": 24045,
+      "delta_pct": 20
+    },
+    "reach": {
+      "current": 21474,
+      "previous": 18221,
+      "delta_pct": 18
+    },
+    "clicks": {
+      "current": 659,
+      "previous": 597,
+      "delta_pct": 10
+    },
+    "ctr": {
+      "current": 2.29,
+      "previous": 2.48,
+      "delta_pct": -8
+    },
+    "cpc": {
+      "current": 0.52,
+      "previous": 0.65,
+      "delta_pct": -20
+    },
+    "thruplay": {
+      "current": 4040,
+      "previous": 3836,
+      "delta_pct": 5
+    },
+    "frequency": {
+      "current": 1.34,
+      "previous": 1.32,
+      "delta_pct": 2
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 30,
+        "previous": 30,
+        "delta_pct": 0
+      },
+      "cost": {
+        "current": 11.46,
+        "previous": 13.02,
+        "delta_pct": -12
+      },
+      "top_creative": {
+        "name": "Terra fértil — Cópia",
+        "value": 12
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
+      "impressions": 15838,
+      "reach": 12926,
+      "clicks": 147,
+      "messages": 0,
+      "ctr": 0.93,
+      "thruplay": 3258
+    },
+    {
+      "name": "Se você mora em Salvador",
+      "impressions": 2942,
+      "reach": 2637,
+      "clicks": 188,
+      "messages": 1,
+      "ctr": 6.39,
+      "thruplay": 527
+    },
+    {
+      "name": "Terra fértil — Cópia",
+      "impressions": 2715,
+      "reach": 2074,
+      "clicks": 106,
+      "messages": 12,
+      "ctr": 3.9,
+      "thruplay": 207
+    },
+    {
+      "name": "Experiencias BIOMA",
+      "impressions": 2676,
+      "reach": 2325,
+      "clicks": 114,
+      "messages": 0,
+      "ctr": 4.26,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | ESCOVA & MAKE · Pronta para as festas",
+      "impressions": 1235,
+      "reach": 686,
+      "clicks": 29,
+      "messages": 3,
+      "ctr": 2.35,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
+      "impressions": 1072,
+      "reach": 651,
+      "clicks": 21,
+      "messages": 7,
+      "ctr": 1.96,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
+      "impressions": 670,
+      "reach": 517,
+      "clicks": 12,
+      "messages": 1,
+      "ctr": 1.79,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | DETOX DAY 22.12 · Um dia para o couro cabeludo",
+      "impressions": 419,
+      "reach": 288,
+      "clicks": 9,
+      "messages": 0,
+      "ctr": 2.15,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
+      "impressions": 307,
+      "reach": 226,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 1.3,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-28_FUNDO_REELS_DIAGNOSTICO-morno_queremos-ouvir-voce (sub. green-friday-tempinho) 01/12",
+      "impressions": 279,
+      "reach": 225,
+      "clicks": 14,
+      "messages": 3,
+      "ctr": 5.02,
+      "thruplay": 42
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 98,
+      "male_pct": 2,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 15,
+      "35-44": 20,
+      "45-54": 22,
+      "55-64": 24,
+      "65+": 19
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 234.37,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

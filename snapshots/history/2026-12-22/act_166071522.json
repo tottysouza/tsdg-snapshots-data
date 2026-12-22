@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_166071522",
+    "account_name": "BIOMA Valéria Alleoni",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-22T15:33:23.588Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-15",
+      "until": "2026-12-21",
+      "label_pt": "15 dez a 21 dez"
+    },
+    "previous": {
+      "since": "2026-12-08",
+      "until": "2026-12-14"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 656.86,
+      "previous": 670.79,
+      "delta_pct": -2
+    },
+    "impressions": {
+      "current": 43643,
+      "previous": 39277,
+      "delta_pct": 11
+    },
+    "reach": {
+      "current": 22268,
+      "previous": 20233,
+      "delta_pct": 10
+    },
+    "clicks": {
+      "current": 1170,
+      "previous": 1026,
+      "delta_pct": 14
+    },
+    "ctr": {
+      "current": 2.68,
+      "previous": 2.61,
+      "delta_pct": 3
+    },
+    "cpc": {
+      "current": 0.56,
+      "previous": 0.65,
+      "delta_pct": -14
+    },
+    "thruplay": {
+      "current": 1686,
+      "previous": 1877,
+      "delta_pct": -10
+    },
+    "frequency": {
+      "current": 1.96,
+      "previous": 1.94,
+      "delta_pct": 1
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 50,
+        "previous": 53,
+        "delta_pct": -6
+      },
+      "cost": {
+        "current": 13.14,
+        "previous": 12.66,
+        "delta_pct": 4
+      },
+      "top_creative": {
+        "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
+        "value": 10
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-03_M_CAR_OFERTA_CampanhasDezembro",
+      "impressions": 10268,
+      "reach": 7365,
+      "clicks": 193,
+      "messages": 0,
+      "ctr": 1.88,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-09_F_IMG_OFERTA_AgendaDezembro",
+      "impressions": 3960,
+      "reach": 1470,
+      "clicks": 120,
+      "messages": 4,
+      "ctr": 3.03,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
+      "impressions": 3707,
+      "reach": 2415,
+      "clicks": 142,
+      "messages": 10,
+      "ctr": 3.83,
+      "thruplay": 0
+    },
+    {
+      "name": "Ontem",
+      "impressions": 3291,
+      "reach": 2904,
+      "clicks": 100,
+      "messages": 0,
+      "ctr": 3.04,
+      "thruplay": 471
+    },
+    {
+      "name": "O Meu Corte Saudável",
+      "impressions": 2844,
+      "reach": 1782,
+      "clicks": 100,
+      "messages": 4,
+      "ctr": 3.52,
+      "thruplay": 240
+    },
+    {
+      "name": "De Paris ao Rio",
+      "impressions": 2783,
+      "reach": 2529,
+      "clicks": 57,
+      "messages": 0,
+      "ctr": 2.05,
+      "thruplay": 432
+    },
+    {
+      "name": "Quase 50 anos",
+      "impressions": 1882,
+      "reach": 1823,
+      "clicks": 75,
+      "messages": 0,
+      "ctr": 3.99,
+      "thruplay": 420
+    },
+    {
+      "name": "2026-12-05_FUNDO_CAR_OBJECAO-morno_festas-avaliacao (sub. CurtoAvermelhado) 08/12",
+      "impressions": 1648,
+      "reach": 898,
+      "clicks": 53,
+      "messages": 4,
+      "ctr": 3.22,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-13_FUNDO_CAR_PROVA-quente_loiro-ao-acobreado (sub. CorteReferencia) 15/12",
+      "impressions": 1535,
+      "reach": 1178,
+      "clicks": 29,
+      "messages": 0,
+      "ctr": 1.89,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-09_F_IMG_OFERTA_LoirosReveillon-A",
+      "impressions": 1411,
+      "reach": 759,
+      "clicks": 27,
+      "messages": 2,
+      "ctr": 1.91,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 84,
+      "male_pct": 16,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 12,
+      "35-44": 14,
+      "45-54": 19,
+      "55-64": 25,
+      "65+": 30
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 1837.77,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

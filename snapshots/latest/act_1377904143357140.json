@@ -4,79 +4,79 @@
     "account_name": "LACES Origens",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-21T17:34:17.672Z",
+    "generated_at": "2026-12-22T15:33:12.536Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-14",
-      "until": "2026-12-20",
-      "label_pt": "14 dez a 20 dez"
+      "since": "2026-12-15",
+      "until": "2026-12-21",
+      "label_pt": "15 dez a 21 dez"
     },
     "previous": {
-      "since": "2026-12-07",
-      "until": "2026-12-13"
+      "since": "2026-12-08",
+      "until": "2026-12-14"
     }
   },
   "totals": {
     "spend": {
-      "current": 477.62,
-      "previous": 441.27,
-      "delta_pct": 8
+      "current": 455.04,
+      "previous": 429.91,
+      "delta_pct": 6
     },
     "impressions": {
-      "current": 8295,
-      "previous": 7159,
-      "delta_pct": 16
+      "current": 8115,
+      "previous": 7429,
+      "delta_pct": 9
     },
     "reach": {
-      "current": 4714,
-      "previous": 4220,
-      "delta_pct": 12
+      "current": 4651,
+      "previous": 4377,
+      "delta_pct": 6
     },
     "clicks": {
-      "current": 206,
-      "previous": 233,
-      "delta_pct": -12
+      "current": 208,
+      "previous": 219,
+      "delta_pct": -5
     },
     "ctr": {
-      "current": 2.48,
-      "previous": 3.25,
-      "delta_pct": -24
+      "current": 2.56,
+      "previous": 2.95,
+      "delta_pct": -13
     },
     "cpc": {
-      "current": 2.32,
-      "previous": 1.89,
-      "delta_pct": 23
+      "current": 2.19,
+      "previous": 1.96,
+      "delta_pct": 12
     },
     "thruplay": {
-      "current": 373,
-      "previous": 277,
+      "current": 350,
+      "previous": 259,
       "delta_pct": 35
     },
     "frequency": {
-      "current": 1.76,
+      "current": 1.74,
       "previous": 1.7,
-      "delta_pct": 4
+      "delta_pct": 2
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 23,
-        "previous": 37,
-        "delta_pct": -38
+        "current": 25,
+        "previous": 33,
+        "delta_pct": -24
       },
       "cost": {
-        "current": 20.77,
-        "previous": 11.93,
-        "delta_pct": 74
+        "current": 18.2,
+        "previous": 13.03,
+        "delta_pct": 40
       },
       "top_creative": {
         "name": "2026-12-07_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor",
-        "value": 11
+        "value": 10
       }
     },
     "instagram_visits": {
@@ -98,93 +98,93 @@
   "top_creatives": [
     {
       "name": "2026-12-07_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor",
-      "impressions": 2528,
-      "reach": 1753,
-      "clicks": 57,
-      "messages": 11,
-      "ctr": 2.25,
+      "impressions": 2459,
+      "reach": 1698,
+      "clicks": 59,
+      "messages": 10,
+      "ctr": 2.4,
       "thruplay": 0
     },
     {
       "name": "Contei para vocês",
-      "impressions": 2085,
-      "reach": 1723,
-      "clicks": 61,
-      "messages": 4,
-      "ctr": 2.93,
-      "thruplay": 229
+      "impressions": 1975,
+      "reach": 1677,
+      "clicks": 62,
+      "messages": 6,
+      "ctr": 3.14,
+      "thruplay": 227
     },
     {
       "name": "Contei para vocês",
-      "impressions": 1189,
-      "reach": 841,
-      "clicks": 39,
+      "impressions": 1003,
+      "reach": 711,
+      "clicks": 34,
       "messages": 2,
-      "ctr": 3.28,
-      "thruplay": 121
+      "ctr": 3.39,
+      "thruplay": 102
     },
     {
       "name": "2026-12-07_F_EST_BYEBYEFRIZZ_B_MaisTempoPraVoce",
-      "impressions": 364,
-      "reach": 275,
+      "impressions": 448,
+      "reach": 324,
       "clicks": 6,
       "messages": 0,
-      "ctr": 1.65,
+      "ctr": 1.34,
       "thruplay": 0
     },
     {
       "name": "2026-11-28_FUNDO_IMG_OBJECAO-morno_comunidade-rotina (sub. TemQuemAcompanhe) 15/12",
-      "impressions": 297,
-      "reach": 269,
+      "impressions": 352,
+      "reach": 315,
       "clicks": 8,
       "messages": 0,
-      "ctr": 2.69,
+      "ctr": 2.27,
       "thruplay": 0
     },
     {
       "name": "2026-11-30_FUNDO_CAR_OFERTA-quente_rituais-dezembro (sub. AgendaNovembro) 01/12",
-      "impressions": 278,
+      "impressions": 279,
       "reach": 200,
       "clicks": 7,
       "messages": 0,
-      "ctr": 2.52,
+      "ctr": 2.51,
       "thruplay": 14
     },
     {
       "name": "2026-12-17_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor (cópia DEZ)",
-      "impressions": 257,
-      "reach": 214,
-      "clicks": 1,
+      "impressions": 271,
+      "reach": 223,
+      "clicks": 2,
       "messages": 0,
-      "ctr": 0.39,
+      "ctr": 0.74,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-07_F_EST_COMUNIDADE_A_FrequenciaNaoUrgencia",
+      "impressions": 221,
+      "reach": 185,
+      "clicks": 10,
+      "messages": 3,
+      "ctr": 4.52,
       "thruplay": 0
     },
     {
       "name": "2026-12-07_F_EST_COR_A_AnoNovoCorNova",
-      "impressions": 185,
-      "reach": 152,
-      "clicks": 6,
+      "impressions": 220,
+      "reach": 174,
+      "clicks": 8,
       "messages": 1,
-      "ctr": 3.24,
+      "ctr": 3.64,
       "thruplay": 0
     },
     {
       "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
-      "impressions": 143,
-      "reach": 122,
-      "clicks": 5,
+      "impressions": 106,
+      "reach": 89,
+      "clicks": 3,
       "messages": 2,
-      "ctr": 3.5,
-      "thruplay": 3
-    },
-    {
-      "name": "2026-12-07_F_EST_COMUNIDADE_C_VeraoPassaCuidadoFica",
-      "impressions": 107,
-      "reach": 70,
-      "clicks": 0,
-      "messages": 0,
-      "ctr": 0,
-      "thruplay": 0
+      "ctr": 2.83,
+      "thruplay": 4
     }
   ],
   "demographics": {
@@ -195,16 +195,16 @@
     },
     "age": {
       "18-24": 0,
-      "25-34": 12,
-      "35-44": 23,
+      "25-34": 13,
+      "35-44": 24,
       "45-54": 31,
-      "55-64": 21,
-      "65+": 13
+      "55-64": 20,
+      "65+": 12
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 91.04,
+    "balance_brl": 161.05,
     "balance_low": false,
     "account_disabled": false
   },

@@ -4,47 +4,47 @@
     "account_name": "MORINGA Hair",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-21T17:34:29.412Z",
+    "generated_at": "2026-12-22T15:33:29.041Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-14",
-      "until": "2026-12-20",
-      "label_pt": "14 dez a 20 dez"
+      "since": "2026-12-15",
+      "until": "2026-12-21",
+      "label_pt": "15 dez a 21 dez"
     },
     "previous": {
-      "since": "2026-12-07",
-      "until": "2026-12-13"
+      "since": "2026-12-08",
+      "until": "2026-12-14"
     }
   },
   "totals": {
     "spend": {
-      "current": 311.4,
-      "previous": 262.53,
-      "delta_pct": 19
+      "current": 360.72,
+      "previous": 208.35,
+      "delta_pct": 73
     },
     "impressions": {
-      "current": 12673,
-      "previous": 11263,
-      "delta_pct": 13
+      "current": 14773,
+      "previous": 9258,
+      "delta_pct": 60
     },
     "reach": {
-      "current": 8617,
-      "previous": 6993,
-      "delta_pct": 23
+      "current": 9702,
+      "previous": 6048,
+      "delta_pct": 60
     },
     "clicks": {
-      "current": 549,
-      "previous": 516,
-      "delta_pct": 6
+      "current": 628,
+      "previous": 409,
+      "delta_pct": 54
     },
     "ctr": {
-      "current": 4.33,
-      "previous": 4.58,
-      "delta_pct": -5
+      "current": 4.25,
+      "previous": 4.42,
+      "delta_pct": -4
     },
     "cpc": {
       "current": 0.57,
@@ -52,31 +52,31 @@
       "delta_pct": 12
     },
     "thruplay": {
-      "current": 998,
-      "previous": 805,
-      "delta_pct": 24
+      "current": 1168,
+      "previous": 642,
+      "delta_pct": 82
     },
     "frequency": {
-      "current": 1.47,
-      "previous": 1.61,
-      "delta_pct": -9
+      "current": 1.52,
+      "previous": 1.53,
+      "delta_pct": -1
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 32,
-        "previous": 28,
-        "delta_pct": 14
+        "current": 35,
+        "previous": 21,
+        "delta_pct": 67
       },
       "cost": {
-        "current": 9.73,
-        "previous": 9.38,
+        "current": 10.31,
+        "previous": 9.92,
         "delta_pct": 4
       },
       "top_creative": {
         "name": "FUNDO_Ha-cabelos",
-        "value": 28
+        "value": 30
       }
     },
     "instagram_visits": {
@@ -98,80 +98,80 @@
   "top_creatives": [
     {
       "name": "FUNDO_Ha-cabelos",
-      "impressions": 6331,
-      "reach": 4076,
-      "clicks": 235,
-      "messages": 28,
-      "ctr": 3.71,
-      "thruplay": 504
-    },
-    {
-      "name": "2026-12-16_MEIO_REELS_PROVA-morno_princesa-iluminada",
-      "impressions": 2076,
-      "reach": 1870,
-      "clicks": 95,
-      "messages": 0,
-      "ctr": 4.58,
-      "thruplay": 194
+      "impressions": 7352,
+      "reach": 4524,
+      "clicks": 271,
+      "messages": 30,
+      "ctr": 3.69,
+      "thruplay": 591
     },
     {
       "name": "A novela natalina",
-      "impressions": 1984,
-      "reach": 1799,
-      "clicks": 115,
+      "impressions": 2478,
+      "reach": 2257,
+      "clicks": 138,
       "messages": 0,
-      "ctr": 5.8,
-      "thruplay": 151
+      "ctr": 5.57,
+      "thruplay": 196
+    },
+    {
+      "name": "2026-12-16_MEIO_REELS_PROVA-morno_princesa-iluminada",
+      "impressions": 2279,
+      "reach": 2007,
+      "clicks": 103,
+      "messages": 0,
+      "ctr": 4.52,
+      "thruplay": 209
     },
     {
       "name": "Lumière Point",
-      "impressions": 924,
-      "reach": 847,
-      "clicks": 63,
+      "impressions": 1013,
+      "reach": 918,
+      "clicks": 67,
       "messages": 0,
-      "ctr": 6.82,
-      "thruplay": 60
+      "ctr": 6.61,
+      "thruplay": 68
     },
     {
       "name": "2026-12-03_FUNDO_REELS_SAZONAL-consc_Natal-Lumiere",
-      "impressions": 647,
-      "reach": 324,
-      "clicks": 14,
-      "messages": 3,
-      "ctr": 2.16,
-      "thruplay": 37
+      "impressions": 760,
+      "reach": 378,
+      "clicks": 16,
+      "messages": 4,
+      "ctr": 2.11,
+      "thruplay": 41
     },
     {
       "name": "Lumière Point",
-      "impressions": 395,
-      "reach": 267,
-      "clicks": 19,
+      "impressions": 536,
+      "reach": 355,
+      "clicks": 25,
       "messages": 1,
-      "ctr": 4.81,
-      "thruplay": 32
+      "ctr": 4.66,
+      "thruplay": 42
     },
     {
       "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_natal-que-lute-ep3",
-      "impressions": 133,
-      "reach": 120,
+      "impressions": 140,
+      "reach": 124,
       "clicks": 4,
       "messages": 0,
-      "ctr": 3.01,
+      "ctr": 2.86,
       "thruplay": 7
     },
     {
       "name": "Princesa iluminada",
-      "impressions": 92,
-      "reach": 57,
+      "impressions": 114,
+      "reach": 74,
       "clicks": 3,
       "messages": 0,
-      "ctr": 3.26,
-      "thruplay": 8
+      "ctr": 2.63,
+      "thruplay": 9
     },
     {
       "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_natal-que-lute-ep2",
-      "impressions": 76,
-      "reach": 68,
+      "impressions": 81,
+      "reach": 70,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -179,11 +179,11 @@
     },
     {
       "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_natal-que-lute-ep1",
-      "impressions": 15,
-      "reach": 12,
+      "impressions": 20,
+      "reach": 16,
       "clicks": 1,
       "messages": 0,
-      "ctr": 6.67,
+      "ctr": 5,
       "thruplay": 2
     }
   ],
@@ -197,18 +197,19 @@
       "18-24": 0,
       "25-34": 14,
       "35-44": 17,
-      "45-54": 26,
+      "45-54": 25,
       "55-64": 25,
       "65+": 19
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 332.54,
+    "balance_brl": 378.33,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
+    "spend_delta_over_50",
     "creative_concentration_over_80"
   ]
 }

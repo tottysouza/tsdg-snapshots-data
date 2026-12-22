@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Caçapava",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-21T17:34:38.081Z",
+    "generated_at": "2026-12-22T15:33:42.215Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-14",
-      "until": "2026-12-20",
-      "label_pt": "14 dez a 20 dez"
+      "since": "2026-12-15",
+      "until": "2026-12-21",
+      "label_pt": "15 dez a 21 dez"
     },
     "previous": {
-      "since": "2026-12-07",
-      "until": "2026-12-13"
+      "since": "2026-12-08",
+      "until": "2026-12-14"
     }
   },
   "totals": {
     "spend": {
-      "current": 334.91,
-      "previous": 196.91,
-      "delta_pct": 70
+      "current": 322.5,
+      "previous": 241.02,
+      "delta_pct": 34
     },
     "impressions": {
-      "current": 16863,
-      "previous": 15031,
-      "delta_pct": 12
+      "current": 17085,
+      "previous": 16567,
+      "delta_pct": 3
     },
     "reach": {
-      "current": 10219,
-      "previous": 10380,
-      "delta_pct": -2
+      "current": 10477,
+      "previous": 11030,
+      "delta_pct": -5
     },
     "clicks": {
       "current": 107,
-      "previous": 144,
-      "delta_pct": -26
+      "previous": 155,
+      "delta_pct": -31
     },
     "ctr": {
       "current": 0.63,
-      "previous": 0.96,
-      "delta_pct": -34
+      "previous": 0.94,
+      "delta_pct": -33
     },
     "cpc": {
-      "current": 3.13,
-      "previous": 1.37,
-      "delta_pct": 128
+      "current": 3.01,
+      "previous": 1.55,
+      "delta_pct": 94
     },
     "thruplay": {
       "current": 417,
-      "previous": 581,
-      "delta_pct": -28
+      "previous": 625,
+      "delta_pct": -33
     },
     "frequency": {
-      "current": 1.65,
-      "previous": 1.45,
-      "delta_pct": 14
+      "current": 1.63,
+      "previous": 1.5,
+      "delta_pct": 9
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 11,
-        "previous": 11,
-        "delta_pct": 0
+        "current": 10,
+        "previous": 12,
+        "delta_pct": -17
       },
       "cost": {
-        "current": 30.45,
-        "previous": 17.9,
-        "delta_pct": 70
+        "current": 32.25,
+        "previous": 20.09,
+        "delta_pct": 61
       },
       "top_creative": {
         "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-        "value": 5
+        "value": 4
       }
     },
     "instagram_visits": {
@@ -98,62 +98,62 @@
   "top_creatives": [
     {
       "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-      "impressions": 6839,
-      "reach": 4124,
-      "clicks": 59,
-      "messages": 5,
-      "ctr": 0.86,
-      "thruplay": 147
+      "impressions": 6749,
+      "reach": 4852,
+      "clicks": 41,
+      "messages": 4,
+      "ctr": 0.61,
+      "thruplay": 213
     },
     {
       "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-      "impressions": 5268,
-      "reach": 3957,
-      "clicks": 31,
+      "impressions": 5708,
+      "reach": 3495,
+      "clicks": 50,
       "messages": 4,
-      "ctr": 0.59,
-      "thruplay": 173
+      "ctr": 0.88,
+      "thruplay": 113
     },
     {
       "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
-      "impressions": 2843,
-      "reach": 2021,
-      "clicks": 11,
+      "impressions": 2592,
+      "reach": 1872,
+      "clicks": 9,
       "messages": 2,
-      "ctr": 0.39,
-      "thruplay": 44
-    },
-    {
-      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
-      "impressions": 872,
-      "reach": 488,
-      "clicks": 5,
-      "messages": 0,
-      "ctr": 0.57,
-      "thruplay": 30
+      "ctr": 0.35,
+      "thruplay": 39
     },
     {
       "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
-      "impressions": 581,
-      "reach": 531,
-      "clicks": 0,
-      "messages": 0,
-      "ctr": 0,
-      "thruplay": 17
-    },
-    {
-      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
-      "impressions": 220,
-      "reach": 190,
+      "impressions": 778,
+      "reach": 686,
       "clicks": 1,
       "messages": 0,
-      "ctr": 0.45,
-      "thruplay": 6
+      "ctr": 0.13,
+      "thruplay": 20
+    },
+    {
+      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
+      "impressions": 750,
+      "reach": 443,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 0.67,
+      "thruplay": 25
+    },
+    {
+      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
+      "impressions": 266,
+      "reach": 226,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 0.38,
+      "thruplay": 7
     },
     {
       "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
-      "impressions": 150,
-      "reach": 144,
+      "impressions": 174,
+      "reach": 162,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -161,17 +161,8 @@
     },
     {
       "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
-      "impressions": 38,
-      "reach": 37,
-      "clicks": 0,
-      "messages": 0,
-      "ctr": 0,
-      "thruplay": 0
-    },
-    {
-      "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
-      "impressions": 27,
-      "reach": 26,
+      "impressions": 48,
+      "reach": 46,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -179,8 +170,17 @@
     },
     {
       "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
-      "impressions": 25,
-      "reach": 24,
+      "impressions": 15,
+      "reach": 14,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
+      "impressions": 5,
+      "reach": 5,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -189,8 +189,8 @@
   ],
   "demographics": {
     "gender": {
-      "female_pct": 71,
-      "male_pct": 28,
+      "female_pct": 73,
+      "male_pct": 26,
       "unknown_pct": 1
     },
     "age": {
@@ -204,12 +204,11 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 21.3,
+    "balance_brl": 32.46,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
-    "spend_delta_over_50",
     "balance_low"
   ]
 }

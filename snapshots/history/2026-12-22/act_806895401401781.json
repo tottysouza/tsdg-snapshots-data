@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "account_id": "act_806895401401781",
+    "account_name": "Espaçolaser Bragança",
+    "segment": "LASER",
+    "template": "LASER",
+    "generated_at": "2026-12-22T15:33:31.733Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-15",
+      "until": "2026-12-21",
+      "label_pt": "15 dez a 21 dez"
+    },
+    "previous": {
+      "since": "2026-12-08",
+      "until": "2026-12-14"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 405.35,
+      "previous": 296.03,
+      "delta_pct": 37
+    },
+    "impressions": {
+      "current": 49002,
+      "previous": 23803,
+      "delta_pct": 106
+    },
+    "reach": {
+      "current": 30569,
+      "previous": 15452,
+      "delta_pct": 98
+    },
+    "clicks": {
+      "current": 582,
+      "previous": 258,
+      "delta_pct": 126
+    },
+    "ctr": {
+      "current": 1.19,
+      "previous": 1.08,
+      "delta_pct": 10
+    },
+    "cpc": {
+      "current": 0.7,
+      "previous": 1.15,
+      "delta_pct": -39
+    },
+    "thruplay": {
+      "current": 2839,
+      "previous": 954,
+      "delta_pct": 198
+    },
+    "frequency": {
+      "current": 1.6,
+      "previous": 1.54,
+      "delta_pct": 4
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 50,
+        "previous": 41,
+        "delta_pct": 22
+      },
+      "cost": {
+        "current": 8.11,
+        "previous": 7.22,
+        "delta_pct": 12
+      },
+      "top_creative": {
+        "name": "AD01 | Consultor | Copy A emocional | arte oficial",
+        "value": 17
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
+      "impressions": 16151,
+      "reach": 11868,
+      "clicks": 140,
+      "messages": 13,
+      "ctr": 0.87,
+      "thruplay": 1111
+    },
+    {
+      "name": "Mudamos para te atender",
+      "impressions": 14794,
+      "reach": 9975,
+      "clicks": 214,
+      "messages": 0,
+      "ctr": 1.45,
+      "thruplay": 0
+    },
+    {
+      "name": "[NOV] TOPO 3 sessões",
+      "impressions": 5027,
+      "reach": 4242,
+      "clicks": 54,
+      "messages": 0,
+      "ctr": 1.07,
+      "thruplay": 1554
+    },
+    {
+      "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
+      "impressions": 3896,
+      "reach": 2743,
+      "clicks": 26,
+      "messages": 6,
+      "ctr": 0.67,
+      "thruplay": 99
+    },
+    {
+      "name": "[NOV] 3 sessões grátis",
+      "impressions": 2751,
+      "reach": 2021,
+      "clicks": 24,
+      "messages": 3,
+      "ctr": 0.87,
+      "thruplay": 75
+    },
+    {
+      "name": "AD01 | Consultor | Copy A emocional | arte oficial",
+      "impressions": 2628,
+      "reach": 1234,
+      "clicks": 53,
+      "messages": 17,
+      "ctr": 2.02,
+      "thruplay": 0
+    },
+    {
+      "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
+      "impressions": 2191,
+      "reach": 1086,
+      "clicks": 50,
+      "messages": 9,
+      "ctr": 2.28,
+      "thruplay": 0
+    },
+    {
+      "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
+      "impressions": 1532,
+      "reach": 834,
+      "clicks": 21,
+      "messages": 2,
+      "ctr": 1.37,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
+      "impressions": 32,
+      "reach": 26,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 56,
+      "male_pct": 44,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 4,
+      "25-34": 40,
+      "35-44": 24,
+      "45-54": 14,
+      "55-64": 9,
+      "65+": 9
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 32.71,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}
