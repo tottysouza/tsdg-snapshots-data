@@ -4,79 +4,79 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-22T15:33:49.918Z",
+    "generated_at": "2026-12-23T15:31:13.478Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-15",
-      "until": "2026-12-21",
-      "label_pt": "15 dez a 21 dez"
+      "since": "2026-12-16",
+      "until": "2026-12-22",
+      "label_pt": "16 dez a 22 dez"
     },
     "previous": {
-      "since": "2026-12-08",
-      "until": "2026-12-14"
+      "since": "2026-12-09",
+      "until": "2026-12-15"
     }
   },
   "totals": {
     "spend": {
-      "current": 2333.45,
-      "previous": 0,
-      "delta_pct": null
+      "current": 2820.28,
+      "previous": 248.11,
+      "delta_pct": 1037
     },
     "impressions": {
-      "current": 334147,
-      "previous": 0,
-      "delta_pct": null
+      "current": 357939,
+      "previous": 48568,
+      "delta_pct": 637
     },
     "reach": {
-      "current": 226009,
-      "previous": 0,
-      "delta_pct": null
+      "current": 219724,
+      "previous": 41263,
+      "delta_pct": 432
     },
     "clicks": {
-      "current": 4065,
-      "previous": 0,
-      "delta_pct": null
+      "current": 4348,
+      "previous": 474,
+      "delta_pct": 817
     },
     "ctr": {
-      "current": 1.22,
-      "previous": null,
-      "delta_pct": null
+      "current": 1.21,
+      "previous": 0.98,
+      "delta_pct": 23
     },
     "cpc": {
-      "current": 0.57,
-      "previous": 0,
-      "delta_pct": null
+      "current": 0.65,
+      "previous": 0.52,
+      "delta_pct": 25
     },
     "thruplay": {
-      "current": 16327,
-      "previous": 0,
-      "delta_pct": null
+      "current": 15762,
+      "previous": 2744,
+      "delta_pct": 474
     },
     "frequency": {
-      "current": 1.48,
-      "previous": 0,
-      "delta_pct": null
+      "current": 1.63,
+      "previous": 1.18,
+      "delta_pct": 38
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
         "current": 4,
-        "previous": 0,
-        "delta_pct": null
+        "previous": 1,
+        "delta_pct": 300
       },
       "cost": {
-        "current": 583.36,
-        "previous": null,
-        "delta_pct": null
+        "current": 705.07,
+        "previous": 248.11,
+        "delta_pct": 184
       },
       "top_creative": {
         "name": "@boticariobaturite",
-        "value": 2
+        "value": 3
       }
     },
     "instagram_visits": {
@@ -97,20 +97,11 @@
   },
   "top_creatives": [
     {
-      "name": "boticario.natal",
-      "impressions": 48568,
-      "reach": 41263,
-      "clicks": 474,
-      "messages": 1,
-      "ctr": 0.98,
-      "thruplay": 2744
-    },
-    {
       "name": "@boticariobaturite",
       "impressions": 41129,
       "reach": 24636,
       "clicks": 615,
-      "messages": 2,
+      "messages": 3,
       "ctr": 1.5,
       "thruplay": 2144
     },
@@ -169,6 +160,15 @@
       "thruplay": 1193
     },
     {
+      "name": "@boticariobaturite",
+      "impressions": 29878,
+      "reach": 13938,
+      "clicks": 281,
+      "messages": 0,
+      "ctr": 0.94,
+      "thruplay": 831
+    },
+    {
       "name": "Novo anúncio boticario_portoferreita",
       "impressions": 27760,
       "reach": 19291,
@@ -178,37 +178,38 @@
       "thruplay": 1092
     },
     {
-      "name": "Novo anúncio boticario_stacruzrn",
-      "impressions": 21758,
-      "reach": 12452,
-      "clicks": 340,
+      "name": "Novo anúncio de Engajamento",
+      "impressions": 24310,
+      "reach": 17131,
+      "clicks": 153,
       "messages": 0,
-      "ctr": 1.56,
-      "thruplay": 976
+      "ctr": 0.63,
+      "thruplay": 644
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 76,
-      "male_pct": 24,
+      "female_pct": 75,
+      "male_pct": 25,
       "unknown_pct": 0
     },
     "age": {
-      "18-24": 19,
-      "25-34": 31,
+      "18-24": 21,
+      "25-34": 33,
       "35-44": 22,
-      "45-54": 14,
-      "55-64": 9,
-      "65+": 5
+      "45-54": 13,
+      "55-64": 7,
+      "65+": 4
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 0.03,
+    "balance_brl": 0,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
+    "spend_delta_over_50",
     "balance_low"
   ]
 }

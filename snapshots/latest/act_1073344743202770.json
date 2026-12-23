@@ -4,60 +4,60 @@
     "account_name": "BIOMA Yu Tin Tin",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-22T15:33:12.945Z",
+    "generated_at": "2026-12-23T15:30:17.717Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-15",
-      "until": "2026-12-21",
-      "label_pt": "15 dez a 21 dez"
+      "since": "2026-12-16",
+      "until": "2026-12-22",
+      "label_pt": "16 dez a 22 dez"
     },
     "previous": {
-      "since": "2026-12-08",
-      "until": "2026-12-14"
+      "since": "2026-12-09",
+      "until": "2026-12-15"
     }
   },
   "totals": {
     "spend": {
-      "current": 282.54,
+      "current": 353.54,
       "previous": 0,
       "delta_pct": null
     },
     "impressions": {
-      "current": 27539,
+      "current": 32751,
       "previous": 0,
       "delta_pct": null
     },
     "reach": {
-      "current": 20671,
+      "current": 23070,
       "previous": 0,
       "delta_pct": null
     },
     "clicks": {
-      "current": 785,
+      "current": 936,
       "previous": 0,
       "delta_pct": null
     },
     "ctr": {
-      "current": 2.85,
+      "current": 2.86,
       "previous": null,
       "delta_pct": null
     },
     "cpc": {
-      "current": 0.36,
+      "current": 0.38,
       "previous": 0,
       "delta_pct": null
     },
     "thruplay": {
-      "current": 4142,
+      "current": 4792,
       "previous": 0,
       "delta_pct": null
     },
     "frequency": {
-      "current": 1.33,
+      "current": 1.42,
       "previous": 0,
       "delta_pct": null
     }
@@ -65,12 +65,12 @@
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 18,
+        "current": 20,
         "previous": 0,
         "delta_pct": null
       },
       "cost": {
-        "current": 15.7,
+        "current": 17.68,
         "previous": null,
         "delta_pct": null
       },
@@ -98,21 +98,21 @@
   "top_creatives": [
     {
       "name": "2026-11-02_T_REEL_PROVA-inconsciente_Debutante",
-      "impressions": 11100,
-      "reach": 10188,
-      "clicks": 81,
+      "impressions": 12641,
+      "reach": 11269,
+      "clicks": 98,
       "messages": 0,
-      "ctr": 0.73,
-      "thruplay": 2382
+      "ctr": 0.78,
+      "thruplay": 2699
     },
     {
       "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_sextou-tin",
-      "impressions": 9299,
-      "reach": 7523,
-      "clicks": 582,
+      "impressions": 10979,
+      "reach": 8604,
+      "clicks": 680,
       "messages": 0,
-      "ctr": 6.26,
-      "thruplay": 1516
+      "ctr": 6.19,
+      "thruplay": 1815
     },
     {
       "name": "2026-12-17_FUNDO_REELS_BASTIDOR-quente_hair-spa-boa-companhia",
@@ -125,48 +125,48 @@
     },
     {
       "name": "2026-12-17_FUNDO_REELS_PROVA-quente_evoluindo-loiro",
-      "impressions": 1685,
-      "reach": 855,
-      "clicks": 46,
+      "impressions": 2166,
+      "reach": 1079,
+      "clicks": 54,
       "messages": 7,
-      "ctr": 2.73,
-      "thruplay": 41
-    },
-    {
-      "name": "2026-12-17_FUNDO_REELS_AUTORIDADE-morno_cada-cabelo-historia-ellen",
-      "impressions": 1065,
-      "reach": 337,
-      "clicks": 11,
-      "messages": 3,
-      "ctr": 1.03,
-      "thruplay": 50
+      "ctr": 2.49,
+      "thruplay": 58
     },
     {
       "name": "2026-12-21_FUNDO_CAR_OFERTA-quente_presente-natal",
-      "impressions": 974,
-      "reach": 411,
-      "clicks": 14,
-      "messages": 1,
-      "ctr": 1.44,
+      "impressions": 2141,
+      "reach": 762,
+      "clicks": 30,
+      "messages": 2,
+      "ctr": 1.4,
       "thruplay": 0
     },
     {
+      "name": "2026-12-17_FUNDO_REELS_AUTORIDADE-morno_cada-cabelo-historia-ellen",
+      "impressions": 1267,
+      "reach": 398,
+      "clicks": 18,
+      "messages": 3,
+      "ctr": 1.42,
+      "thruplay": 60
+    },
+    {
       "name": "2026-12-17_FUNDO_REELS_TRANSFORMACAO-quente_barbearia-corte",
-      "impressions": 444,
-      "reach": 285,
-      "clicks": 9,
-      "messages": 0,
-      "ctr": 2.03,
-      "thruplay": 18
+      "impressions": 574,
+      "reach": 366,
+      "clicks": 14,
+      "messages": 1,
+      "ctr": 2.44,
+      "thruplay": 23
     },
     {
       "name": "2026-12-17_TOPO_REELS_PROVA-frio_evoluindo-loiro",
-      "impressions": 65,
-      "reach": 61,
+      "impressions": 76,
+      "reach": 70,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
-      "thruplay": 9
+      "thruplay": 11
     }
   ],
   "demographics": {
@@ -177,16 +177,16 @@
     },
     "age": {
       "18-24": 0,
-      "25-34": 38,
+      "25-34": 39,
       "35-44": 16,
       "45-54": 11,
       "55-64": 14,
-      "65+": 21
+      "65+": 20
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 22.51,
+    "balance_brl": 28.86,
     "balance_low": false,
     "account_disabled": false
   },
