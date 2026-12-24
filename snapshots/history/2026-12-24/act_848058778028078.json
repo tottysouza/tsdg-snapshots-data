@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_848058778028078",
+    "account_name": "BIOMA Casa Fio",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-24T15:23:47.149Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-17",
+      "until": "2026-12-23",
+      "label_pt": "17 dez a 23 dez"
+    },
+    "previous": {
+      "since": "2026-12-10",
+      "until": "2026-12-16"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 339.91,
+      "previous": 411.34,
+      "delta_pct": -17
+    },
+    "impressions": {
+      "current": 29867,
+      "previous": 27401,
+      "delta_pct": 9
+    },
+    "reach": {
+      "current": 22933,
+      "previous": 20757,
+      "delta_pct": 10
+    },
+    "clicks": {
+      "current": 678,
+      "previous": 604,
+      "delta_pct": 12
+    },
+    "ctr": {
+      "current": 2.27,
+      "previous": 2.2,
+      "delta_pct": 3
+    },
+    "cpc": {
+      "current": 0.5,
+      "previous": 0.68,
+      "delta_pct": -26
+    },
+    "thruplay": {
+      "current": 4300,
+      "previous": 3951,
+      "delta_pct": 9
+    },
+    "frequency": {
+      "current": 1.3,
+      "previous": 1.32,
+      "delta_pct": -2
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 33,
+        "previous": 30,
+        "delta_pct": 10
+      },
+      "cost": {
+        "current": 10.3,
+        "previous": 13.71,
+        "delta_pct": -25
+      },
+      "top_creative": {
+        "name": "Terra fértil — Cópia",
+        "value": 18
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
+      "impressions": 16644,
+      "reach": 14012,
+      "clicks": 148,
+      "messages": 0,
+      "ctr": 0.89,
+      "thruplay": 3378
+    },
+    {
+      "name": "Terra fértil — Cópia",
+      "impressions": 4197,
+      "reach": 2951,
+      "clicks": 166,
+      "messages": 18,
+      "ctr": 3.96,
+      "thruplay": 319
+    },
+    {
+      "name": "Se você mora em Salvador",
+      "impressions": 3062,
+      "reach": 2833,
+      "clicks": 179,
+      "messages": 1,
+      "ctr": 5.85,
+      "thruplay": 532
+    },
+    {
+      "name": "Experiencias BIOMA",
+      "impressions": 2663,
+      "reach": 2308,
+      "clicks": 116,
+      "messages": 0,
+      "ctr": 4.36,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
+      "impressions": 735,
+      "reach": 507,
+      "clicks": 9,
+      "messages": 5,
+      "ctr": 1.22,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-28_FUNDO_REELS_DIAGNOSTICO-morno_queremos-ouvir-voce (sub. green-friday-tempinho) 01/12",
+      "impressions": 669,
+      "reach": 456,
+      "clicks": 27,
+      "messages": 6,
+      "ctr": 4.04,
+      "thruplay": 68
+    },
+    {
+      "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
+      "impressions": 561,
+      "reach": 395,
+      "clicks": 9,
+      "messages": 1,
+      "ctr": 1.6,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | ESCOVA & MAKE · Pronta para as festas",
+      "impressions": 525,
+      "reach": 371,
+      "clicks": 9,
+      "messages": 0,
+      "ctr": 1.71,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | TOPO C · Uma pausa no Itaigara",
+      "impressions": 277,
+      "reach": 190,
+      "clicks": 7,
+      "messages": 0,
+      "ctr": 2.53,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
+      "impressions": 248,
+      "reach": 169,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 1.21,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 97,
+      "male_pct": 3,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 15,
+      "35-44": 20,
+      "45-54": 23,
+      "55-64": 24,
+      "65+": 18
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 341.49,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

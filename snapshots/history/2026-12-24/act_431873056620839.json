@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_431873056620839",
+    "account_name": "Espaçolaser Campolim",
+    "segment": "LASER",
+    "template": "LASER",
+    "generated_at": "2026-12-24T15:26:04.137Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-17",
+      "until": "2026-12-23",
+      "label_pt": "17 dez a 23 dez"
+    },
+    "previous": {
+      "since": "2026-12-10",
+      "until": "2026-12-16"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 572.4,
+      "previous": 534.68,
+      "delta_pct": 7
+    },
+    "impressions": {
+      "current": 51176,
+      "previous": 37287,
+      "delta_pct": 37
+    },
+    "reach": {
+      "current": 37232,
+      "previous": 25290,
+      "delta_pct": 47
+    },
+    "clicks": {
+      "current": 806,
+      "previous": 546,
+      "delta_pct": 48
+    },
+    "ctr": {
+      "current": 1.57,
+      "previous": 1.46,
+      "delta_pct": 8
+    },
+    "cpc": {
+      "current": 0.71,
+      "previous": 0.98,
+      "delta_pct": -28
+    },
+    "thruplay": {
+      "current": 2976,
+      "previous": 2686,
+      "delta_pct": 11
+    },
+    "frequency": {
+      "current": 1.37,
+      "previous": 1.47,
+      "delta_pct": -7
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 30,
+        "previous": 29,
+        "delta_pct": 3
+      },
+      "cost": {
+        "current": 19.08,
+        "previous": 18.44,
+        "delta_pct": 3
+      },
+      "top_creative": {
+        "name": "Resgate",
+        "value": 13
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Resgate",
+      "impressions": 13273,
+      "reach": 9409,
+      "clicks": 76,
+      "messages": 13,
+      "ctr": 0.57,
+      "thruplay": 202
+    },
+    {
+      "name": "De perto",
+      "impressions": 11873,
+      "reach": 10485,
+      "clicks": 33,
+      "messages": 0,
+      "ctr": 0.28,
+      "thruplay": 2009
+    },
+    {
+      "name": "A sua pele merece",
+      "impressions": 9951,
+      "reach": 8739,
+      "clicks": 568,
+      "messages": 0,
+      "ctr": 5.71,
+      "thruplay": 554
+    },
+    {
+      "name": "Resgate — Cópia FEM",
+      "impressions": 6214,
+      "reach": 4894,
+      "clicks": 41,
+      "messages": 8,
+      "ctr": 0.66,
+      "thruplay": 122
+    },
+    {
+      "name": "2026-12-09_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
+      "impressions": 5917,
+      "reach": 3626,
+      "clicks": 52,
+      "messages": 8,
+      "ctr": 0.88,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-16_MEIO_POST_BASTIDOR-morno_presente-para-a-vida (sub. liberdade-de-vestir)",
+      "impressions": 1816,
+      "reach": 1608,
+      "clicks": 19,
+      "messages": 0,
+      "ctr": 1.05,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-09_FUNDO_STORIE_OFERTA-quente_76off-dezembro FEM",
+      "impressions": 397,
+      "reach": 327,
+      "clicks": 2,
+      "messages": 1,
+      "ctr": 0.5,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-04_FUNDO_REELS_BASTIDOR-quente_atendimento-personalizado",
+      "impressions": 370,
+      "reach": 293,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 0.81,
+      "thruplay": 23
+    },
+    {
+      "name": "2026-12-09_FUNDO_REELS_PACOTE-quente_atendimento-personalizado",
+      "impressions": 368,
+      "reach": 329,
+      "clicks": 7,
+      "messages": 0,
+      "ctr": 1.9,
+      "thruplay": 29
+    },
+    {
+      "name": "2026-12-09_FUNDO_STORIE_OFERTA-quente_76off-dezembro MASC",
+      "impressions": 304,
+      "reach": 257,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 0.66,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 61,
+      "male_pct": 39,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 34,
+      "35-44": 26,
+      "45-54": 17,
+      "55-64": 12,
+      "65+": 11
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 6.64,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "account_id": "act_1365837951918266",
+    "account_name": "MIMO Live Sales",
+    "segment": "TECH",
+    "template": "MIMO",
+    "generated_at": "2026-12-24T15:26:10.598Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-17",
+      "until": "2026-12-23",
+      "label_pt": "17 dez a 23 dez"
+    },
+    "previous": {
+      "since": "2026-12-10",
+      "until": "2026-12-16"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 2820.28,
+      "previous": 248.11,
+      "delta_pct": 1037
+    },
+    "impressions": {
+      "current": 357940,
+      "previous": 48568,
+      "delta_pct": 637
+    },
+    "reach": {
+      "current": 219724,
+      "previous": 41263,
+      "delta_pct": 432
+    },
+    "clicks": {
+      "current": 4348,
+      "previous": 474,
+      "delta_pct": 817
+    },
+    "ctr": {
+      "current": 1.21,
+      "previous": 0.98,
+      "delta_pct": 23
+    },
+    "cpc": {
+      "current": 0.65,
+      "previous": 0.52,
+      "delta_pct": 25
+    },
+    "thruplay": {
+      "current": 15762,
+      "previous": 2744,
+      "delta_pct": 474
+    },
+    "frequency": {
+      "current": 1.63,
+      "previous": 1.18,
+      "delta_pct": 38
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 5,
+        "previous": 1,
+        "delta_pct": 400
+      },
+      "cost": {
+        "current": 564.06,
+        "previous": 248.11,
+        "delta_pct": 127
+      },
+      "top_creative": {
+        "name": "@boticariobaturite",
+        "value": 3
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "@boticariobaturite",
+      "impressions": 41129,
+      "reach": 24636,
+      "clicks": 615,
+      "messages": 3,
+      "ctr": 1.5,
+      "thruplay": 2144
+    },
+    {
+      "name": "Novo anúncio boticario_navegantes",
+      "impressions": 34561,
+      "reach": 29321,
+      "clicks": 395,
+      "messages": 2,
+      "ctr": 1.14,
+      "thruplay": 2041
+    },
+    {
+      "name": "Novo anúncio São Joaquim da Barra",
+      "impressions": 33855,
+      "reach": 25620,
+      "clicks": 304,
+      "messages": 0,
+      "ctr": 0.9,
+      "thruplay": 1367
+    },
+    {
+      "name": "Novo anúncio boticario_tangararn",
+      "impressions": 32878,
+      "reach": 18871,
+      "clicks": 617,
+      "messages": 0,
+      "ctr": 1.88,
+      "thruplay": 1680
+    },
+    {
+      "name": "oboticario_teresina anuncio",
+      "impressions": 32149,
+      "reach": 26666,
+      "clicks": 359,
+      "messages": 0,
+      "ctr": 1.12,
+      "thruplay": 1788
+    },
+    {
+      "name": "Novo anúncio boticario_barrinha",
+      "impressions": 31565,
+      "reach": 23565,
+      "clicks": 314,
+      "messages": 0,
+      "ctr": 0.99,
+      "thruplay": 1302
+    },
+    {
+      "name": "Novo anúncio boticario_tangararn",
+      "impressions": 29924,
+      "reach": 16635,
+      "clicks": 337,
+      "messages": 0,
+      "ctr": 1.13,
+      "thruplay": 1193
+    },
+    {
+      "name": "@boticariobaturite",
+      "impressions": 29878,
+      "reach": 13938,
+      "clicks": 281,
+      "messages": 0,
+      "ctr": 0.94,
+      "thruplay": 831
+    },
+    {
+      "name": "Novo anúncio boticario_portoferreita",
+      "impressions": 27760,
+      "reach": 19291,
+      "clicks": 310,
+      "messages": 0,
+      "ctr": 1.12,
+      "thruplay": 1092
+    },
+    {
+      "name": "Novo anúncio de Engajamento",
+      "impressions": 24310,
+      "reach": 17131,
+      "clicks": 153,
+      "messages": 0,
+      "ctr": 0.63,
+      "thruplay": 644
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 75,
+      "male_pct": 25,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 21,
+      "25-34": 33,
+      "35-44": 22,
+      "45-54": 13,
+      "55-64": 7,
+      "65+": 4
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 0,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "balance_low"
+  ]
+}

@@ -4,20 +4,20 @@
     "account_name": "MORINGA Barber",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-23T15:30:28.124Z",
+    "generated_at": "2026-12-24T15:25:22.607Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-16",
-      "until": "2026-12-22",
-      "label_pt": "16 dez a 22 dez"
+      "since": "2026-12-17",
+      "until": "2026-12-23",
+      "label_pt": "17 dez a 23 dez"
     },
     "previous": {
-      "since": "2026-12-09",
-      "until": "2026-12-15"
+      "since": "2026-12-10",
+      "until": "2026-12-16"
     }
   },
   "totals": {
