@@ -4,79 +4,79 @@
     "account_name": "BIOMA Sense",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-24T15:23:57.368Z",
+    "generated_at": "2026-12-25T15:27:41.586Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-17",
-      "until": "2026-12-23",
-      "label_pt": "17 dez a 23 dez"
+      "since": "2026-12-18",
+      "until": "2026-12-24",
+      "label_pt": "18 dez a 24 dez"
     },
     "previous": {
-      "since": "2026-12-10",
-      "until": "2026-12-16"
+      "since": "2026-12-11",
+      "until": "2026-12-17"
     }
   },
   "totals": {
     "spend": {
-      "current": 206.06,
-      "previous": 185.05,
-      "delta_pct": 11
+      "current": 191.37,
+      "previous": 189.15,
+      "delta_pct": 1
     },
     "impressions": {
-      "current": 7171,
-      "previous": 5908,
-      "delta_pct": 21
+      "current": 6978,
+      "previous": 5821,
+      "delta_pct": 20
     },
     "reach": {
-      "current": 4552,
-      "previous": 3815,
-      "delta_pct": 19
+      "current": 4428,
+      "previous": 3792,
+      "delta_pct": 17
     },
     "clicks": {
-      "current": 209,
+      "current": 202,
       "previous": 150,
-      "delta_pct": 39
+      "delta_pct": 35
     },
     "ctr": {
-      "current": 2.91,
-      "previous": 2.54,
-      "delta_pct": 15
+      "current": 2.89,
+      "previous": 2.58,
+      "delta_pct": 12
     },
     "cpc": {
-      "current": 0.99,
-      "previous": 1.23,
-      "delta_pct": -20
+      "current": 0.95,
+      "previous": 1.26,
+      "delta_pct": -25
     },
     "thruplay": {
-      "current": 545,
-      "previous": 409,
-      "delta_pct": 33
+      "current": 521,
+      "previous": 418,
+      "delta_pct": 25
     },
     "frequency": {
       "current": 1.58,
-      "previous": 1.55,
-      "delta_pct": 2
+      "previous": 1.54,
+      "delta_pct": 3
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 13,
-        "previous": 16,
-        "delta_pct": -19
+        "current": 15,
+        "previous": 14,
+        "delta_pct": 7
       },
       "cost": {
-        "current": 15.85,
-        "previous": 11.57,
-        "delta_pct": 37
+        "current": 12.76,
+        "previous": 13.51,
+        "delta_pct": -6
       },
       "top_creative": {
         "name": "Tem lugares",
-        "value": 12
+        "value": 14
       }
     },
     "instagram_visits": {
@@ -98,35 +98,35 @@
   "top_creatives": [
     {
       "name": "Tem lugares",
-      "impressions": 3613,
-      "reach": 1910,
-      "clicks": 91,
-      "messages": 12,
-      "ctr": 2.52,
-      "thruplay": 273
+      "impressions": 3403,
+      "reach": 1739,
+      "clicks": 86,
+      "messages": 14,
+      "ctr": 2.53,
+      "thruplay": 251
     },
     {
       "name": "Tem lugares",
-      "impressions": 3086,
-      "reach": 2562,
-      "clicks": 103,
+      "impressions": 3149,
+      "reach": 2617,
+      "clicks": 104,
       "messages": 0,
-      "ctr": 3.34,
-      "thruplay": 242
+      "ctr": 3.3,
+      "thruplay": 245
     },
     {
       "name": "Valorizar a Beleza",
-      "impressions": 462,
-      "reach": 216,
-      "clicks": 15,
+      "impressions": 419,
+      "reach": 183,
+      "clicks": 12,
       "messages": 1,
-      "ctr": 3.25,
-      "thruplay": 30
+      "ctr": 2.86,
+      "thruplay": 25
     },
     {
       "name": "Valorizar a beleza",
-      "impressions": 10,
-      "reach": 10,
+      "impressions": 7,
+      "reach": 7,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -136,8 +136,8 @@
   "demographics": {
     "gender": {
       "female_pct": 94,
-      "male_pct": 5,
-      "unknown_pct": 1
+      "male_pct": 6,
+      "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
@@ -150,7 +150,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 44.53,
+    "balance_brl": 61.97,
     "balance_low": false,
     "account_disabled": false
   },
