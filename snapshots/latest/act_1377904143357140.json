@@ -4,79 +4,79 @@
     "account_name": "LACES Origens",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-25T15:28:35.106Z",
+    "generated_at": "2026-12-26T14:40:38.065Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-18",
-      "until": "2026-12-24",
-      "label_pt": "18 dez a 24 dez"
+      "since": "2026-12-19",
+      "until": "2026-12-25",
+      "label_pt": "19 dez a 25 dez"
     },
     "previous": {
-      "since": "2026-12-11",
-      "until": "2026-12-17"
+      "since": "2026-12-12",
+      "until": "2026-12-18"
     }
   },
   "totals": {
     "spend": {
-      "current": 345.95,
-      "previous": 448.9,
-      "delta_pct": -23
+      "current": 303.05,
+      "previous": 475.27,
+      "delta_pct": -36
     },
     "impressions": {
-      "current": 6896,
-      "previous": 7731,
-      "delta_pct": -11
+      "current": 6131,
+      "previous": 8385,
+      "delta_pct": -27
     },
     "reach": {
-      "current": 4278,
-      "previous": 4644,
-      "delta_pct": -8
+      "current": 3979,
+      "previous": 4946,
+      "delta_pct": -20
     },
     "clicks": {
-      "current": 159,
-      "previous": 209,
-      "delta_pct": -24
+      "current": 149,
+      "previous": 206,
+      "delta_pct": -28
     },
     "ctr": {
-      "current": 2.31,
-      "previous": 2.7,
-      "delta_pct": -14
+      "current": 2.43,
+      "previous": 2.46,
+      "delta_pct": -1
     },
     "cpc": {
-      "current": 2.18,
-      "previous": 2.15,
-      "delta_pct": 1
+      "current": 2.03,
+      "previous": 2.31,
+      "delta_pct": -12
     },
     "thruplay": {
-      "current": 320,
-      "previous": 278,
-      "delta_pct": 15
+      "current": 278,
+      "previous": 309,
+      "delta_pct": -10
     },
     "frequency": {
-      "current": 1.61,
-      "previous": 1.66,
-      "delta_pct": -3
+      "current": 1.54,
+      "previous": 1.7,
+      "delta_pct": -9
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 15,
-        "previous": 30,
-        "delta_pct": -50
+        "current": 18,
+        "previous": 24,
+        "delta_pct": -25
       },
       "cost": {
-        "current": 23.06,
-        "previous": 14.96,
-        "delta_pct": 54
+        "current": 16.84,
+        "previous": 19.8,
+        "delta_pct": -15
       },
       "top_creative": {
         "name": "2026-12-07_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor",
-        "value": 10
+        "value": 12
       }
     },
     "instagram_visits": {
@@ -98,92 +98,92 @@
   "top_creatives": [
     {
       "name": "2026-12-07_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor",
-      "impressions": 2831,
-      "reach": 1900,
-      "clicks": 62,
-      "messages": 10,
-      "ctr": 2.19,
+      "impressions": 2843,
+      "reach": 1945,
+      "clicks": 65,
+      "messages": 12,
+      "ctr": 2.29,
       "thruplay": 0
     },
     {
       "name": "Contei para vocês",
-      "impressions": 1784,
-      "reach": 1507,
-      "clicks": 47,
-      "messages": 2,
-      "ctr": 2.63,
-      "thruplay": 224
+      "impressions": 1647,
+      "reach": 1432,
+      "clicks": 49,
+      "messages": 3,
+      "ctr": 2.98,
+      "thruplay": 218
     },
     {
       "name": "Contei para vocês",
-      "impressions": 877,
-      "reach": 623,
-      "clicks": 29,
+      "impressions": 452,
+      "reach": 349,
+      "clicks": 14,
       "messages": 2,
-      "ctr": 3.31,
-      "thruplay": 88
+      "ctr": 3.1,
+      "thruplay": 51
     },
     {
       "name": "2026-12-07_F_EST_BYEBYEFRIZZ_B_MaisTempoPraVoce",
-      "impressions": 319,
-      "reach": 229,
-      "clicks": 2,
+      "impressions": 274,
+      "reach": 176,
+      "clicks": 3,
       "messages": 0,
-      "ctr": 0.63,
-      "thruplay": 0
-    },
-    {
-      "name": "2026-12-17_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor (cópia DEZ)",
-      "impressions": 214,
-      "reach": 179,
-      "clicks": 2,
-      "messages": 0,
-      "ctr": 0.93,
+      "ctr": 1.09,
       "thruplay": 0
     },
     {
       "name": "2026-12-07_F_EST_COMUNIDADE_A_FrequenciaNaoUrgencia",
-      "impressions": 206,
-      "reach": 181,
+      "impressions": 236,
+      "reach": 206,
       "clicks": 5,
       "messages": 1,
-      "ctr": 2.43,
+      "ctr": 2.12,
       "thruplay": 0
     },
     {
       "name": "2026-12-07_F_EST_COR_A_AnoNovoCorNova",
-      "impressions": 204,
-      "reach": 150,
-      "clicks": 6,
+      "impressions": 170,
+      "reach": 114,
+      "clicks": 5,
       "messages": 0,
       "ctr": 2.94,
       "thruplay": 0
     },
     {
-      "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
+      "name": "2026-11-28_FUNDO_IMG_OBJECAO-morno_comunidade-rotina (sub. TemQuemAcompanhe) 15/12",
       "impressions": 142,
-      "reach": 109,
+      "reach": 126,
       "clicks": 2,
       "messages": 0,
       "ctr": 1.41,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
+      "impressions": 122,
+      "reach": 94,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 1.64,
       "thruplay": 6
     },
     {
-      "name": "2026-11-28_FUNDO_IMG_OBJECAO-morno_comunidade-rotina (sub. TemQuemAcompanhe) 15/12",
-      "impressions": 132,
-      "reach": 120,
+      "name": "2026-12-17_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor (cópia DEZ)",
+      "impressions": 100,
+      "reach": 91,
       "clicks": 1,
       "messages": 0,
-      "ctr": 0.76,
+      "ctr": 1,
       "thruplay": 0
     },
     {
       "name": "2026-12-07_F_EST_COR_C_NaoEsperaJaneiro",
-      "impressions": 80,
-      "reach": 62,
+      "impressions": 86,
+      "reach": 64,
       "clicks": 1,
       "messages": 0,
-      "ctr": 1.25,
+      "ctr": 1.16,
       "thruplay": 0
     }
   ],
@@ -195,16 +195,16 @@
     },
     "age": {
       "18-24": 0,
-      "25-34": 11,
+      "25-34": 10,
       "35-44": 23,
       "45-54": 32,
       "55-64": 21,
-      "65+": 13
+      "65+": 14
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 262.58,
+    "balance_brl": 285.81,
     "balance_low": false,
     "account_disabled": false
   },

@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_1377904143357140",
+    "account_name": "LACES Origens",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-26T14:40:38.065Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-19",
+      "until": "2026-12-25",
+      "label_pt": "19 dez a 25 dez"
+    },
+    "previous": {
+      "since": "2026-12-12",
+      "until": "2026-12-18"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 303.05,
+      "previous": 475.27,
+      "delta_pct": -36
+    },
+    "impressions": {
+      "current": 6131,
+      "previous": 8385,
+      "delta_pct": -27
+    },
+    "reach": {
+      "current": 3979,
+      "previous": 4946,
+      "delta_pct": -20
+    },
+    "clicks": {
+      "current": 149,
+      "previous": 206,
+      "delta_pct": -28
+    },
+    "ctr": {
+      "current": 2.43,
+      "previous": 2.46,
+      "delta_pct": -1
+    },
+    "cpc": {
+      "current": 2.03,
+      "previous": 2.31,
+      "delta_pct": -12
+    },
+    "thruplay": {
+      "current": 278,
+      "previous": 309,
+      "delta_pct": -10
+    },
+    "frequency": {
+      "current": 1.54,
+      "previous": 1.7,
+      "delta_pct": -9
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 18,
+        "previous": 24,
+        "delta_pct": -25
+      },
+      "cost": {
+        "current": 16.84,
+        "previous": 19.8,
+        "delta_pct": -15
+      },
+      "top_creative": {
+        "name": "2026-12-07_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor",
+        "value": 12
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-07_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor",
+      "impressions": 2843,
+      "reach": 1945,
+      "clicks": 65,
+      "messages": 12,
+      "ctr": 2.29,
+      "thruplay": 0
+    },
+    {
+      "name": "Contei para vocês",
+      "impressions": 1647,
+      "reach": 1432,
+      "clicks": 49,
+      "messages": 3,
+      "ctr": 2.98,
+      "thruplay": 218
+    },
+    {
+      "name": "Contei para vocês",
+      "impressions": 452,
+      "reach": 349,
+      "clicks": 14,
+      "messages": 2,
+      "ctr": 3.1,
+      "thruplay": 51
+    },
+    {
+      "name": "2026-12-07_F_EST_BYEBYEFRIZZ_B_MaisTempoPraVoce",
+      "impressions": 274,
+      "reach": 176,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 1.09,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-07_F_EST_COMUNIDADE_A_FrequenciaNaoUrgencia",
+      "impressions": 236,
+      "reach": 206,
+      "clicks": 5,
+      "messages": 1,
+      "ctr": 2.12,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-07_F_EST_COR_A_AnoNovoCorNova",
+      "impressions": 170,
+      "reach": 114,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 2.94,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-28_FUNDO_IMG_OBJECAO-morno_comunidade-rotina (sub. TemQuemAcompanhe) 15/12",
+      "impressions": 142,
+      "reach": 126,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 1.41,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_F_REEL_AUTORIDADE-frio_CabeloEArte",
+      "impressions": 122,
+      "reach": 94,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 1.64,
+      "thruplay": 6
+    },
+    {
+      "name": "2026-12-17_F_EST_BYEBYEFRIZZ_A_AlinhadoNoCalor (cópia DEZ)",
+      "impressions": 100,
+      "reach": 91,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 1,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-07_F_EST_COR_C_NaoEsperaJaneiro",
+      "impressions": 86,
+      "reach": 64,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 1.16,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 99,
+      "male_pct": 1,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 10,
+      "35-44": 23,
+      "45-54": 32,
+      "55-64": 21,
+      "65+": 14
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 285.81,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

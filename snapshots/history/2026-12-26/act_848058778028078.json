@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_848058778028078",
+    "account_name": "BIOMA Casa Fio",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-26T14:39:29.456Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-19",
+      "until": "2026-12-25",
+      "label_pt": "19 dez a 25 dez"
+    },
+    "previous": {
+      "since": "2026-12-12",
+      "until": "2026-12-18"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 314.39,
+      "previous": 373.76,
+      "delta_pct": -16
+    },
+    "impressions": {
+      "current": 30250,
+      "previous": 27427,
+      "delta_pct": 10
+    },
+    "reach": {
+      "current": 24436,
+      "previous": 20171,
+      "delta_pct": 21
+    },
+    "clicks": {
+      "current": 654,
+      "previous": 588,
+      "delta_pct": 11
+    },
+    "ctr": {
+      "current": 2.16,
+      "previous": 2.14,
+      "delta_pct": 1
+    },
+    "cpc": {
+      "current": 0.48,
+      "previous": 0.64,
+      "delta_pct": -25
+    },
+    "thruplay": {
+      "current": 4510,
+      "previous": 3802,
+      "delta_pct": 19
+    },
+    "frequency": {
+      "current": 1.24,
+      "previous": 1.36,
+      "delta_pct": -9
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 32,
+        "previous": 24,
+        "delta_pct": 33
+      },
+      "cost": {
+        "current": 9.82,
+        "previous": 15.57,
+        "delta_pct": -37
+      },
+      "top_creative": {
+        "name": "Terra fértil — Cópia",
+        "value": 20
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
+      "impressions": 17744,
+      "reach": 15638,
+      "clicks": 146,
+      "messages": 0,
+      "ctr": 0.82,
+      "thruplay": 3478
+    },
+    {
+      "name": "Terra fértil — Cópia",
+      "impressions": 4321,
+      "reach": 3046,
+      "clicks": 161,
+      "messages": 20,
+      "ctr": 3.73,
+      "thruplay": 314
+    },
+    {
+      "name": "Se você mora em Salvador",
+      "impressions": 3651,
+      "reach": 3351,
+      "clicks": 204,
+      "messages": 0,
+      "ctr": 5.59,
+      "thruplay": 639
+    },
+    {
+      "name": "Experiencias BIOMA",
+      "impressions": 1795,
+      "reach": 1593,
+      "clicks": 80,
+      "messages": 0,
+      "ctr": 4.46,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-28_FUNDO_REELS_DIAGNOSTICO-morno_queremos-ouvir-voce (sub. green-friday-tempinho) 01/12",
+      "impressions": 814,
+      "reach": 537,
+      "clicks": 32,
+      "messages": 6,
+      "ctr": 3.93,
+      "thruplay": 75
+    },
+    {
+      "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
+      "impressions": 515,
+      "reach": 354,
+      "clicks": 5,
+      "messages": 2,
+      "ctr": 0.97,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
+      "impressions": 481,
+      "reach": 350,
+      "clicks": 9,
+      "messages": 2,
+      "ctr": 1.87,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | TOPO C · Uma pausa no Itaigara",
+      "impressions": 332,
+      "reach": 231,
+      "clicks": 8,
+      "messages": 0,
+      "ctr": 2.41,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
+      "impressions": 297,
+      "reach": 177,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 1.68,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | DETOX DAY 22.12 · Um dia para o couro cabeludo",
+      "impressions": 113,
+      "reach": 89,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 1.77,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 98,
+      "male_pct": 2,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 14,
+      "35-44": 20,
+      "45-54": 23,
+      "55-64": 24,
+      "65+": 18
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 418.19,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

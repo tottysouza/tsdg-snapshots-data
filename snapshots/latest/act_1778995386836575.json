@@ -4,79 +4,79 @@
     "account_name": "BIOMA Jackeline",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-25T15:27:36.090Z",
+    "generated_at": "2026-12-26T14:39:35.723Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-18",
-      "until": "2026-12-24",
-      "label_pt": "18 dez a 24 dez"
+      "since": "2026-12-19",
+      "until": "2026-12-25",
+      "label_pt": "19 dez a 25 dez"
     },
     "previous": {
-      "since": "2026-12-11",
-      "until": "2026-12-17"
+      "since": "2026-12-12",
+      "until": "2026-12-18"
     }
   },
   "totals": {
     "spend": {
-      "current": 506.38,
-      "previous": 499.02,
-      "delta_pct": 1
+      "current": 487.14,
+      "previous": 504.58,
+      "delta_pct": -3
     },
     "impressions": {
-      "current": 38089,
-      "previous": 25977,
-      "delta_pct": 47
+      "current": 40186,
+      "previous": 26731,
+      "delta_pct": 50
     },
     "reach": {
-      "current": 24715,
-      "previous": 17921,
-      "delta_pct": 38
+      "current": 26749,
+      "previous": 18283,
+      "delta_pct": 46
     },
     "clicks": {
-      "current": 824,
-      "previous": 669,
-      "delta_pct": 23
+      "current": 873,
+      "previous": 648,
+      "delta_pct": 35
     },
     "ctr": {
-      "current": 2.16,
-      "previous": 2.58,
-      "delta_pct": -16
+      "current": 2.17,
+      "previous": 2.42,
+      "delta_pct": -10
     },
     "cpc": {
-      "current": 0.61,
-      "previous": 0.75,
-      "delta_pct": -19
+      "current": 0.56,
+      "previous": 0.78,
+      "delta_pct": -28
     },
     "thruplay": {
-      "current": 2389,
-      "previous": 2025,
-      "delta_pct": 18
+      "current": 2533,
+      "previous": 2078,
+      "delta_pct": 22
     },
     "frequency": {
-      "current": 1.54,
-      "previous": 1.45,
-      "delta_pct": 6
+      "current": 1.5,
+      "previous": 1.46,
+      "delta_pct": 3
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 28,
-        "previous": 23,
-        "delta_pct": 22
+        "current": 26,
+        "previous": 22,
+        "delta_pct": 18
       },
       "cost": {
-        "current": 18.09,
-        "previous": 21.7,
-        "delta_pct": -17
+        "current": 18.74,
+        "previous": 22.94,
+        "delta_pct": -18
       },
       "top_creative": {
         "name": "Um bom corte começa antes da tesoura",
-        "value": 11
+        "value": 9
       }
     },
     "instagram_visits": {
@@ -98,93 +98,93 @@
   "top_creatives": [
     {
       "name": "Seu cabelo - reconhecimento",
-      "impressions": 11471,
-      "reach": 10133,
-      "clicks": 210,
+      "impressions": 12338,
+      "reach": 10834,
+      "clicks": 225,
       "messages": 0,
-      "ctr": 1.83,
-      "thruplay": 1934
+      "ctr": 1.82,
+      "thruplay": 2029
     },
     {
       "name": "Sextou",
-      "impressions": 8222,
-      "reach": 5973,
-      "clicks": 245,
+      "impressions": 9365,
+      "reach": 7008,
+      "clicks": 275,
       "messages": 0,
-      "ctr": 2.98,
-      "thruplay": 105
+      "ctr": 2.94,
+      "thruplay": 123
     },
     {
       "name": "Curto com textura",
-      "impressions": 6664,
-      "reach": 4238,
+      "impressions": 6957,
+      "reach": 4411,
       "clicks": 154,
       "messages": 4,
-      "ctr": 2.31,
+      "ctr": 2.21,
       "thruplay": 0
     },
     {
       "name": "Um bom corte começa antes da tesoura",
-      "impressions": 3658,
-      "reach": 2339,
-      "clicks": 66,
-      "messages": 11,
-      "ctr": 1.8,
-      "thruplay": 240
+      "impressions": 3834,
+      "reach": 2477,
+      "clicks": 67,
+      "messages": 9,
+      "ctr": 1.75,
+      "thruplay": 250
     },
     {
       "name": "Fim de ano A | Programação especial",
-      "impressions": 2546,
-      "reach": 792,
-      "clicks": 34,
+      "impressions": 2366,
+      "reach": 763,
+      "clicks": 28,
       "messages": 5,
-      "ctr": 1.34,
+      "ctr": 1.18,
       "thruplay": 0
     },
     {
       "name": "Natal B | Presente que vira cuidado",
-      "impressions": 1529,
-      "reach": 828,
-      "clicks": 21,
+      "impressions": 1381,
+      "reach": 778,
+      "clicks": 20,
       "messages": 1,
-      "ctr": 1.37,
+      "ctr": 1.45,
       "thruplay": 0
     },
     {
-      "name": "Quem vive",
-      "impressions": 1250,
-      "reach": 1166,
-      "clicks": 18,
-      "messages": 0,
-      "ctr": 1.44,
-      "thruplay": 0
+      "name": "Corte",
+      "impressions": 834,
+      "reach": 769,
+      "clicks": 22,
+      "messages": 1,
+      "ctr": 2.64,
+      "thruplay": 43
     },
     {
       "name": "Fim de ano B | Escolha como aproveitar dezembro",
-      "impressions": 817,
-      "reach": 414,
-      "clicks": 13,
+      "impressions": 757,
+      "reach": 398,
+      "clicks": 11,
       "messages": 3,
-      "ctr": 1.59,
+      "ctr": 1.45,
       "thruplay": 0
     },
     {
       "name": "Tem lugares",
-      "impressions": 714,
-      "reach": 682,
-      "clicks": 36,
+      "impressions": 747,
+      "reach": 706,
+      "clicks": 34,
       "messages": 0,
-      "ctr": 5.04,
-      "thruplay": 18
+      "ctr": 4.55,
+      "thruplay": 19
     },
     {
-      "name": "Corte",
-      "impressions": 381,
-      "reach": 357,
+      "name": "Quem vive",
+      "impressions": 659,
+      "reach": 636,
       "clicks": 10,
-      "messages": 1,
-      "ctr": 2.62,
-      "thruplay": 21
+      "messages": 0,
+      "ctr": 1.52,
+      "thruplay": 0
     }
   ],
   "demographics": {
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 961.36,
+    "balance_brl": 1003.43,
     "balance_low": false,
     "account_disabled": false
   },

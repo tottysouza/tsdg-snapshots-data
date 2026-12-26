@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "account_id": "act_896596526559885",
+    "account_name": "VIRGO Cases",
+    "segment": "TECH",
+    "template": "VIRGO",
+    "generated_at": "2026-12-26T14:41:01.672Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-19",
+      "until": "2026-12-25",
+      "label_pt": "19 dez a 25 dez"
+    },
+    "previous": {
+      "since": "2026-12-12",
+      "until": "2026-12-18"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 130.51,
+      "previous": 511.39,
+      "delta_pct": -74
+    },
+    "impressions": {
+      "current": 12365,
+      "previous": 22642,
+      "delta_pct": -45
+    },
+    "reach": {
+      "current": 9484,
+      "previous": 16052,
+      "delta_pct": -41
+    },
+    "clicks": {
+      "current": 334,
+      "previous": 813,
+      "delta_pct": -59
+    },
+    "ctr": {
+      "current": 2.7,
+      "previous": 3.59,
+      "delta_pct": -25
+    },
+    "cpc": {
+      "current": 0.39,
+      "previous": 0.63,
+      "delta_pct": -38
+    },
+    "thruplay": {
+      "current": 677,
+      "previous": 1057,
+      "delta_pct": -36
+    },
+    "frequency": {
+      "current": 1.3,
+      "previous": 1.41,
+      "delta_pct": -8
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 1,
+        "previous": 5,
+        "delta_pct": -80
+      },
+      "cost": {
+        "current": 130.51,
+        "previous": 102.28,
+        "delta_pct": 28
+      },
+      "top_creative": {
+        "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
+        "value": 1
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_purchases": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "revenue": null,
+      "roi": null
+    }
+  },
+  "top_creatives": [
+    {
+      "name": "TOPO · \"A forma\" vídeo (post IG) v2",
+      "impressions": 6337,
+      "reach": 5221,
+      "clicks": 100,
+      "messages": 0,
+      "ctr": 1.58,
+      "thruplay": 207
+    },
+    {
+      "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
+      "impressions": 5688,
+      "reach": 4499,
+      "clicks": 217,
+      "messages": 1,
+      "ctr": 3.82,
+      "thruplay": 464
+    },
+    {
+      "name": "QUENTE · \"Design que chama atenção\" reel (post IG) · dez/26",
+      "impressions": 167,
+      "reach": 139,
+      "clicks": 10,
+      "messages": 0,
+      "ctr": 5.99,
+      "thruplay": 5
+    },
+    {
+      "name": "TOPO · \"No fim do dia / ritual\" carrossel (post IG) · dez/26",
+      "impressions": 79,
+      "reach": 74,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 5.06,
+      "thruplay": 0
+    },
+    {
+      "name": "TOPO · \"Elegância que acompanha\" (post IG) v2",
+      "impressions": 50,
+      "reach": 44,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 2,
+      "thruplay": 1
+    },
+    {
+      "name": "TOPO · \"Alguns hábitos\" carrossel (post IG) · dez/26",
+      "impressions": 40,
+      "reach": 39,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 2.5,
+      "thruplay": 0
+    },
+    {
+      "name": "QUENTE · \"No fim do dia / ritual\" carrossel (post IG) · dez/26",
+      "impressions": 4,
+      "reach": 4,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 25,
+      "thruplay": 0
+    },
+    {
+      "name": "AQ · \"Cada peça\" (post IG) · out/26",
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 13,
+      "male_pct": 87,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 9,
+      "25-34": 36,
+      "35-44": 25,
+      "45-54": 13,
+      "55-64": 9,
+      "65+": 8
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 641.98,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "creative_concentration_over_80"
+  ]
+}
