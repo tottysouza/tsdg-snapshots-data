@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_848058778028078",
+    "account_name": "BIOMA Casa Fio",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-27T15:02:58.508Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-20",
+      "until": "2026-12-26",
+      "label_pt": "20 dez a 26 dez"
+    },
+    "previous": {
+      "since": "2026-12-13",
+      "until": "2026-12-19"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 328.87,
+      "previous": 358.89,
+      "delta_pct": -8
+    },
+    "impressions": {
+      "current": 30677,
+      "previous": 27828,
+      "delta_pct": 10
+    },
+    "reach": {
+      "current": 24491,
+      "previous": 20550,
+      "delta_pct": 19
+    },
+    "clicks": {
+      "current": 648,
+      "previous": 612,
+      "delta_pct": 6
+    },
+    "ctr": {
+      "current": 2.11,
+      "previous": 2.2,
+      "delta_pct": -4
+    },
+    "cpc": {
+      "current": 0.51,
+      "previous": 0.59,
+      "delta_pct": -14
+    },
+    "thruplay": {
+      "current": 4676,
+      "previous": 3733,
+      "delta_pct": 25
+    },
+    "frequency": {
+      "current": 1.25,
+      "previous": 1.35,
+      "delta_pct": -7
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 33,
+        "previous": 26,
+        "delta_pct": 27
+      },
+      "cost": {
+        "current": 9.97,
+        "previous": 13.8,
+        "delta_pct": -28
+      },
+      "top_creative": {
+        "name": "Terra fértil — Cópia",
+        "value": 22
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
+      "impressions": 18027,
+      "reach": 16087,
+      "clicks": 145,
+      "messages": 0,
+      "ctr": 0.8,
+      "thruplay": 3529
+    },
+    {
+      "name": "Terra fértil — Cópia",
+      "impressions": 4799,
+      "reach": 3395,
+      "clicks": 174,
+      "messages": 22,
+      "ctr": 3.63,
+      "thruplay": 363
+    },
+    {
+      "name": "Se você mora em Salvador",
+      "impressions": 4011,
+      "reach": 3656,
+      "clicks": 229,
+      "messages": 0,
+      "ctr": 5.71,
+      "thruplay": 704
+    },
+    {
+      "name": "Experiencias BIOMA",
+      "impressions": 840,
+      "reach": 800,
+      "clicks": 27,
+      "messages": 0,
+      "ctr": 3.21,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-28_FUNDO_REELS_DIAGNOSTICO-morno_queremos-ouvir-voce (sub. green-friday-tempinho) 01/12",
+      "impressions": 814,
+      "reach": 537,
+      "clicks": 32,
+      "messages": 6,
+      "ctr": 3.93,
+      "thruplay": 75
+    },
+    {
+      "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
+      "impressions": 632,
+      "reach": 446,
+      "clicks": 18,
+      "messages": 2,
+      "ctr": 2.85,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
+      "impressions": 607,
+      "reach": 419,
+      "clicks": 6,
+      "messages": 2,
+      "ctr": 0.99,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | TOPO C · Uma pausa no Itaigara",
+      "impressions": 337,
+      "reach": 233,
+      "clicks": 8,
+      "messages": 1,
+      "ctr": 2.37,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
+      "impressions": 313,
+      "reach": 181,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 1.92,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-09_FUNDO_CARROSSEL_OFERTA-morno_comunidade-scalp-330",
+      "impressions": 123,
+      "reach": 41,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 97,
+      "male_pct": 3,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 13,
+      "35-44": 20,
+      "45-54": 24,
+      "55-64": 24,
+      "65+": 19
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 498.34,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

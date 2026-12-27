@@ -4,79 +4,79 @@
     "account_name": "VIRGO Cases",
     "segment": "TECH",
     "template": "VIRGO",
-    "generated_at": "2026-12-26T14:41:01.672Z",
+    "generated_at": "2026-12-27T15:04:27.126Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-19",
-      "until": "2026-12-25",
-      "label_pt": "19 dez a 25 dez"
+      "since": "2026-12-20",
+      "until": "2026-12-26",
+      "label_pt": "20 dez a 26 dez"
     },
     "previous": {
-      "since": "2026-12-12",
-      "until": "2026-12-18"
+      "since": "2026-12-13",
+      "until": "2026-12-19"
     }
   },
   "totals": {
     "spend": {
-      "current": 130.51,
-      "previous": 511.39,
-      "delta_pct": -74
+      "current": 110,
+      "previous": 452.48,
+      "delta_pct": -76
     },
     "impressions": {
-      "current": 12365,
-      "previous": 22642,
-      "delta_pct": -45
+      "current": 10694,
+      "previous": 22133,
+      "delta_pct": -52
     },
     "reach": {
-      "current": 9484,
-      "previous": 16052,
-      "delta_pct": -41
+      "current": 8376,
+      "previous": 16267,
+      "delta_pct": -49
     },
     "clicks": {
-      "current": 334,
-      "previous": 813,
-      "delta_pct": -59
+      "current": 276,
+      "previous": 777,
+      "delta_pct": -64
     },
     "ctr": {
-      "current": 2.7,
-      "previous": 3.59,
-      "delta_pct": -25
+      "current": 2.58,
+      "previous": 3.51,
+      "delta_pct": -26
     },
     "cpc": {
-      "current": 0.39,
-      "previous": 0.63,
-      "delta_pct": -38
+      "current": 0.4,
+      "previous": 0.58,
+      "delta_pct": -31
     },
     "thruplay": {
-      "current": 677,
-      "previous": 1057,
-      "delta_pct": -36
+      "current": 564,
+      "previous": 1088,
+      "delta_pct": -48
     },
     "frequency": {
-      "current": 1.3,
-      "previous": 1.41,
-      "delta_pct": -8
+      "current": 1.28,
+      "previous": 1.36,
+      "delta_pct": -6
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 1,
+        "current": 0,
         "previous": 5,
-        "delta_pct": -80
+        "delta_pct": -100
       },
       "cost": {
-        "current": 130.51,
-        "previous": 102.28,
-        "delta_pct": 28
+        "current": null,
+        "previous": 90.5,
+        "delta_pct": null
       },
       "top_creative": {
-        "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
-        "value": 1
+        "name": "TOPO · \"A forma\" vídeo (post IG) v2",
+        "value": 0
       }
     },
     "instagram_visits": {
@@ -118,56 +118,56 @@
   "top_creatives": [
     {
       "name": "TOPO · \"A forma\" vídeo (post IG) v2",
-      "impressions": 6337,
-      "reach": 5221,
-      "clicks": 100,
+      "impressions": 5648,
+      "reach": 4686,
+      "clicks": 88,
       "messages": 0,
-      "ctr": 1.58,
-      "thruplay": 207
+      "ctr": 1.56,
+      "thruplay": 187
     },
     {
       "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
-      "impressions": 5688,
-      "reach": 4499,
-      "clicks": 217,
-      "messages": 1,
-      "ctr": 3.82,
-      "thruplay": 464
+      "impressions": 4810,
+      "reach": 3959,
+      "clicks": 175,
+      "messages": 0,
+      "ctr": 3.64,
+      "thruplay": 372
     },
     {
       "name": "QUENTE · \"Design que chama atenção\" reel (post IG) · dez/26",
-      "impressions": 167,
-      "reach": 139,
-      "clicks": 10,
+      "impressions": 137,
+      "reach": 118,
+      "clicks": 8,
       "messages": 0,
-      "ctr": 5.99,
-      "thruplay": 5
-    },
-    {
-      "name": "TOPO · \"No fim do dia / ritual\" carrossel (post IG) · dez/26",
-      "impressions": 79,
-      "reach": 74,
-      "clicks": 4,
-      "messages": 0,
-      "ctr": 5.06,
-      "thruplay": 0
+      "ctr": 5.84,
+      "thruplay": 4
     },
     {
       "name": "TOPO · \"Elegância que acompanha\" (post IG) v2",
-      "impressions": 50,
-      "reach": 44,
+      "impressions": 41,
+      "reach": 38,
       "clicks": 1,
       "messages": 0,
-      "ctr": 2,
+      "ctr": 2.44,
       "thruplay": 1
     },
     {
-      "name": "TOPO · \"Alguns hábitos\" carrossel (post IG) · dez/26",
-      "impressions": 40,
-      "reach": 39,
-      "clicks": 1,
+      "name": "TOPO · \"No fim do dia / ritual\" carrossel (post IG) · dez/26",
+      "impressions": 33,
+      "reach": 31,
+      "clicks": 3,
       "messages": 0,
-      "ctr": 2.5,
+      "ctr": 9.09,
+      "thruplay": 0
+    },
+    {
+      "name": "TOPO · \"Alguns hábitos\" carrossel (post IG) · dez/26",
+      "impressions": 21,
+      "reach": 21,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
       "thruplay": 0
     },
     {
@@ -212,6 +212,6 @@
   },
   "auto_flags": [
     "spend_delta_over_50",
-    "creative_concentration_over_80"
+    "zero_conversations_current"
   ]
 }

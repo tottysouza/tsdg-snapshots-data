@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Caçapava",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-26T14:41:10.730Z",
+    "generated_at": "2026-12-27T15:04:33.988Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-19",
-      "until": "2026-12-25",
-      "label_pt": "19 dez a 25 dez"
+      "since": "2026-12-20",
+      "until": "2026-12-26",
+      "label_pt": "20 dez a 26 dez"
     },
     "previous": {
-      "since": "2026-12-12",
-      "until": "2026-12-18"
+      "since": "2026-12-13",
+      "until": "2026-12-19"
     }
   },
   "totals": {
     "spend": {
-      "current": 328.81,
-      "previous": 301.32,
-      "delta_pct": 9
+      "current": 374.07,
+      "previous": 300.62,
+      "delta_pct": 24
     },
     "impressions": {
-      "current": 26787,
-      "previous": 16296,
-      "delta_pct": 64
+      "current": 33961,
+      "previous": 15504,
+      "delta_pct": 119
     },
     "reach": {
-      "current": 18011,
-      "previous": 9021,
-      "delta_pct": 100
+      "current": 22061,
+      "previous": 9103,
+      "delta_pct": 142
     },
     "clicks": {
-      "current": 273,
-      "previous": 123,
-      "delta_pct": 122
+      "current": 332,
+      "previous": 104,
+      "delta_pct": 219
     },
     "ctr": {
-      "current": 1.02,
-      "previous": 0.75,
-      "delta_pct": 36
+      "current": 0.98,
+      "previous": 0.67,
+      "delta_pct": 46
     },
     "cpc": {
-      "current": 1.2,
-      "previous": 2.45,
-      "delta_pct": -51
+      "current": 1.13,
+      "previous": 2.89,
+      "delta_pct": -61
     },
     "thruplay": {
-      "current": 1464,
-      "previous": 382,
-      "delta_pct": 283
+      "current": 1815,
+      "previous": 377,
+      "delta_pct": 381
     },
     "frequency": {
-      "current": 1.49,
-      "previous": 1.81,
-      "delta_pct": -18
+      "current": 1.54,
+      "previous": 1.7,
+      "delta_pct": -9
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 8,
-        "previous": 13,
-        "delta_pct": -38
+        "current": 7,
+        "previous": 11,
+        "delta_pct": -36
       },
       "cost": {
-        "current": 41.1,
-        "previous": 23.18,
-        "delta_pct": 77
+        "current": 53.44,
+        "previous": 27.33,
+        "delta_pct": 96
       },
       "top_creative": {
         "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-        "value": 7
+        "value": 6
       }
     },
     "instagram_visits": {
@@ -98,113 +98,113 @@
   "top_creatives": [
     {
       "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-      "impressions": 12086,
-      "reach": 7421,
-      "clicks": 59,
-      "messages": 7,
-      "ctr": 0.49,
-      "thruplay": 330
+      "impressions": 12703,
+      "reach": 8115,
+      "clicks": 66,
+      "messages": 6,
+      "ctr": 0.52,
+      "thruplay": 341
     },
     {
       "name": "Chega de tabu",
-      "impressions": 4663,
-      "reach": 4064,
-      "clicks": 59,
+      "impressions": 6129,
+      "reach": 5036,
+      "clicks": 70,
       "messages": 0,
-      "ctr": 1.27,
-      "thruplay": 926
+      "ctr": 1.14,
+      "thruplay": 1200
     },
     {
       "name": "Fui conhecer",
-      "impressions": 3658,
-      "reach": 2958,
-      "clicks": 110,
+      "impressions": 4674,
+      "reach": 3665,
+      "clicks": 120,
       "messages": 0,
-      "ctr": 3.01,
-      "thruplay": 104
-    },
-    {
-      "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
-      "impressions": 2774,
-      "reach": 2136,
-      "clicks": 9,
-      "messages": 0,
-      "ctr": 0.32,
-      "thruplay": 55
+      "ctr": 2.57,
+      "thruplay": 121
     },
     {
       "name": "Liberdade nas axilas?",
-      "impressions": 2518,
-      "reach": 2125,
-      "clicks": 25,
+      "impressions": 4459,
+      "reach": 3400,
+      "clicks": 47,
       "messages": 0,
-      "ctr": 0.99,
+      "ctr": 1.05,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
+      "impressions": 3171,
+      "reach": 2486,
+      "clicks": 9,
+      "messages": 0,
+      "ctr": 0.28,
+      "thruplay": 61
+    },
+    {
+      "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
+      "impressions": 1191,
+      "reach": 1021,
+      "clicks": 3,
+      "messages": 0,
+      "ctr": 0.25,
       "thruplay": 0
     },
     {
       "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
-      "impressions": 741,
-      "reach": 552,
-      "clicks": 4,
+      "impressions": 882,
+      "reach": 669,
+      "clicks": 6,
       "messages": 1,
-      "ctr": 0.54,
-      "thruplay": 14
+      "ctr": 0.68,
+      "thruplay": 18
     },
     {
       "name": "Depilar a região íntima",
-      "impressions": 236,
-      "reach": 214,
-      "clicks": 6,
+      "impressions": 410,
+      "reach": 365,
+      "clicks": 9,
       "messages": 0,
-      "ctr": 2.54,
-      "thruplay": 20
-    },
-    {
-      "name": "TOPO | Reel DfSoPr (nov)",
-      "impressions": 63,
-      "reach": 59,
-      "clicks": 0,
-      "messages": 0,
-      "ctr": 0,
-      "thruplay": 15
-    },
-    {
-      "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
-      "impressions": 36,
-      "reach": 34,
-      "clicks": 0,
-      "messages": 0,
-      "ctr": 0,
-      "thruplay": 0
+      "ctr": 2.2,
+      "thruplay": 42
     },
     {
       "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
-      "impressions": 12,
-      "reach": 12,
-      "clicks": 1,
+      "impressions": 233,
+      "reach": 161,
+      "clicks": 2,
       "messages": 0,
-      "ctr": 8.33,
+      "ctr": 0.86,
       "thruplay": 0
+    },
+    {
+      "name": "TOPO | Reel DfSoPr (nov)",
+      "impressions": 109,
+      "reach": 99,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 32
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 55,
-      "male_pct": 45,
+      "female_pct": 57,
+      "male_pct": 43,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
-      "25-34": 31,
-      "35-44": 27,
+      "25-34": 30,
+      "35-44": 26,
       "45-54": 20,
-      "55-64": 12,
-      "65+": 10
+      "55-64": 13,
+      "65+": 11
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 20.62,
+    "balance_brl": 52.8,
     "balance_low": false,
     "account_disabled": false
   },

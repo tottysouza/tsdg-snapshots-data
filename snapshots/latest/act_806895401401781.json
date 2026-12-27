@@ -4,75 +4,75 @@
     "account_name": "Espaçolaser Bragança",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-26T14:40:57.051Z",
+    "generated_at": "2026-12-27T15:04:22.702Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-19",
-      "until": "2026-12-25",
-      "label_pt": "19 dez a 25 dez"
+      "since": "2026-12-20",
+      "until": "2026-12-26",
+      "label_pt": "20 dez a 26 dez"
     },
     "previous": {
-      "since": "2026-12-12",
-      "until": "2026-12-18"
+      "since": "2026-12-13",
+      "until": "2026-12-19"
     }
   },
   "totals": {
     "spend": {
-      "current": 468.7,
-      "previous": 326.03,
-      "delta_pct": 44
+      "current": 503.72,
+      "previous": 345.76,
+      "delta_pct": 46
     },
     "impressions": {
-      "current": 67654,
-      "previous": 30998,
-      "delta_pct": 118
+      "current": 70858,
+      "previous": 36267,
+      "delta_pct": 95
     },
     "reach": {
-      "current": 41238,
-      "previous": 18649,
-      "delta_pct": 121
+      "current": 44678,
+      "previous": 22515,
+      "delta_pct": 98
     },
     "clicks": {
-      "current": 750,
-      "previous": 338,
-      "delta_pct": 122
+      "current": 746,
+      "previous": 413,
+      "delta_pct": 81
     },
     "ctr": {
-      "current": 1.11,
-      "previous": 1.09,
-      "delta_pct": 2
+      "current": 1.05,
+      "previous": 1.14,
+      "delta_pct": -8
     },
     "cpc": {
-      "current": 0.62,
-      "previous": 0.96,
-      "delta_pct": -35
+      "current": 0.68,
+      "previous": 0.84,
+      "delta_pct": -19
     },
     "thruplay": {
-      "current": 3946,
-      "previous": 1479,
-      "delta_pct": 167
+      "current": 4055,
+      "previous": 1869,
+      "delta_pct": 117
     },
     "frequency": {
-      "current": 1.64,
-      "previous": 1.66,
+      "current": 1.59,
+      "previous": 1.61,
       "delta_pct": -1
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 43,
-        "previous": 54,
-        "delta_pct": -20
+        "current": 36,
+        "previous": 57,
+        "delta_pct": -37
       },
       "cost": {
-        "current": 10.9,
-        "previous": 6.04,
-        "delta_pct": 80
+        "current": 13.99,
+        "previous": 6.07,
+        "delta_pct": 130
       },
       "top_creative": {
         "name": "AD01 | Consultor | Copy A emocional | arte oficial",
@@ -98,104 +98,113 @@
   "top_creatives": [
     {
       "name": "Mudamos para te atender",
-      "impressions": 29557,
-      "reach": 17065,
-      "clicks": 390,
+      "impressions": 27321,
+      "reach": 16539,
+      "clicks": 353,
       "messages": 0,
-      "ctr": 1.32,
+      "ctr": 1.29,
       "thruplay": 0
     },
     {
       "name": "2026-12-11_FUNDO_VIDEO_DOR-masc_barba-3-sessoes-gratis",
-      "impressions": 11837,
-      "reach": 8950,
-      "clicks": 112,
-      "messages": 10,
-      "ctr": 0.95,
-      "thruplay": 830
+      "impressions": 12612,
+      "reach": 9601,
+      "clicks": 125,
+      "messages": 5,
+      "ctr": 0.99,
+      "thruplay": 893
     },
     {
       "name": "[NOV] TOPO 3 sessões",
-      "impressions": 8962,
-      "reach": 7120,
-      "clicks": 89,
+      "impressions": 9156,
+      "reach": 7341,
+      "clicks": 82,
       "messages": 0,
-      "ctr": 0.99,
-      "thruplay": 2901
+      "ctr": 0.9,
+      "thruplay": 2903
     },
     {
       "name": "2026-11-18_FUNDO_REELS_OBJECAO-quente_3-sessoes-gratis",
-      "impressions": 6603,
-      "reach": 4639,
-      "clicks": 31,
+      "impressions": 7438,
+      "reach": 5260,
+      "clicks": 34,
       "messages": 6,
-      "ctr": 0.47,
-      "thruplay": 136
+      "ctr": 0.46,
+      "thruplay": 137
     },
     {
       "name": "[NOV] 3 sessões grátis",
-      "impressions": 4323,
-      "reach": 3033,
-      "clicks": 34,
+      "impressions": 4692,
+      "reach": 3247,
+      "clicks": 33,
       "messages": 3,
-      "ctr": 0.79,
-      "thruplay": 79
+      "ctr": 0.7,
+      "thruplay": 86
     },
     {
       "name": "AD01 | Consultor | Copy A emocional | arte oficial",
-      "impressions": 2757,
-      "reach": 1355,
-      "clicks": 48,
+      "impressions": 3026,
+      "reach": 1512,
+      "clicks": 52,
       "messages": 17,
-      "ctr": 1.74,
+      "ctr": 1.72,
       "thruplay": 0
     },
     {
       "name": "AD03 | Esteticista/Biomédica | Copy principal | arte oficial",
-      "impressions": 1837,
-      "reach": 988,
-      "clicks": 28,
+      "impressions": 2367,
+      "reach": 1378,
+      "clicks": 35,
       "messages": 2,
-      "ctr": 1.52,
+      "ctr": 1.48,
       "thruplay": 0
     },
     {
       "name": "AD02 | Consultor | Copy B ganhos | arte oficial",
-      "impressions": 1761,
-      "reach": 940,
-      "clicks": 17,
-      "messages": 5,
-      "ctr": 0.97,
+      "impressions": 1765,
+      "reach": 959,
+      "clicks": 16,
+      "messages": 3,
+      "ctr": 0.91,
       "thruplay": 0
     },
     {
-      "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
-      "impressions": 17,
-      "reach": 15,
-      "clicks": 1,
+      "name": "2026-12-26_MEIO_FEED_AUTOCUIDADO-pele-lisinha_organico-set26",
+      "impressions": 1203,
+      "reach": 1131,
+      "clicks": 7,
       "messages": 0,
-      "ctr": 5.88,
+      "ctr": 0.58,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-26_MEIO_FEED_AUTOCUIDADO-sessao-check_organico-set26",
+      "impressions": 726,
+      "reach": 704,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 0.83,
       "thruplay": 0
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 57,
-      "male_pct": 43,
+      "female_pct": 58,
+      "male_pct": 42,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 3,
       "25-34": 35,
       "35-44": 24,
-      "45-54": 15,
-      "55-64": 12,
+      "45-54": 16,
+      "55-64": 11,
       "65+": 11
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 289.3,
+    "balance_brl": 430.7,
     "balance_low": false,
     "account_disabled": false
   },
