@@ -4,20 +4,20 @@
     "account_name": "BIOMA Brisa",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-27T15:02:35.703Z",
+    "generated_at": "2026-12-28T18:31:00.787Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-20",
-      "until": "2026-12-26",
-      "label_pt": "20 dez a 26 dez"
+      "since": "2026-12-21",
+      "until": "2026-12-27",
+      "label_pt": "21 dez a 27 dez"
     },
     "previous": {
-      "since": "2026-12-13",
-      "until": "2026-12-19"
+      "since": "2026-12-14",
+      "until": "2026-12-20"
     }
   },
   "totals": {

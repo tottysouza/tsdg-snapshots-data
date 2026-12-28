@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "account_id": "act_1761413471046706",
+    "account_name": "BIOMA Uberaba",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-28T18:31:22.957Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-21",
+      "until": "2026-12-27",
+      "label_pt": "21 dez a 27 dez"
+    },
+    "previous": {
+      "since": "2026-12-14",
+      "until": "2026-12-20"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 1030.04,
+      "previous": 941.97,
+      "delta_pct": 9
+    },
+    "impressions": {
+      "current": 81165,
+      "previous": 57254,
+      "delta_pct": 42
+    },
+    "reach": {
+      "current": 47572,
+      "previous": 36357,
+      "delta_pct": 31
+    },
+    "clicks": {
+      "current": 1779,
+      "previous": 1340,
+      "delta_pct": 33
+    },
+    "ctr": {
+      "current": 2.19,
+      "previous": 2.34,
+      "delta_pct": -6
+    },
+    "cpc": {
+      "current": 0.58,
+      "previous": 0.7,
+      "delta_pct": -17
+    },
+    "thruplay": {
+      "current": 6868,
+      "previous": 4971,
+      "delta_pct": 38
+    },
+    "frequency": {
+      "current": 1.71,
+      "previous": 1.57,
+      "delta_pct": 9
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 53,
+        "previous": 44,
+        "delta_pct": 20
+      },
+      "cost": {
+        "current": 19.43,
+        "previous": 21.41,
+        "delta_pct": -9
+      },
+      "top_creative": {
+        "name": "HERA_Rozana",
+        "value": 12
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Reflexo · Reel 03/12",
+      "impressions": 15101,
+      "reach": 10176,
+      "clicks": 194,
+      "messages": 2,
+      "ctr": 1.28,
+      "thruplay": 437
+    },
+    {
+      "name": "Redutor · Vídeo limpo",
+      "impressions": 14515,
+      "reach": 9867,
+      "clicks": 571,
+      "messages": 4,
+      "ctr": 3.93,
+      "thruplay": 617
+    },
+    {
+      "name": "Tem cuidados",
+      "impressions": 12073,
+      "reach": 9688,
+      "clicks": 34,
+      "messages": 0,
+      "ctr": 0.28,
+      "thruplay": 2538
+    },
+    {
+      "name": "Reel-01 · Corte, cor e descoloração · Jess Dez 26",
+      "impressions": 8848,
+      "reach": 6837,
+      "clicks": 449,
+      "messages": 2,
+      "ctr": 5.07,
+      "thruplay": 748
+    },
+    {
+      "name": "Reel-07 · Ritual desintoxicante · Jess Dez 26",
+      "impressions": 6787,
+      "reach": 5095,
+      "clicks": 46,
+      "messages": 0,
+      "ctr": 0.68,
+      "thruplay": 868
+    },
+    {
+      "name": "HERA_Rozana",
+      "impressions": 6013,
+      "reach": 4738,
+      "clicks": 85,
+      "messages": 12,
+      "ctr": 1.41,
+      "thruplay": 525
+    },
+    {
+      "name": "TRANSF_Transf Completa+HERA",
+      "impressions": 4338,
+      "reach": 2417,
+      "clicks": 88,
+      "messages": 9,
+      "ctr": 2.03,
+      "thruplay": 225
+    },
+    {
+      "name": "Alto Ticket · Massagem Terapêutica",
+      "impressions": 3856,
+      "reach": 1721,
+      "clicks": 85,
+      "messages": 6,
+      "ctr": 2.2,
+      "thruplay": 143
+    },
+    {
+      "name": "TRANSF_Color Vegetal",
+      "impressions": 2641,
+      "reach": 1813,
+      "clicks": 55,
+      "messages": 6,
+      "ctr": 2.08,
+      "thruplay": 252
+    },
+    {
+      "name": "Você sabia que em Uberaba",
+      "impressions": 2053,
+      "reach": 1872,
+      "clicks": 59,
+      "messages": 5,
+      "ctr": 2.87,
+      "thruplay": 189
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 87,
+      "male_pct": 13,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 9,
+      "25-34": 28,
+      "35-44": 22,
+      "45-54": 16,
+      "55-64": 13,
+      "65+": 12
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 4.71,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}

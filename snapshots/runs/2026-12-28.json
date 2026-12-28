@@ -1,0 +1,27 @@
+{
+  "started_at": "2026-12-28T18:30:59.907Z",
+  "duration_ms": 155222,
+  "dates": {
+    "today": "2026-12-28",
+    "current": {
+      "since": "2026-12-21",
+      "until": "2026-12-27",
+      "label_pt": "21 dez a 27 dez"
+    },
+    "previous": {
+      "since": "2026-12-14",
+      "until": "2026-12-20"
+    }
+  },
+  "total": 19,
+  "ok": 18,
+  "partial": 0,
+  "failed": 1,
+  "failures": [
+    {
+      "id": "act_919673088419931",
+      "name": "BIOMA Silvio Amaral",
+      "reason": "current: timeout 25s"
+    }
+  ]
+}

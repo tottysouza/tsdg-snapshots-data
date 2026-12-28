@@ -4,20 +4,20 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-27T15:04:41.066Z",
+    "generated_at": "2026-12-28T18:33:35.128Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-20",
-      "until": "2026-12-26",
-      "label_pt": "20 dez a 26 dez"
+      "since": "2026-12-21",
+      "until": "2026-12-27",
+      "label_pt": "21 dez a 27 dez"
     },
     "previous": {
-      "since": "2026-12-13",
-      "until": "2026-12-19"
+      "since": "2026-12-14",
+      "until": "2026-12-20"
     }
   },
   "totals": {
@@ -65,18 +65,18 @@
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 4,
-        "previous": 3,
-        "delta_pct": 33
+        "current": 3,
+        "previous": 4,
+        "delta_pct": -25
       },
       "cost": {
-        "current": 245.09,
-        "previous": 696.01,
-        "delta_pct": -65
+        "current": 326.78,
+        "previous": 522.01,
+        "delta_pct": -37
       },
       "top_creative": {
         "name": "@boticariobaturite",
-        "value": 3
+        "value": 2
       }
     },
     "instagram_visits": {
@@ -137,7 +137,7 @@
       "impressions": 0,
       "reach": 0,
       "clicks": 0,
-      "messages": 3,
+      "messages": 2,
       "ctr": 0,
       "thruplay": 0
     },
