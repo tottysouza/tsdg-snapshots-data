@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "account_id": "act_1365837951918266",
+    "account_name": "MIMO Live Sales",
+    "segment": "TECH",
+    "template": "MIMO",
+    "generated_at": "2026-12-29T16:13:56.348Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-22",
+      "until": "2026-12-28",
+      "label_pt": "22 dez a 28 dez"
+    },
+    "previous": {
+      "since": "2026-12-15",
+      "until": "2026-12-21"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 734.94,
+      "previous": 2333.45,
+      "delta_pct": -69
+    },
+    "impressions": {
+      "current": 72361,
+      "previous": 334147,
+      "delta_pct": -78
+    },
+    "reach": {
+      "current": 39957,
+      "previous": 226009,
+      "delta_pct": -82
+    },
+    "clicks": {
+      "current": 757,
+      "previous": 4065,
+      "delta_pct": -81
+    },
+    "ctr": {
+      "current": 1.05,
+      "previous": 1.22,
+      "delta_pct": -14
+    },
+    "cpc": {
+      "current": 0.97,
+      "previous": 0.57,
+      "delta_pct": 70
+    },
+    "thruplay": {
+      "current": 2179,
+      "previous": 16327,
+      "delta_pct": -87
+    },
+    "frequency": {
+      "current": 1.81,
+      "previous": 1.48,
+      "delta_pct": 22
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 3,
+        "previous": 4,
+        "delta_pct": -25
+      },
+      "cost": {
+        "current": 244.98,
+        "previous": 583.36,
+        "delta_pct": -58
+      },
+      "top_creative": {
+        "name": "@boticariobaturite",
+        "value": 2
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "@boticariobaturite",
+      "impressions": 29878,
+      "reach": 13938,
+      "clicks": 281,
+      "messages": 0,
+      "ctr": 0.94,
+      "thruplay": 831
+    },
+    {
+      "name": "Novo anúncio de Engajamento",
+      "impressions": 24310,
+      "reach": 17131,
+      "clicks": 153,
+      "messages": 0,
+      "ctr": 0.63,
+      "thruplay": 644
+    },
+    {
+      "name": "Novo anúncio boticario_barrinha",
+      "impressions": 18173,
+      "reach": 9161,
+      "clicks": 323,
+      "messages": 0,
+      "ctr": 1.78,
+      "thruplay": 704
+    },
+    {
+      "name": "@boticariobaturite",
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "messages": 2,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "Novo anúncio boticario_navegantes",
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "messages": 1,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 71,
+      "male_pct": 29,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 23,
+      "25-34": 37,
+      "35-44": 22,
+      "45-54": 10,
+      "55-64": 5,
+      "65+": 3
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 0,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "balance_low"
+  ]
+}

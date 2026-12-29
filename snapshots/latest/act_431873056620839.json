@@ -4,60 +4,60 @@
     "account_name": "Espaçolaser Campolim",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-28T18:33:26.145Z",
+    "generated_at": "2026-12-29T16:13:49.280Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-21",
-      "until": "2026-12-27",
-      "label_pt": "21 dez a 27 dez"
+      "since": "2026-12-22",
+      "until": "2026-12-28",
+      "label_pt": "22 dez a 28 dez"
     },
     "previous": {
-      "since": "2026-12-14",
-      "until": "2026-12-20"
+      "since": "2026-12-15",
+      "until": "2026-12-21"
     }
   },
   "totals": {
     "spend": {
-      "current": 353.47,
-      "previous": 551.84,
-      "delta_pct": -36
+      "current": 294.34,
+      "previous": 572.58,
+      "delta_pct": -49
     },
     "impressions": {
-      "current": 58563,
-      "previous": 40814,
-      "delta_pct": 43
+      "current": 59849,
+      "previous": 43662,
+      "delta_pct": 37
     },
     "reach": {
-      "current": 44619,
-      "previous": 28550,
-      "delta_pct": 56
+      "current": 45493,
+      "previous": 30453,
+      "delta_pct": 49
     },
     "clicks": {
-      "current": 1468,
-      "previous": 541,
-      "delta_pct": 171
+      "current": 1576,
+      "previous": 598,
+      "delta_pct": 164
     },
     "ctr": {
-      "current": 2.51,
-      "previous": 1.33,
-      "delta_pct": 89
+      "current": 2.63,
+      "previous": 1.37,
+      "delta_pct": 92
     },
     "cpc": {
-      "current": 0.24,
-      "previous": 1.02,
-      "delta_pct": -76
+      "current": 0.19,
+      "previous": 0.96,
+      "delta_pct": -80
     },
     "thruplay": {
-      "current": 5259,
-      "previous": 2379,
-      "delta_pct": 121
+      "current": 5734,
+      "previous": 2518,
+      "delta_pct": 128
     },
     "frequency": {
-      "current": 1.31,
+      "current": 1.32,
       "previous": 1.43,
       "delta_pct": -8
     }
@@ -65,18 +65,18 @@
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 13,
+        "current": 8,
         "previous": 33,
-        "delta_pct": -61
+        "delta_pct": -76
       },
       "cost": {
-        "current": 27.19,
-        "previous": 16.72,
-        "delta_pct": 63
+        "current": 36.79,
+        "previous": 17.35,
+        "delta_pct": 112
       },
       "top_creative": {
         "name": "Resgate",
-        "value": 7
+        "value": 4
       }
     },
     "instagram_visits": {
@@ -98,113 +98,113 @@
   "top_creatives": [
     {
       "name": "A sua pele merece",
-      "impressions": 24215,
-      "reach": 18488,
-      "clicks": 1330,
+      "impressions": 26810,
+      "reach": 20107,
+      "clicks": 1458,
       "messages": 0,
-      "ctr": 5.49,
-      "thruplay": 1214
+      "ctr": 5.44,
+      "thruplay": 1339
     },
     {
       "name": "De perto",
-      "impressions": 22581,
-      "reach": 18704,
-      "clicks": 66,
+      "impressions": 25192,
+      "reach": 20154,
+      "clicks": 69,
       "messages": 0,
-      "ctr": 0.29,
-      "thruplay": 3853
+      "ctr": 0.27,
+      "thruplay": 4266
     },
     {
       "name": "Resgate",
-      "impressions": 6351,
-      "reach": 5159,
-      "clicks": 37,
-      "messages": 7,
-      "ctr": 0.58,
-      "thruplay": 97
+      "impressions": 3812,
+      "reach": 3252,
+      "clicks": 23,
+      "messages": 4,
+      "ctr": 0.6,
+      "thruplay": 52
     },
     {
       "name": "Resgate — Cópia FEM",
-      "impressions": 3127,
-      "reach": 2638,
-      "clicks": 17,
-      "messages": 4,
-      "ctr": 0.54,
-      "thruplay": 62
+      "impressions": 2710,
+      "reach": 2342,
+      "clicks": 16,
+      "messages": 3,
+      "ctr": 0.59,
+      "thruplay": 55
     },
     {
       "name": "2026-12-09_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
-      "impressions": 1628,
-      "reach": 1048,
-      "clicks": 13,
-      "messages": 2,
-      "ctr": 0.8,
-      "thruplay": 0
-    },
-    {
-      "name": "2026-12-09_FUNDO_STORIES_INSTITUCIONAL-quente_dezembro",
-      "impressions": 196,
-      "reach": 142,
-      "clicks": 0,
-      "messages": 0,
-      "ctr": 0,
+      "impressions": 1059,
+      "reach": 738,
+      "clicks": 9,
+      "messages": 1,
+      "ctr": 0.85,
       "thruplay": 0
     },
     {
       "name": "2026-12-09_FUNDO_REELS_PACOTE-quente_atendimento-personalizado",
-      "impressions": 161,
-      "reach": 146,
+      "impressions": 73,
+      "reach": 65,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
-      "thruplay": 14
-    },
-    {
-      "name": "2026-12-04_FUNDO_REELS_BASTIDOR-quente_atendimento-personalizado",
-      "impressions": 80,
-      "reach": 71,
-      "clicks": 2,
-      "messages": 0,
-      "ctr": 2.5,
-      "thruplay": 1
+      "thruplay": 7
     },
     {
       "name": "2026-12-04_TOPO_REELS_AUTORIDADE-frio_universidade-laser",
-      "impressions": 55,
-      "reach": 54,
+      "impressions": 54,
+      "reach": 52,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
-      "thruplay": 13
+      "thruplay": 12
+    },
+    {
+      "name": "2026-12-04_FUNDO_REELS_BASTIDOR-quente_atendimento-personalizado",
+      "impressions": 49,
+      "reach": 45,
+      "clicks": 1,
+      "messages": 0,
+      "ctr": 2.04,
+      "thruplay": 0
     },
     {
       "name": "2026-12-04_FUNDO_REELS_OFERTA-quente_3-sessoes-reset",
-      "impressions": 48,
-      "reach": 42,
+      "impressions": 36,
+      "reach": 31,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
-      "thruplay": 2
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-04_TOPO_REELS_OBJECAO-frio_faq-especialista",
+      "impressions": 29,
+      "reach": 28,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 3
     }
   ],
   "demographics": {
     "gender": {
-      "female_pct": 49,
-      "male_pct": 51,
+      "female_pct": 47,
+      "male_pct": 53,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
-      "25-34": 27,
-      "35-44": 24,
+      "25-34": 25,
+      "35-44": 23,
       "45-54": 21,
-      "55-64": 16,
-      "65+": 12
+      "55-64": 17,
+      "65+": 13
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 13.86,
+    "balance_brl": 7.74,
     "balance_low": false,
     "account_disabled": false
   },

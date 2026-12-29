@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_848058778028078",
+    "account_name": "BIOMA Casa Fio",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-29T16:12:11.311Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-22",
+      "until": "2026-12-28",
+      "label_pt": "22 dez a 28 dez"
+    },
+    "previous": {
+      "since": "2026-12-15",
+      "until": "2026-12-21"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 346.12,
+      "previous": 343.77,
+      "delta_pct": 1
+    },
+    "impressions": {
+      "current": 33661,
+      "previous": 28758,
+      "delta_pct": 17
+    },
+    "reach": {
+      "current": 26348,
+      "previous": 21493,
+      "delta_pct": 23
+    },
+    "clicks": {
+      "current": 668,
+      "previous": 659,
+      "delta_pct": 1
+    },
+    "ctr": {
+      "current": 1.98,
+      "previous": 2.29,
+      "delta_pct": -14
+    },
+    "cpc": {
+      "current": 0.52,
+      "previous": 0.52,
+      "delta_pct": 0
+    },
+    "thruplay": {
+      "current": 5194,
+      "previous": 4040,
+      "delta_pct": 29
+    },
+    "frequency": {
+      "current": 1.28,
+      "previous": 1.34,
+      "delta_pct": -4
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 32,
+        "previous": 30,
+        "delta_pct": 7
+      },
+      "cost": {
+        "current": 10.82,
+        "previous": 11.46,
+        "delta_pct": -6
+      },
+      "top_creative": {
+        "name": "Terra fértil — Cópia",
+        "value": 20
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
+      "impressions": 20409,
+      "reach": 17408,
+      "clicks": 152,
+      "messages": 0,
+      "ctr": 0.74,
+      "thruplay": 3919
+    },
+    {
+      "name": "Terra fértil — Cópia",
+      "impressions": 5607,
+      "reach": 3842,
+      "clicks": 183,
+      "messages": 20,
+      "ctr": 3.26,
+      "thruplay": 403
+    },
+    {
+      "name": "Se você mora em Salvador",
+      "impressions": 4595,
+      "reach": 3978,
+      "clicks": 267,
+      "messages": 0,
+      "ctr": 5.81,
+      "thruplay": 821
+    },
+    {
+      "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
+      "impressions": 730,
+      "reach": 504,
+      "clicks": 20,
+      "messages": 3,
+      "ctr": 2.74,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-28_FUNDO_REELS_DIAGNOSTICO-morno_queremos-ouvir-voce (sub. green-friday-tempinho) 01/12",
+      "impressions": 683,
+      "reach": 471,
+      "clicks": 23,
+      "messages": 5,
+      "ctr": 3.37,
+      "thruplay": 44
+    },
+    {
+      "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
+      "impressions": 615,
+      "reach": 422,
+      "clicks": 7,
+      "messages": 3,
+      "ctr": 1.14,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | TOPO C · Uma pausa no Itaigara",
+      "impressions": 330,
+      "reach": 220,
+      "clicks": 6,
+      "messages": 1,
+      "ctr": 1.82,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
+      "impressions": 307,
+      "reach": 180,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 1.3,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-09_FUNDO_CARROSSEL_OFERTA-morno_comunidade-scalp-330",
+      "impressions": 134,
+      "reach": 45,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | ESCOVA & MAKE · Pronta para as festas",
+      "impressions": 124,
+      "reach": 91,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 97,
+      "male_pct": 3,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 12,
+      "35-44": 20,
+      "45-54": 24,
+      "55-64": 25,
+      "65+": 19
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 600.61,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

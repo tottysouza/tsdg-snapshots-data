@@ -4,79 +4,79 @@
     "account_name": "BIOMA Sense",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-28T18:31:23.344Z",
+    "generated_at": "2026-12-29T16:12:20.628Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-21",
-      "until": "2026-12-27",
-      "label_pt": "21 dez a 27 dez"
+      "since": "2026-12-22",
+      "until": "2026-12-28",
+      "label_pt": "22 dez a 28 dez"
     },
     "previous": {
-      "since": "2026-12-14",
-      "until": "2026-12-20"
+      "since": "2026-12-15",
+      "until": "2026-12-21"
     }
   },
   "totals": {
     "spend": {
-      "current": 207.41,
-      "previous": 190.21,
-      "delta_pct": 9
+      "current": 208.57,
+      "previous": 190.38,
+      "delta_pct": 10
     },
     "impressions": {
-      "current": 8172,
-      "previous": 6158,
-      "delta_pct": 33
+      "current": 8417,
+      "previous": 6199,
+      "delta_pct": 36
     },
     "reach": {
-      "current": 5305,
-      "previous": 4053,
-      "delta_pct": 31
+      "current": 5494,
+      "previous": 3994,
+      "delta_pct": 38
     },
     "clicks": {
-      "current": 265,
-      "previous": 184,
-      "delta_pct": 44
+      "current": 273,
+      "previous": 183,
+      "delta_pct": 49
     },
     "ctr": {
       "current": 3.24,
-      "previous": 2.99,
-      "delta_pct": 8
+      "previous": 2.95,
+      "delta_pct": 10
     },
     "cpc": {
-      "current": 0.78,
-      "previous": 1.03,
-      "delta_pct": -24
+      "current": 0.76,
+      "previous": 1.04,
+      "delta_pct": -27
     },
     "thruplay": {
-      "current": 598,
-      "previous": 451,
-      "delta_pct": 33
+      "current": 613,
+      "previous": 476,
+      "delta_pct": 29
     },
     "frequency": {
-      "current": 1.54,
-      "previous": 1.52,
-      "delta_pct": 1
+      "current": 1.53,
+      "previous": 1.55,
+      "delta_pct": -1
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 19,
+        "current": 21,
         "previous": 14,
-        "delta_pct": 36
+        "delta_pct": 50
       },
       "cost": {
-        "current": 10.92,
-        "previous": 13.59,
-        "delta_pct": -20
+        "current": 9.93,
+        "previous": 13.6,
+        "delta_pct": -27
       },
       "top_creative": {
         "name": "Tem lugares",
-        "value": 19
+        "value": 21
       }
     },
     "instagram_visits": {
@@ -98,35 +98,35 @@
   "top_creatives": [
     {
       "name": "Tem lugares",
-      "impressions": 4105,
-      "reach": 2108,
-      "clicks": 116,
-      "messages": 19,
-      "ctr": 2.83,
-      "thruplay": 302
+      "impressions": 4166,
+      "reach": 2116,
+      "clicks": 120,
+      "messages": 21,
+      "ctr": 2.88,
+      "thruplay": 319
     },
     {
       "name": "Tem lugares",
-      "impressions": 3663,
-      "reach": 3150,
-      "clicks": 140,
+      "impressions": 3881,
+      "reach": 3362,
+      "clicks": 147,
       "messages": 0,
-      "ctr": 3.82,
-      "thruplay": 278
+      "ctr": 3.79,
+      "thruplay": 277
     },
     {
       "name": "Valorizar a Beleza",
-      "impressions": 398,
-      "reach": 154,
-      "clicks": 9,
+      "impressions": 366,
+      "reach": 147,
+      "clicks": 6,
       "messages": 0,
-      "ctr": 2.26,
-      "thruplay": 18
+      "ctr": 1.64,
+      "thruplay": 17
     },
     {
       "name": "Valorizar a beleza",
-      "impressions": 6,
-      "reach": 6,
+      "impressions": 4,
+      "reach": 4,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -143,19 +143,18 @@
       "18-24": 0,
       "25-34": 24,
       "35-44": 29,
-      "45-54": 25,
+      "45-54": 26,
       "55-64": 15,
       "65+": 7
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 67.22,
+    "balance_brl": 97.35,
     "balance_low": false,
     "account_disabled": false
   },
   "auto_flags": [
-    "creative_concentration_over_80",
-    "balance_low"
+    "creative_concentration_over_80"
   ]
 }

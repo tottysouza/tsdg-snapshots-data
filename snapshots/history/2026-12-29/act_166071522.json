@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_166071522",
+    "account_name": "BIOMA Valéria Alleoni",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-29T16:13:27.148Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-22",
+      "until": "2026-12-28",
+      "label_pt": "22 dez a 28 dez"
+    },
+    "previous": {
+      "since": "2026-12-15",
+      "until": "2026-12-21"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 682.23,
+      "previous": 657.12,
+      "delta_pct": 4
+    },
+    "impressions": {
+      "current": 58650,
+      "previous": 43662,
+      "delta_pct": 34
+    },
+    "reach": {
+      "current": 29930,
+      "previous": 22268,
+      "delta_pct": 34
+    },
+    "clicks": {
+      "current": 1523,
+      "previous": 1172,
+      "delta_pct": 30
+    },
+    "ctr": {
+      "current": 2.6,
+      "previous": 2.68,
+      "delta_pct": -3
+    },
+    "cpc": {
+      "current": 0.45,
+      "previous": 0.56,
+      "delta_pct": -20
+    },
+    "thruplay": {
+      "current": 2408,
+      "previous": 1686,
+      "delta_pct": 43
+    },
+    "frequency": {
+      "current": 1.96,
+      "previous": 1.96,
+      "delta_pct": 0
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 63,
+        "previous": 50,
+        "delta_pct": 26
+      },
+      "cost": {
+        "current": 10.83,
+        "previous": 13.14,
+        "delta_pct": -18
+      },
+      "top_creative": {
+        "name": "2026-12-22_F_CAR_OFERTA_PenteadosMakesFestas-2012",
+        "value": 20
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-03_M_CAR_OFERTA_CampanhasDezembro",
+      "impressions": 15529,
+      "reach": 10250,
+      "clicks": 287,
+      "messages": 0,
+      "ctr": 1.85,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-22_F_CAR_OFERTA_PenteadosMakesFestas-2012",
+      "impressions": 8046,
+      "reach": 4843,
+      "clicks": 220,
+      "messages": 20,
+      "ctr": 2.73,
+      "thruplay": 29
+    },
+    {
+      "name": "Ontem",
+      "impressions": 7694,
+      "reach": 6457,
+      "clicks": 200,
+      "messages": 0,
+      "ctr": 2.6,
+      "thruplay": 1009
+    },
+    {
+      "name": "O Meu Corte Saudável",
+      "impressions": 6278,
+      "reach": 3285,
+      "clicks": 229,
+      "messages": 6,
+      "ctr": 3.65,
+      "thruplay": 479
+    },
+    {
+      "name": "2026-11-12_F_REEL_BASTIDOR-quente_NossaVibe",
+      "impressions": 3324,
+      "reach": 1650,
+      "clicks": 91,
+      "messages": 7,
+      "ctr": 2.74,
+      "thruplay": 240
+    },
+    {
+      "name": "2026-12-09_F_IMG_OFERTA_AgendaDezembro",
+      "impressions": 3288,
+      "reach": 1404,
+      "clicks": 72,
+      "messages": 5,
+      "ctr": 2.19,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-12-22_F_POST_OFERTA_AvaliacaoAlinhamento-1612",
+      "impressions": 2469,
+      "reach": 1078,
+      "clicks": 50,
+      "messages": 3,
+      "ctr": 2.03,
+      "thruplay": 0
+    },
+    {
+      "name": "Quase 50 anos",
+      "impressions": 2381,
+      "reach": 2185,
+      "clicks": 83,
+      "messages": 0,
+      "ctr": 3.49,
+      "thruplay": 417
+    },
+    {
+      "name": "2026-12-05_FUNDO_CAR_OBJECAO-morno_festas-avaliacao (sub. CurtoAvermelhado) 08/12",
+      "impressions": 1687,
+      "reach": 1063,
+      "clicks": 48,
+      "messages": 3,
+      "ctr": 2.85,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-26_F_CAR_TRANSFORMACAO_ReflexoArgilaLoiroMel",
+      "impressions": 1484,
+      "reach": 1129,
+      "clicks": 52,
+      "messages": 9,
+      "ctr": 3.5,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 80,
+      "male_pct": 20,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 10,
+      "35-44": 12,
+      "45-54": 19,
+      "55-64": 27,
+      "65+": 31
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 2520.71,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}
