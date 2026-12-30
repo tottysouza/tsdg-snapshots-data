@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "account_id": "act_744052467983233",
+    "account_name": "BIOMA Sense",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-30T15:49:07.764Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-23",
+      "until": "2026-12-29",
+      "label_pt": "23 dez a 29 dez"
+    },
+    "previous": {
+      "since": "2026-12-16",
+      "until": "2026-12-22"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 208.67,
+      "previous": 203.81,
+      "delta_pct": 2
+    },
+    "impressions": {
+      "current": 8757,
+      "previous": 6965,
+      "delta_pct": 26
+    },
+    "reach": {
+      "current": 5657,
+      "previous": 4453,
+      "delta_pct": 27
+    },
+    "clicks": {
+      "current": 290,
+      "previous": 203,
+      "delta_pct": 43
+    },
+    "ctr": {
+      "current": 3.31,
+      "previous": 2.91,
+      "delta_pct": 14
+    },
+    "cpc": {
+      "current": 0.72,
+      "previous": 1,
+      "delta_pct": -28
+    },
+    "thruplay": {
+      "current": 634,
+      "previous": 538,
+      "delta_pct": 18
+    },
+    "frequency": {
+      "current": 1.55,
+      "previous": 1.56,
+      "delta_pct": -1
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 20,
+        "previous": 15,
+        "delta_pct": 33
+      },
+      "cost": {
+        "current": 10.43,
+        "previous": 13.59,
+        "delta_pct": -23
+      },
+      "top_creative": {
+        "name": "Tem lugares",
+        "value": 19
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Tem lugares",
+      "impressions": 4345,
+      "reach": 2210,
+      "clicks": 128,
+      "messages": 19,
+      "ctr": 2.95,
+      "thruplay": 333
+    },
+    {
+      "name": "Tem lugares",
+      "impressions": 4045,
+      "reach": 3476,
+      "clicks": 157,
+      "messages": 1,
+      "ctr": 3.88,
+      "thruplay": 285
+    },
+    {
+      "name": "Valorizar a Beleza",
+      "impressions": 361,
+      "reach": 144,
+      "clicks": 5,
+      "messages": 0,
+      "ctr": 1.39,
+      "thruplay": 16
+    },
+    {
+      "name": "Valorizar a beleza",
+      "impressions": 6,
+      "reach": 5,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 96,
+      "male_pct": 4,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 24,
+      "35-44": 30,
+      "45-54": 25,
+      "55-64": 15,
+      "65+": 6
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 24.24,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "creative_concentration_over_80",
+    "balance_low"
+  ]
+}

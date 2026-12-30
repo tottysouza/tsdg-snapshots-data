@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "account_id": "act_848058778028078",
+    "account_name": "BIOMA Casa Fio",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2026-12-30T15:48:57.004Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-23",
+      "until": "2026-12-29",
+      "label_pt": "23 dez a 29 dez"
+    },
+    "previous": {
+      "since": "2026-12-16",
+      "until": "2026-12-22"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 336.86,
+      "previous": 342.23,
+      "delta_pct": -2
+    },
+    "impressions": {
+      "current": 34544,
+      "previous": 29129,
+      "delta_pct": 19
+    },
+    "reach": {
+      "current": 27371,
+      "previous": 21638,
+      "delta_pct": 26
+    },
+    "clicks": {
+      "current": 676,
+      "previous": 664,
+      "delta_pct": 2
+    },
+    "ctr": {
+      "current": 1.96,
+      "previous": 2.28,
+      "delta_pct": -14
+    },
+    "cpc": {
+      "current": 0.5,
+      "previous": 0.52,
+      "delta_pct": -4
+    },
+    "thruplay": {
+      "current": 5342,
+      "previous": 4153,
+      "delta_pct": 29
+    },
+    "frequency": {
+      "current": 1.26,
+      "previous": 1.35,
+      "delta_pct": -7
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 35,
+        "previous": 30,
+        "delta_pct": 17
+      },
+      "cost": {
+        "current": 9.62,
+        "previous": 11.41,
+        "delta_pct": -16
+      },
+      "top_creative": {
+        "name": "Terra fértil — Cópia",
+        "value": 23
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
+      "impressions": 21363,
+      "reach": 18819,
+      "clicks": 155,
+      "messages": 0,
+      "ctr": 0.73,
+      "thruplay": 4076
+    },
+    {
+      "name": "Terra fértil — Cópia",
+      "impressions": 5876,
+      "reach": 3900,
+      "clicks": 205,
+      "messages": 23,
+      "ctr": 3.49,
+      "thruplay": 433
+    },
+    {
+      "name": "Se você mora em Salvador",
+      "impressions": 4554,
+      "reach": 3936,
+      "clicks": 256,
+      "messages": 0,
+      "ctr": 5.62,
+      "thruplay": 796
+    },
+    {
+      "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
+      "impressions": 810,
+      "reach": 542,
+      "clicks": 23,
+      "messages": 4,
+      "ctr": 2.84,
+      "thruplay": 0
+    },
+    {
+      "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
+      "impressions": 577,
+      "reach": 391,
+      "clicks": 8,
+      "messages": 3,
+      "ctr": 1.39,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-28_FUNDO_REELS_DIAGNOSTICO-morno_queremos-ouvir-voce (sub. green-friday-tempinho) 01/12",
+      "impressions": 439,
+      "reach": 321,
+      "clicks": 15,
+      "messages": 4,
+      "ctr": 3.42,
+      "thruplay": 32
+    },
+    {
+      "name": "MP | TOPO C · Uma pausa no Itaigara",
+      "impressions": 277,
+      "reach": 190,
+      "clicks": 4,
+      "messages": 1,
+      "ctr": 1.44,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
+      "impressions": 238,
+      "reach": 146,
+      "clicks": 4,
+      "messages": 0,
+      "ctr": 1.68,
+      "thruplay": 0
+    },
+    {
+      "name": "2026-11-09_FUNDO_CARROSSEL_OFERTA-morno_comunidade-scalp-330",
+      "impressions": 142,
+      "reach": 49,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "Experiencias BIOMA",
+      "impressions": 125,
+      "reach": 122,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 4.8,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 98,
+      "male_pct": 2,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 12,
+      "35-44": 19,
+      "45-54": 24,
+      "55-64": 25,
+      "65+": 19
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 638.38,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": []
+}

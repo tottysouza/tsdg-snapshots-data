@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Caçapava",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2026-12-29T16:13:48.327Z",
+    "generated_at": "2026-12-30T15:50:30.251Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-22",
-      "until": "2026-12-28",
-      "label_pt": "22 dez a 28 dez"
+      "since": "2026-12-23",
+      "until": "2026-12-29",
+      "label_pt": "23 dez a 29 dez"
     },
     "previous": {
-      "since": "2026-12-15",
-      "until": "2026-12-21"
+      "since": "2026-12-16",
+      "until": "2026-12-22"
     }
   },
   "totals": {
     "spend": {
-      "current": 427.34,
-      "previous": 322.5,
-      "delta_pct": 33
+      "current": 371.84,
+      "previous": 309.36,
+      "delta_pct": 20
     },
     "impressions": {
-      "current": 45616,
-      "previous": 17085,
-      "delta_pct": 167
+      "current": 42279,
+      "previous": 14993,
+      "delta_pct": 182
     },
     "reach": {
-      "current": 28180,
-      "previous": 10477,
-      "delta_pct": 169
+      "current": 27043,
+      "previous": 9544,
+      "delta_pct": 183
     },
     "clicks": {
-      "current": 448,
-      "previous": 107,
-      "delta_pct": 319
+      "current": 436,
+      "previous": 85,
+      "delta_pct": 413
     },
     "ctr": {
-      "current": 0.98,
-      "previous": 0.63,
-      "delta_pct": 56
+      "current": 1.03,
+      "previous": 0.57,
+      "delta_pct": 81
     },
     "cpc": {
-      "current": 0.95,
-      "previous": 3.01,
-      "delta_pct": -68
+      "current": 0.85,
+      "previous": 3.64,
+      "delta_pct": -77
     },
     "thruplay": {
-      "current": 2555,
-      "previous": 417,
-      "delta_pct": 513
+      "current": 2472,
+      "previous": 408,
+      "delta_pct": 506
     },
     "frequency": {
-      "current": 1.62,
-      "previous": 1.63,
+      "current": 1.56,
+      "previous": 1.57,
       "delta_pct": -1
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 14,
-        "previous": 10,
-        "delta_pct": 40
+        "current": 12,
+        "previous": 9,
+        "delta_pct": 33
       },
       "cost": {
-        "current": 30.52,
-        "previous": 32.25,
-        "delta_pct": -5
+        "current": 30.99,
+        "previous": 34.37,
+        "delta_pct": -10
       },
       "top_creative": {
         "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-        "value": 12
+        "value": 10
       }
     },
     "instagram_visits": {
@@ -97,15 +97,6 @@
   },
   "top_creatives": [
     {
-      "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-      "impressions": 12871,
-      "reach": 8464,
-      "clicks": 63,
-      "messages": 12,
-      "ctr": 0.49,
-      "thruplay": 347
-    },
-    {
       "name": "Liberdade nas axilas?",
       "impressions": 10518,
       "reach": 6900,
@@ -113,6 +104,15 @@
       "messages": 0,
       "ctr": 1.02,
       "thruplay": 0
+    },
+    {
+      "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
+      "impressions": 10237,
+      "reach": 7216,
+      "clicks": 51,
+      "messages": 10,
+      "ctr": 0.5,
+      "thruplay": 273
     },
     {
       "name": "Chega de tabu",
@@ -134,12 +134,12 @@
     },
     {
       "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
-      "impressions": 3594,
-      "reach": 2765,
+      "impressions": 3063,
+      "reach": 2447,
       "clicks": 10,
       "messages": 0,
-      "ctr": 0.28,
-      "thruplay": 64
+      "ctr": 0.33,
+      "thruplay": 59
     },
     {
       "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
@@ -152,12 +152,12 @@
     },
     {
       "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
-      "impressions": 1016,
-      "reach": 762,
+      "impressions": 844,
+      "reach": 675,
       "clicks": 8,
       "messages": 2,
-      "ctr": 0.79,
-      "thruplay": 20
+      "ctr": 0.95,
+      "thruplay": 16
     },
     {
       "name": "Depilar a região íntima",
@@ -189,17 +189,17 @@
   ],
   "demographics": {
     "gender": {
-      "female_pct": 59,
-      "male_pct": 41,
+      "female_pct": 58,
+      "male_pct": 42,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
       "25-34": 29,
-      "35-44": 25,
+      "35-44": 24,
       "45-54": 19,
-      "55-64": 14,
-      "65+": 12
+      "55-64": 15,
+      "65+": 13
     }
   },
   "campaigns_active": [],
