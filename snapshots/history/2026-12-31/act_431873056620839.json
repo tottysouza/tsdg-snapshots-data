@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "account_id": "act_431873056620839",
+    "account_name": "Espaçolaser Campolim",
+    "segment": "LASER",
+    "template": "LASER",
+    "generated_at": "2026-12-31T15:59:05.222Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-24",
+      "until": "2026-12-30",
+      "label_pt": "24 dez a 30 dez"
+    },
+    "previous": {
+      "since": "2026-12-17",
+      "until": "2026-12-23"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 206.03,
+      "previous": 572.4,
+      "delta_pct": -64
+    },
+    "impressions": {
+      "current": 58984,
+      "previous": 51179,
+      "delta_pct": 15
+    },
+    "reach": {
+      "current": 43213,
+      "previous": 37232,
+      "delta_pct": 16
+    },
+    "clicks": {
+      "current": 1781,
+      "previous": 806,
+      "delta_pct": 121
+    },
+    "ctr": {
+      "current": 3.02,
+      "previous": 1.57,
+      "delta_pct": 92
+    },
+    "cpc": {
+      "current": 0.12,
+      "previous": 0.71,
+      "delta_pct": -83
+    },
+    "thruplay": {
+      "current": 6397,
+      "previous": 2977,
+      "delta_pct": 115
+    },
+    "frequency": {
+      "current": 1.36,
+      "previous": 1.37,
+      "delta_pct": -1
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 0,
+        "previous": 30,
+        "delta_pct": -100
+      },
+      "cost": {
+        "current": null,
+        "previous": 19.08,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "A sua pele merece",
+        "value": 0
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "A sua pele merece",
+      "impressions": 29797,
+      "reach": 22240,
+      "clicks": 1689,
+      "messages": 0,
+      "ctr": 5.67,
+      "thruplay": 1528
+    },
+    {
+      "name": "De perto",
+      "impressions": 29124,
+      "reach": 23160,
+      "clicks": 92,
+      "messages": 0,
+      "ctr": 0.32,
+      "thruplay": 4860
+    },
+    {
+      "name": "2026-12-04_TOPO_REELS_AUTORIDADE-frio_universidade-laser",
+      "impressions": 44,
+      "reach": 40,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 5
+    },
+    {
+      "name": "2026-12-04_TOPO_REELS_OBJECAO-frio_faq-especialista",
+      "impressions": 18,
+      "reach": 17,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 4
+    },
+    {
+      "name": "2026-12-16_MEIO_POST_BASTIDOR-morno_presente-para-a-vida (sub. liberdade-de-vestir)",
+      "impressions": 1,
+      "reach": 1,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    },
+    {
+      "name": "Resgate",
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 45,
+      "male_pct": 55,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 21,
+      "35-44": 22,
+      "45-54": 23,
+      "55-64": 19,
+      "65+": 15
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 7.69,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "zero_conversations_current",
+    "balance_low"
+  ]
+}

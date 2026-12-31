@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "account_id": "act_1365837951918266",
+    "account_name": "MIMO Live Sales",
+    "segment": "TECH",
+    "template": "MIMO",
+    "generated_at": "2026-12-31T15:59:13.081Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-24",
+      "until": "2026-12-30",
+      "label_pt": "24 dez a 30 dez"
+    },
+    "previous": {
+      "since": "2026-12-17",
+      "until": "2026-12-23"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 479.29,
+      "previous": 2820.28,
+      "delta_pct": -83
+    },
+    "impressions": {
+      "current": 66009,
+      "previous": 357940,
+      "delta_pct": -82
+    },
+    "reach": {
+      "current": 44991,
+      "previous": 219724,
+      "delta_pct": -80
+    },
+    "clicks": {
+      "current": 562,
+      "previous": 4348,
+      "delta_pct": -87
+    },
+    "ctr": {
+      "current": 0.85,
+      "previous": 1.21,
+      "delta_pct": -30
+    },
+    "cpc": {
+      "current": 0.85,
+      "previous": 0.65,
+      "delta_pct": 31
+    },
+    "thruplay": {
+      "current": 1904,
+      "previous": 15762,
+      "delta_pct": -88
+    },
+    "frequency": {
+      "current": 1.47,
+      "previous": 1.63,
+      "delta_pct": -10
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 1,
+        "previous": 5,
+        "delta_pct": -80
+      },
+      "cost": {
+        "current": 479.29,
+        "previous": 564.06,
+        "delta_pct": -15
+      },
+      "top_creative": {
+        "name": "@boticariobaturite",
+        "value": 1
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Novo anúncio São Joaquim da Barra",
+      "impressions": 33812,
+      "reach": 24940,
+      "clicks": 367,
+      "messages": 0,
+      "ctr": 1.09,
+      "thruplay": 978
+    },
+    {
+      "name": "Novo anúncio de Engajamento",
+      "impressions": 32197,
+      "reach": 20999,
+      "clicks": 195,
+      "messages": 0,
+      "ctr": 0.61,
+      "thruplay": 926
+    },
+    {
+      "name": "@boticariobaturite",
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "messages": 1,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 75,
+      "male_pct": 25,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 22,
+      "25-34": 37,
+      "35-44": 21,
+      "45-54": 11,
+      "55-64": 6,
+      "65+": 4
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 476.87,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "creative_concentration_over_80"
+  ]
+}

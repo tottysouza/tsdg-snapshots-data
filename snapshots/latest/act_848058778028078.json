@@ -4,79 +4,79 @@
     "account_name": "BIOMA Casa Fio",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-30T15:48:57.004Z",
+    "generated_at": "2026-12-31T15:57:32.917Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-23",
-      "until": "2026-12-29",
-      "label_pt": "23 dez a 29 dez"
+      "since": "2026-12-24",
+      "until": "2026-12-30",
+      "label_pt": "24 dez a 30 dez"
     },
     "previous": {
-      "since": "2026-12-16",
-      "until": "2026-12-22"
+      "since": "2026-12-17",
+      "until": "2026-12-23"
     }
   },
   "totals": {
     "spend": {
-      "current": 336.86,
-      "previous": 342.23,
-      "delta_pct": -2
+      "current": 327.15,
+      "previous": 339.96,
+      "delta_pct": -4
     },
     "impressions": {
-      "current": 34544,
-      "previous": 29129,
-      "delta_pct": 19
+      "current": 35215,
+      "previous": 29877,
+      "delta_pct": 18
     },
     "reach": {
-      "current": 27371,
-      "previous": 21638,
-      "delta_pct": 26
+      "current": 27733,
+      "previous": 22955,
+      "delta_pct": 21
     },
     "clicks": {
-      "current": 676,
-      "previous": 664,
+      "current": 692,
+      "previous": 678,
       "delta_pct": 2
     },
     "ctr": {
-      "current": 1.96,
-      "previous": 2.28,
-      "delta_pct": -14
+      "current": 1.97,
+      "previous": 2.27,
+      "delta_pct": -13
     },
     "cpc": {
-      "current": 0.5,
-      "previous": 0.52,
-      "delta_pct": -4
+      "current": 0.47,
+      "previous": 0.5,
+      "delta_pct": -6
     },
     "thruplay": {
-      "current": 5342,
-      "previous": 4153,
-      "delta_pct": 29
+      "current": 5500,
+      "previous": 4303,
+      "delta_pct": 28
     },
     "frequency": {
-      "current": 1.26,
-      "previous": 1.35,
-      "delta_pct": -7
+      "current": 1.27,
+      "previous": 1.3,
+      "delta_pct": -2
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 35,
-        "previous": 30,
-        "delta_pct": 17
+        "current": 30,
+        "previous": 33,
+        "delta_pct": -9
       },
       "cost": {
-        "current": 9.62,
-        "previous": 11.41,
-        "delta_pct": -16
+        "current": 10.9,
+        "previous": 10.3,
+        "delta_pct": 6
       },
       "top_creative": {
         "name": "Terra fértil — Cópia",
-        "value": 23
+        "value": 21
       }
     },
     "instagram_visits": {
@@ -98,92 +98,92 @@
   "top_creatives": [
     {
       "name": "2026-12-01_TOPO_REELS_AUTORIDADE-frio_biosseguranca-manicure (sub. Como está a saúde do seu cabelo) 08/12",
-      "impressions": 21363,
-      "reach": 18819,
-      "clicks": 155,
+      "impressions": 21659,
+      "reach": 19128,
+      "clicks": 164,
       "messages": 0,
-      "ctr": 0.73,
-      "thruplay": 4076
+      "ctr": 0.76,
+      "thruplay": 4178
     },
     {
       "name": "Terra fértil — Cópia",
-      "impressions": 5876,
-      "reach": 3900,
-      "clicks": 205,
-      "messages": 23,
-      "ctr": 3.49,
-      "thruplay": 433
+      "impressions": 6131,
+      "reach": 4082,
+      "clicks": 199,
+      "messages": 21,
+      "ctr": 3.25,
+      "thruplay": 435
     },
     {
       "name": "Se você mora em Salvador",
-      "impressions": 4554,
-      "reach": 3936,
-      "clicks": 256,
+      "impressions": 4974,
+      "reach": 4167,
+      "clicks": 278,
       "messages": 0,
-      "ctr": 5.62,
-      "thruplay": 796
+      "ctr": 5.59,
+      "thruplay": 860
     },
     {
       "name": "2026-12-14_FUNDO_CARROSSEL_AUTORIDADE-morno_avaliacao-tricoscopio (sub. Pacote Escova) 15/12",
-      "impressions": 810,
-      "reach": 542,
+      "impressions": 788,
+      "reach": 538,
       "clicks": 23,
       "messages": 4,
-      "ctr": 2.84,
+      "ctr": 2.92,
       "thruplay": 0
     },
     {
       "name": "MP | TOPO B · Raiz oleosa no fim do dia?",
-      "impressions": 577,
-      "reach": 391,
-      "clicks": 8,
-      "messages": 3,
-      "ctr": 1.39,
+      "impressions": 475,
+      "reach": 324,
+      "clicks": 5,
+      "messages": 2,
+      "ctr": 1.05,
       "thruplay": 0
     },
     {
       "name": "2026-11-28_FUNDO_REELS_DIAGNOSTICO-morno_queremos-ouvir-voce (sub. green-friday-tempinho) 01/12",
-      "impressions": 439,
-      "reach": 321,
-      "clicks": 15,
-      "messages": 4,
-      "ctr": 3.42,
-      "thruplay": 32
+      "impressions": 330,
+      "reach": 257,
+      "clicks": 10,
+      "messages": 2,
+      "ctr": 3.03,
+      "thruplay": 22
     },
     {
       "name": "MP | TOPO C · Uma pausa no Itaigara",
-      "impressions": 277,
-      "reach": 190,
-      "clicks": 4,
+      "impressions": 227,
+      "reach": 160,
+      "clicks": 3,
       "messages": 1,
-      "ctr": 1.44,
+      "ctr": 1.32,
       "thruplay": 0
     },
     {
       "name": "2026-11-17_FUNDO_IMG_DOR-morno_diagnostico",
-      "impressions": 238,
-      "reach": 146,
+      "impressions": 218,
+      "reach": 136,
       "clicks": 4,
       "messages": 0,
-      "ctr": 1.68,
+      "ctr": 1.83,
       "thruplay": 0
     },
     {
       "name": "2026-11-09_FUNDO_CARROSSEL_OFERTA-morno_comunidade-scalp-330",
-      "impressions": 142,
-      "reach": 49,
-      "clicks": 0,
+      "impressions": 166,
+      "reach": 57,
+      "clicks": 1,
       "messages": 0,
-      "ctr": 0,
+      "ctr": 0.6,
       "thruplay": 0
     },
     {
-      "name": "Experiencias BIOMA",
-      "impressions": 125,
-      "reach": 122,
-      "clicks": 6,
+      "name": "MP | ESCOVA & MAKE · Pronta para as festas",
+      "impressions": 124,
+      "reach": 91,
+      "clicks": 0,
       "messages": 0,
-      "ctr": 4.8,
+      "ctr": 0,
       "thruplay": 0
     }
   ],
@@ -195,7 +195,7 @@
     },
     "age": {
       "18-24": 0,
-      "25-34": 12,
+      "25-34": 13,
       "35-44": 19,
       "45-54": 24,
       "55-64": 25,
@@ -204,7 +204,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 638.38,
+    "balance_brl": 671.58,
     "balance_low": false,
     "account_disabled": false
   },

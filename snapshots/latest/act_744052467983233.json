@@ -4,79 +4,79 @@
     "account_name": "BIOMA Sense",
     "segment": "HAIR",
     "template": "HAIR",
-    "generated_at": "2026-12-30T15:49:07.764Z",
+    "generated_at": "2026-12-31T15:57:42.029Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-23",
-      "until": "2026-12-29",
-      "label_pt": "23 dez a 29 dez"
+      "since": "2026-12-24",
+      "until": "2026-12-30",
+      "label_pt": "24 dez a 30 dez"
     },
     "previous": {
-      "since": "2026-12-16",
-      "until": "2026-12-22"
+      "since": "2026-12-17",
+      "until": "2026-12-23"
     }
   },
   "totals": {
     "spend": {
-      "current": 208.67,
-      "previous": 203.81,
-      "delta_pct": 2
+      "current": 202.7,
+      "previous": 206.06,
+      "delta_pct": -2
     },
     "impressions": {
-      "current": 8757,
-      "previous": 6965,
-      "delta_pct": 26
+      "current": 8949,
+      "previous": 7171,
+      "delta_pct": 25
     },
     "reach": {
-      "current": 5657,
-      "previous": 4453,
-      "delta_pct": 27
+      "current": 5835,
+      "previous": 4552,
+      "delta_pct": 28
     },
     "clicks": {
-      "current": 290,
-      "previous": 203,
-      "delta_pct": 43
+      "current": 292,
+      "previous": 209,
+      "delta_pct": 40
     },
     "ctr": {
-      "current": 3.31,
+      "current": 3.26,
       "previous": 2.91,
-      "delta_pct": 14
+      "delta_pct": 12
     },
     "cpc": {
-      "current": 0.72,
-      "previous": 1,
-      "delta_pct": -28
+      "current": 0.69,
+      "previous": 0.99,
+      "delta_pct": -30
     },
     "thruplay": {
-      "current": 634,
-      "previous": 538,
-      "delta_pct": 18
+      "current": 646,
+      "previous": 545,
+      "delta_pct": 19
     },
     "frequency": {
-      "current": 1.55,
-      "previous": 1.56,
-      "delta_pct": -1
+      "current": 1.53,
+      "previous": 1.58,
+      "delta_pct": -3
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 20,
-        "previous": 15,
-        "delta_pct": 33
+        "current": 28,
+        "previous": 13,
+        "delta_pct": 115
       },
       "cost": {
-        "current": 10.43,
-        "previous": 13.59,
-        "delta_pct": -23
+        "current": 7.24,
+        "previous": 15.85,
+        "delta_pct": -54
       },
       "top_creative": {
         "name": "Tem lugares",
-        "value": 19
+        "value": 25
       }
     },
     "instagram_visits": {
@@ -98,29 +98,29 @@
   "top_creatives": [
     {
       "name": "Tem lugares",
-      "impressions": 4345,
-      "reach": 2210,
-      "clicks": 128,
-      "messages": 19,
-      "ctr": 2.95,
-      "thruplay": 333
+      "impressions": 4520,
+      "reach": 2319,
+      "clicks": 130,
+      "messages": 25,
+      "ctr": 2.88,
+      "thruplay": 340
     },
     {
       "name": "Tem lugares",
-      "impressions": 4045,
-      "reach": 3476,
+      "impressions": 4082,
+      "reach": 3510,
       "clicks": 157,
-      "messages": 1,
-      "ctr": 3.88,
-      "thruplay": 285
+      "messages": 2,
+      "ctr": 3.85,
+      "thruplay": 290
     },
     {
       "name": "Valorizar a Beleza",
-      "impressions": 361,
-      "reach": 144,
+      "impressions": 341,
+      "reach": 137,
       "clicks": 5,
-      "messages": 0,
-      "ctr": 1.39,
+      "messages": 1,
+      "ctr": 1.47,
       "thruplay": 16
     },
     {
@@ -135,22 +135,22 @@
   ],
   "demographics": {
     "gender": {
-      "female_pct": 96,
-      "male_pct": 4,
+      "female_pct": 97,
+      "male_pct": 3,
       "unknown_pct": 0
     },
     "age": {
       "18-24": 0,
       "25-34": 24,
       "35-44": 30,
-      "45-54": 25,
+      "45-54": 24,
       "55-64": 15,
-      "65+": 6
+      "65+": 7
     }
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 24.24,
+    "balance_brl": 46.7,
     "balance_low": false,
     "account_disabled": false
   },

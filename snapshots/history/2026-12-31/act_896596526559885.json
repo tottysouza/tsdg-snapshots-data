@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "account_id": "act_896596526559885",
+    "account_name": "VIRGO Cases",
+    "segment": "TECH",
+    "template": "VIRGO",
+    "generated_at": "2026-12-31T15:59:00.720Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-24",
+      "until": "2026-12-30",
+      "label_pt": "24 dez a 30 dez"
+    },
+    "previous": {
+      "since": "2026-12-17",
+      "until": "2026-12-23"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 5.77,
+      "previous": 235.53,
+      "delta_pct": -98
+    },
+    "impressions": {
+      "current": 601,
+      "previous": 18098,
+      "delta_pct": -97
+    },
+    "reach": {
+      "current": 588,
+      "previous": 13334,
+      "delta_pct": -96
+    },
+    "clicks": {
+      "current": 14,
+      "previous": 523,
+      "delta_pct": -97
+    },
+    "ctr": {
+      "current": 2.33,
+      "previous": 2.89,
+      "delta_pct": -19
+    },
+    "cpc": {
+      "current": 0.41,
+      "previous": 0.45,
+      "delta_pct": -9
+    },
+    "thruplay": {
+      "current": 33,
+      "previous": 970,
+      "delta_pct": -97
+    },
+    "frequency": {
+      "current": 1.02,
+      "previous": 1.36,
+      "delta_pct": -25
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 0,
+        "previous": 1,
+        "delta_pct": -100
+      },
+      "cost": {
+        "current": null,
+        "previous": 235.53,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "TOPO · \"A forma\" vídeo (post IG) v2",
+        "value": 0
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_purchases": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "revenue": null,
+      "roi": null
+    }
+  },
+  "top_creatives": [
+    {
+      "name": "TOPO · \"A forma\" vídeo (post IG) v2",
+      "impressions": 345,
+      "reach": 343,
+      "clicks": 6,
+      "messages": 0,
+      "ctr": 1.74,
+      "thruplay": 10
+    },
+    {
+      "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
+      "impressions": 245,
+      "reach": 241,
+      "clicks": 8,
+      "messages": 0,
+      "ctr": 3.27,
+      "thruplay": 22
+    },
+    {
+      "name": "QUENTE · \"Design que chama atenção\" reel (post IG) · dez/26",
+      "impressions": 10,
+      "reach": 8,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 1
+    },
+    {
+      "name": "TOPO · \"Elegância que acompanha\" (post IG) v2",
+      "impressions": 1,
+      "reach": 1,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 7,
+      "male_pct": 93,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 5,
+      "25-34": 34,
+      "35-44": 28,
+      "45-54": 15,
+      "55-64": 10,
+      "65+": 8
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 641.98,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "zero_conversations_current"
+  ]
+}
