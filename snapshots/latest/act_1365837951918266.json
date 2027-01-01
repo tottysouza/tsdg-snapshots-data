@@ -4,79 +4,79 @@
     "account_name": "MIMO Live Sales",
     "segment": "TECH",
     "template": "MIMO",
-    "generated_at": "2026-12-31T15:59:13.081Z",
+    "generated_at": "2027-01-01T16:22:19.278Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-24",
-      "until": "2026-12-30",
-      "label_pt": "24 dez a 30 dez"
+      "since": "2026-12-25",
+      "until": "2026-12-31",
+      "label_pt": "25 dez a 31 dez"
     },
     "previous": {
-      "since": "2026-12-17",
-      "until": "2026-12-23"
+      "since": "2026-12-18",
+      "until": "2026-12-24"
     }
   },
   "totals": {
     "spend": {
       "current": 479.29,
-      "previous": 2820.28,
-      "delta_pct": -83
+      "previous": 980.35,
+      "delta_pct": -51
     },
     "impressions": {
       "current": 66009,
-      "previous": 357940,
-      "delta_pct": -82
+      "previous": 105239,
+      "delta_pct": -37
     },
     "reach": {
       "current": 44991,
-      "previous": 219724,
-      "delta_pct": -80
+      "previous": 59759,
+      "delta_pct": -25
     },
     "clicks": {
       "current": 562,
-      "previous": 4348,
-      "delta_pct": -87
+      "previous": 1374,
+      "delta_pct": -59
     },
     "ctr": {
       "current": 0.85,
-      "previous": 1.21,
-      "delta_pct": -30
+      "previous": 1.31,
+      "delta_pct": -35
     },
     "cpc": {
       "current": 0.85,
-      "previous": 0.65,
-      "delta_pct": 31
+      "previous": 0.71,
+      "delta_pct": 20
     },
     "thruplay": {
       "current": 1904,
-      "previous": 15762,
-      "delta_pct": -88
+      "previous": 3859,
+      "delta_pct": -51
     },
     "frequency": {
       "current": 1.47,
-      "previous": 1.63,
-      "delta_pct": -10
+      "previous": 1.76,
+      "delta_pct": -16
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 1,
+        "current": 0,
         "previous": 5,
-        "delta_pct": -80
+        "delta_pct": -100
       },
       "cost": {
-        "current": 479.29,
-        "previous": 564.06,
-        "delta_pct": -15
+        "current": null,
+        "previous": 196.07,
+        "delta_pct": null
       },
       "top_creative": {
-        "name": "@boticariobaturite",
-        "value": 1
+        "name": "Novo anúncio São Joaquim da Barra",
+        "value": 0
       }
     },
     "instagram_visits": {
@@ -113,15 +113,6 @@
       "messages": 0,
       "ctr": 0.61,
       "thruplay": 926
-    },
-    {
-      "name": "@boticariobaturite",
-      "impressions": 0,
-      "reach": 0,
-      "clicks": 0,
-      "messages": 1,
-      "ctr": 0,
-      "thruplay": 0
     }
   ],
   "demographics": {
@@ -147,6 +138,6 @@
   },
   "auto_flags": [
     "spend_delta_over_50",
-    "creative_concentration_over_80"
+    "zero_conversations_current"
   ]
 }

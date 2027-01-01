@@ -4,62 +4,62 @@
     "account_name": "VIRGO Cases",
     "segment": "TECH",
     "template": "VIRGO",
-    "generated_at": "2026-12-31T15:59:00.720Z",
+    "generated_at": "2027-01-01T16:22:04.493Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-24",
-      "until": "2026-12-30",
-      "label_pt": "24 dez a 30 dez"
+      "since": "2026-12-25",
+      "until": "2026-12-31",
+      "label_pt": "25 dez a 31 dez"
     },
     "previous": {
-      "since": "2026-12-17",
-      "until": "2026-12-23"
+      "since": "2026-12-18",
+      "until": "2026-12-24"
     }
   },
   "totals": {
     "spend": {
-      "current": 5.77,
-      "previous": 235.53,
-      "delta_pct": -98
+      "current": 0,
+      "previous": 172.31,
+      "delta_pct": -100
     },
     "impressions": {
-      "current": 601,
-      "previous": 18098,
-      "delta_pct": -97
+      "current": 0,
+      "previous": 15731,
+      "delta_pct": -100
     },
     "reach": {
-      "current": 588,
-      "previous": 13334,
-      "delta_pct": -96
+      "current": 0,
+      "previous": 11763,
+      "delta_pct": -100
     },
     "clicks": {
-      "current": 14,
-      "previous": 523,
-      "delta_pct": -97
+      "current": 0,
+      "previous": 417,
+      "delta_pct": -100
     },
     "ctr": {
-      "current": 2.33,
-      "previous": 2.89,
-      "delta_pct": -19
+      "current": null,
+      "previous": 2.65,
+      "delta_pct": null
     },
     "cpc": {
-      "current": 0.41,
-      "previous": 0.45,
-      "delta_pct": -9
+      "current": 0,
+      "previous": 0.41,
+      "delta_pct": -100
     },
     "thruplay": {
-      "current": 33,
-      "previous": 970,
-      "delta_pct": -97
+      "current": 0,
+      "previous": 851,
+      "delta_pct": -100
     },
     "frequency": {
-      "current": 1.02,
-      "previous": 1.36,
-      "delta_pct": -25
+      "current": 0,
+      "previous": 1.34,
+      "delta_pct": -100
     }
   },
   "conversions": {
@@ -71,13 +71,10 @@
       },
       "cost": {
         "current": null,
-        "previous": 235.53,
+        "previous": 172.31,
         "delta_pct": null
       },
-      "top_creative": {
-        "name": "TOPO · \"A forma\" vídeo (post IG) v2",
-        "value": 0
-      }
+      "top_creative": null
     },
     "instagram_visits": {
       "count": {
@@ -115,57 +112,20 @@
       "roi": null
     }
   },
-  "top_creatives": [
-    {
-      "name": "TOPO · \"A forma\" vídeo (post IG) v2",
-      "impressions": 345,
-      "reach": 343,
-      "clicks": 6,
-      "messages": 0,
-      "ctr": 1.74,
-      "thruplay": 10
-    },
-    {
-      "name": "QUENTE · \"A forma\" vídeo (post IG) · dez/26",
-      "impressions": 245,
-      "reach": 241,
-      "clicks": 8,
-      "messages": 0,
-      "ctr": 3.27,
-      "thruplay": 22
-    },
-    {
-      "name": "QUENTE · \"Design que chama atenção\" reel (post IG) · dez/26",
-      "impressions": 10,
-      "reach": 8,
-      "clicks": 0,
-      "messages": 0,
-      "ctr": 0,
-      "thruplay": 1
-    },
-    {
-      "name": "TOPO · \"Elegância que acompanha\" (post IG) v2",
-      "impressions": 1,
-      "reach": 1,
-      "clicks": 0,
-      "messages": 0,
-      "ctr": 0,
-      "thruplay": 0
-    }
-  ],
+  "top_creatives": [],
   "demographics": {
     "gender": {
-      "female_pct": 7,
-      "male_pct": 93,
+      "female_pct": 0,
+      "male_pct": 0,
       "unknown_pct": 0
     },
     "age": {
-      "18-24": 5,
-      "25-34": 34,
-      "35-44": 28,
-      "45-54": 15,
-      "55-64": 10,
-      "65+": 8
+      "18-24": 0,
+      "25-34": 0,
+      "35-44": 0,
+      "45-54": 0,
+      "55-64": 0,
+      "65+": 0
     }
   },
   "campaigns_active": [],
@@ -176,6 +136,7 @@
   },
   "auto_flags": [
     "spend_delta_over_50",
-    "zero_conversations_current"
+    "zero_conversations_current",
+    "zero_activity_current"
   ]
 }

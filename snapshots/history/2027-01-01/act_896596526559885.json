@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "account_id": "act_896596526559885",
+    "account_name": "VIRGO Cases",
+    "segment": "TECH",
+    "template": "VIRGO",
+    "generated_at": "2027-01-01T16:22:04.493Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-25",
+      "until": "2026-12-31",
+      "label_pt": "25 dez a 31 dez"
+    },
+    "previous": {
+      "since": "2026-12-18",
+      "until": "2026-12-24"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 0,
+      "previous": 172.31,
+      "delta_pct": -100
+    },
+    "impressions": {
+      "current": 0,
+      "previous": 15731,
+      "delta_pct": -100
+    },
+    "reach": {
+      "current": 0,
+      "previous": 11763,
+      "delta_pct": -100
+    },
+    "clicks": {
+      "current": 0,
+      "previous": 417,
+      "delta_pct": -100
+    },
+    "ctr": {
+      "current": null,
+      "previous": 2.65,
+      "delta_pct": null
+    },
+    "cpc": {
+      "current": 0,
+      "previous": 0.41,
+      "delta_pct": -100
+    },
+    "thruplay": {
+      "current": 0,
+      "previous": 851,
+      "delta_pct": -100
+    },
+    "frequency": {
+      "current": 0,
+      "previous": 1.34,
+      "delta_pct": -100
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 0,
+        "previous": 1,
+        "delta_pct": -100
+      },
+      "cost": {
+        "current": null,
+        "previous": 172.31,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_purchases": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "revenue": null,
+      "roi": null
+    }
+  },
+  "top_creatives": [],
+  "demographics": {
+    "gender": {
+      "female_pct": 0,
+      "male_pct": 0,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 0,
+      "35-44": 0,
+      "45-54": 0,
+      "55-64": 0,
+      "65+": 0
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 641.98,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "zero_conversations_current",
+    "zero_activity_current"
+  ]
+}

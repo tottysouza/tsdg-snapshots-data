@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "account_id": "act_1365837951918266",
+    "account_name": "MIMO Live Sales",
+    "segment": "TECH",
+    "template": "MIMO",
+    "generated_at": "2027-01-01T16:22:19.278Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-25",
+      "until": "2026-12-31",
+      "label_pt": "25 dez a 31 dez"
+    },
+    "previous": {
+      "since": "2026-12-18",
+      "until": "2026-12-24"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 479.29,
+      "previous": 980.35,
+      "delta_pct": -51
+    },
+    "impressions": {
+      "current": 66009,
+      "previous": 105239,
+      "delta_pct": -37
+    },
+    "reach": {
+      "current": 44991,
+      "previous": 59759,
+      "delta_pct": -25
+    },
+    "clicks": {
+      "current": 562,
+      "previous": 1374,
+      "delta_pct": -59
+    },
+    "ctr": {
+      "current": 0.85,
+      "previous": 1.31,
+      "delta_pct": -35
+    },
+    "cpc": {
+      "current": 0.85,
+      "previous": 0.71,
+      "delta_pct": 20
+    },
+    "thruplay": {
+      "current": 1904,
+      "previous": 3859,
+      "delta_pct": -51
+    },
+    "frequency": {
+      "current": 1.47,
+      "previous": 1.76,
+      "delta_pct": -16
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 0,
+        "previous": 5,
+        "delta_pct": -100
+      },
+      "cost": {
+        "current": null,
+        "previous": 196.07,
+        "delta_pct": null
+      },
+      "top_creative": {
+        "name": "Novo anúncio São Joaquim da Barra",
+        "value": 0
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "Novo anúncio São Joaquim da Barra",
+      "impressions": 33812,
+      "reach": 24940,
+      "clicks": 367,
+      "messages": 0,
+      "ctr": 1.09,
+      "thruplay": 978
+    },
+    {
+      "name": "Novo anúncio de Engajamento",
+      "impressions": 32197,
+      "reach": 20999,
+      "clicks": 195,
+      "messages": 0,
+      "ctr": 0.61,
+      "thruplay": 926
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 75,
+      "male_pct": 25,
+      "unknown_pct": 0
+    },
+    "age": {
+      "18-24": 22,
+      "25-34": 37,
+      "35-44": 21,
+      "45-54": 11,
+      "55-64": 6,
+      "65+": 4
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 476.87,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "spend_delta_over_50",
+    "zero_conversations_current"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "account_id": "act_1073344743202770",
+    "account_name": "BIOMA Yu Tin Tin",
+    "segment": "HAIR",
+    "template": "HAIR",
+    "generated_at": "2027-01-01T16:21:16.363Z",
+    "fetch_status": "ok",
+    "fetch_source": "github_actions",
+    "notes": []
+  },
+  "period": {
+    "current": {
+      "since": "2026-12-25",
+      "until": "2026-12-31",
+      "label_pt": "25 dez a 31 dez"
+    },
+    "previous": {
+      "since": "2026-12-18",
+      "until": "2026-12-24"
+    }
+  },
+  "totals": {
+    "spend": {
+      "current": 389.81,
+      "previous": 418.48,
+      "delta_pct": -7
+    },
+    "impressions": {
+      "current": 41830,
+      "previous": 37734,
+      "delta_pct": 11
+    },
+    "reach": {
+      "current": 28891,
+      "previous": 25667,
+      "delta_pct": 13
+    },
+    "clicks": {
+      "current": 1244,
+      "previous": 1105,
+      "delta_pct": 13
+    },
+    "ctr": {
+      "current": 2.97,
+      "previous": 2.93,
+      "delta_pct": 1
+    },
+    "cpc": {
+      "current": 0.31,
+      "previous": 0.38,
+      "delta_pct": -18
+    },
+    "thruplay": {
+      "current": 5375,
+      "previous": 5492,
+      "delta_pct": -2
+    },
+    "frequency": {
+      "current": 1.45,
+      "previous": 1.47,
+      "delta_pct": -1
+    }
+  },
+  "conversions": {
+    "whatsapp_messages": {
+      "count": {
+        "current": 22,
+        "previous": 22,
+        "delta_pct": 0
+      },
+      "cost": {
+        "current": 17.72,
+        "previous": 19.02,
+        "delta_pct": -7
+      },
+      "top_creative": {
+        "name": "2026-12-29_FUNDO_INSTAGRAM_SUBSTITUTO",
+        "value": 8
+      }
+    },
+    "instagram_visits": {
+      "count": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "cost": {
+        "current": null,
+        "previous": null,
+        "delta_pct": null
+      },
+      "top_creative": null
+    },
+    "site_visits": null,
+    "site_purchases": null
+  },
+  "top_creatives": [
+    {
+      "name": "2026-11-02_T_REEL_PROVA-inconsciente_Debutante",
+      "impressions": 15386,
+      "reach": 13465,
+      "clicks": 134,
+      "messages": 0,
+      "ctr": 0.87,
+      "thruplay": 2803
+    },
+    {
+      "name": "2026-12-17_MEIO_REELS_BASTIDOR-morno_sextou-tin",
+      "impressions": 15021,
+      "reach": 11512,
+      "clicks": 915,
+      "messages": 0,
+      "ctr": 6.09,
+      "thruplay": 2223
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_BASTIDOR-quente_hair-spa-boa-companhia",
+      "impressions": 3901,
+      "reach": 2158,
+      "clicks": 60,
+      "messages": 3,
+      "ctr": 1.54,
+      "thruplay": 157
+    },
+    {
+      "name": "2026-12-29_FUNDO_INSTAGRAM_SUBSTITUTO",
+      "impressions": 2308,
+      "reach": 942,
+      "clicks": 44,
+      "messages": 8,
+      "ctr": 1.91,
+      "thruplay": 16
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_PROVA-quente_evoluindo-loiro",
+      "impressions": 2288,
+      "reach": 1086,
+      "clicks": 59,
+      "messages": 7,
+      "ctr": 2.58,
+      "thruplay": 61
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_AUTORIDADE-morno_cada-cabelo-historia-ellen",
+      "impressions": 1708,
+      "reach": 490,
+      "clicks": 22,
+      "messages": 2,
+      "ctr": 1.29,
+      "thruplay": 60
+    },
+    {
+      "name": "2026-12-17_FUNDO_REELS_TRANSFORMACAO-quente_barbearia-corte",
+      "impressions": 1050,
+      "reach": 646,
+      "clicks": 10,
+      "messages": 1,
+      "ctr": 0.95,
+      "thruplay": 31
+    },
+    {
+      "name": "2026-12-17_TOPO_REELS_PROVA-frio_evoluindo-loiro",
+      "impressions": 168,
+      "reach": 151,
+      "clicks": 0,
+      "messages": 0,
+      "ctr": 0,
+      "thruplay": 24
+    },
+    {
+      "name": "2026-12-21_FUNDO_CAR_OFERTA-quente_presente-natal",
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "messages": 1,
+      "ctr": 0,
+      "thruplay": 0
+    }
+  ],
+  "demographics": {
+    "gender": {
+      "female_pct": 47,
+      "male_pct": 52,
+      "unknown_pct": 1
+    },
+    "age": {
+      "18-24": 0,
+      "25-34": 36,
+      "35-44": 19,
+      "45-54": 12,
+      "55-64": 13,
+      "65+": 19
+    }
+  },
+  "campaigns_active": [],
+  "account_health": {
+    "balance_brl": 9.69,
+    "balance_low": false,
+    "account_disabled": false
+  },
+  "auto_flags": [
+    "balance_low"
+  ]
+}
