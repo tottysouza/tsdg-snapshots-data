@@ -4,79 +4,79 @@
     "account_name": "Espaçolaser Caçapava",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2027-01-01T16:22:12.377Z",
+    "generated_at": "2027-01-02T15:04:16.632Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-25",
-      "until": "2026-12-31",
-      "label_pt": "25 dez a 31 dez"
+      "since": "2026-12-26",
+      "until": "2027-01-01",
+      "label_pt": "26 dez a 1 jan"
     },
     "previous": {
-      "since": "2026-12-18",
-      "until": "2026-12-24"
+      "since": "2026-12-19",
+      "until": "2026-12-25"
     }
   },
   "totals": {
     "spend": {
-      "current": 267.78,
-      "previous": 325.12,
-      "delta_pct": -18
+      "current": 215.69,
+      "previous": 328.81,
+      "delta_pct": -34
     },
     "impressions": {
-      "current": 31553,
-      "previous": 21570,
-      "delta_pct": 46
+      "current": 24446,
+      "previous": 26793,
+      "delta_pct": -9
     },
     "reach": {
-      "current": 22108,
-      "previous": 14403,
-      "delta_pct": 53
+      "current": 18035,
+      "previous": 18011,
+      "delta_pct": 0
     },
     "clicks": {
-      "current": 292,
-      "previous": 195,
-      "delta_pct": 50
+      "current": 204,
+      "previous": 273,
+      "delta_pct": -25
     },
     "ctr": {
-      "current": 0.93,
-      "previous": 0.9,
-      "delta_pct": 3
+      "current": 0.83,
+      "previous": 1.02,
+      "delta_pct": -19
     },
     "cpc": {
-      "current": 0.92,
-      "previous": 1.67,
-      "delta_pct": -45
+      "current": 1.06,
+      "previous": 1.2,
+      "delta_pct": -12
     },
     "thruplay": {
-      "current": 1754,
-      "previous": 1024,
-      "delta_pct": 71
+      "current": 1254,
+      "previous": 1464,
+      "delta_pct": -14
     },
     "frequency": {
-      "current": 1.43,
-      "previous": 1.5,
-      "delta_pct": -5
+      "current": 1.36,
+      "previous": 1.49,
+      "delta_pct": -9
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
-        "current": 10,
-        "previous": 7,
-        "delta_pct": 43
+        "current": 8,
+        "previous": 8,
+        "delta_pct": 0
       },
       "cost": {
-        "current": 26.78,
-        "previous": 46.45,
-        "delta_pct": -42
+        "current": 26.96,
+        "previous": 41.1,
+        "delta_pct": -34
       },
       "top_creative": {
         "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-        "value": 9
+        "value": 7
       }
     },
     "instagram_visits": {
@@ -98,89 +98,89 @@
   "top_creatives": [
     {
       "name": "Liberdade nas axilas?",
-      "impressions": 8584,
-      "reach": 5934,
-      "clicks": 87,
+      "impressions": 8000,
+      "reach": 5696,
+      "clicks": 82,
       "messages": 0,
-      "ctr": 1.01,
+      "ctr": 1.03,
       "thruplay": 0
     },
     {
       "name": "2026-11-30_F_VIDEO_OFERTA-3sessoes_3 sessões 2 (original)",
-      "impressions": 7404,
-      "reach": 5681,
-      "clicks": 41,
-      "messages": 9,
+      "impressions": 5679,
+      "reach": 4655,
+      "clicks": 31,
+      "messages": 7,
       "ctr": 0.55,
-      "thruplay": 195
+      "thruplay": 163
     },
     {
       "name": "Chega de tabu",
-      "impressions": 6737,
-      "reach": 5584,
-      "clicks": 59,
+      "impressions": 4892,
+      "reach": 4192,
+      "clicks": 44,
       "messages": 0,
-      "ctr": 0.88,
-      "thruplay": 1349
+      "ctr": 0.9,
+      "thruplay": 946
     },
     {
       "name": "Fui conhecer",
-      "impressions": 3777,
-      "reach": 3115,
-      "clicks": 82,
+      "impressions": 1848,
+      "reach": 1673,
+      "clicks": 28,
       "messages": 0,
-      "ctr": 2.17,
-      "thruplay": 72
-    },
-    {
-      "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
-      "impressions": 2127,
-      "reach": 1888,
-      "clicks": 5,
-      "messages": 0,
-      "ctr": 0.24,
-      "thruplay": 38
+      "ctr": 1.52,
+      "thruplay": 28
     },
     {
       "name": "2026-12-11_FUNDO_POST_URGENCIA-quente_dezembro-nao-deixa-o-laser-passar",
-      "impressions": 1393,
-      "reach": 1202,
+      "impressions": 1381,
+      "reach": 1196,
       "clicks": 3,
       "messages": 0,
       "ctr": 0.22,
       "thruplay": 0
     },
     {
-      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
-      "impressions": 605,
-      "reach": 515,
-      "clicks": 5,
-      "messages": 1,
-      "ctr": 0.83,
-      "thruplay": 12
+      "name": "2026-11-30_F_VIDEO_PROVA-masc_Mais um cliente",
+      "impressions": 1377,
+      "reach": 1256,
+      "clicks": 2,
+      "messages": 0,
+      "ctr": 0.15,
+      "thruplay": 24
     },
     {
       "name": "Depilar a região íntima",
-      "impressions": 485,
-      "reach": 438,
+      "impressions": 425,
+      "reach": 392,
       "clicks": 7,
       "messages": 0,
-      "ctr": 1.44,
-      "thruplay": 67
+      "ctr": 1.65,
+      "thruplay": 64
+    },
+    {
+      "name": "2026-11-30_F_REEL_PROVA-resultado_Não foi sorte foi Espaçolaser",
+      "impressions": 413,
+      "reach": 362,
+      "clicks": 5,
+      "messages": 1,
+      "ctr": 1.21,
+      "thruplay": 8
     },
     {
       "name": "2026-12-11_FUNDO_STORIE_OFERTA-quente_76off-dezembro",
-      "impressions": 369,
-      "reach": 268,
-      "clicks": 3,
+      "impressions": 367,
+      "reach": 264,
+      "clicks": 2,
       "messages": 0,
-      "ctr": 0.81,
+      "ctr": 0.54,
       "thruplay": 0
     },
     {
       "name": "TOPO | Reel DfSoPr (nov)",
-      "impressions": 72,
-      "reach": 59,
+      "impressions": 64,
+      "reach": 53,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -189,8 +189,8 @@
   ],
   "demographics": {
     "gender": {
-      "female_pct": 64,
-      "male_pct": 36,
+      "female_pct": 66,
+      "male_pct": 34,
       "unknown_pct": 0
     },
     "age": {
@@ -199,7 +199,7 @@
       "35-44": 24,
       "45-54": 19,
       "55-64": 15,
-      "65+": 13
+      "65+": 12
     }
   },
   "campaigns_active": [],
@@ -209,7 +209,6 @@
     "account_disabled": false
   },
   "auto_flags": [
-    "creative_concentration_over_80",
-    "balance_low"
+    "creative_concentration_over_80"
   ]
 }

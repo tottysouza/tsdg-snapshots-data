@@ -4,74 +4,74 @@
     "account_name": "Espaçolaser Campolim",
     "segment": "LASER",
     "template": "LASER",
-    "generated_at": "2027-01-01T16:22:10.017Z",
+    "generated_at": "2027-01-02T15:04:14.286Z",
     "fetch_status": "ok",
     "fetch_source": "github_actions",
     "notes": []
   },
   "period": {
     "current": {
-      "since": "2026-12-25",
-      "until": "2026-12-31",
-      "label_pt": "25 dez a 31 dez"
+      "since": "2026-12-26",
+      "until": "2027-01-01",
+      "label_pt": "26 dez a 1 jan"
     },
     "previous": {
-      "since": "2026-12-18",
-      "until": "2026-12-24"
+      "since": "2026-12-19",
+      "until": "2026-12-25"
     }
   },
   "totals": {
     "spend": {
-      "current": 207.57,
-      "previous": 485.48,
-      "delta_pct": -57
+      "current": 208.52,
+      "previous": 432.56,
+      "delta_pct": -52
     },
     "impressions": {
-      "current": 61017,
-      "previous": 50881,
-      "delta_pct": 20
+      "current": 63881,
+      "previous": 52784,
+      "delta_pct": 21
     },
     "reach": {
-      "current": 44651,
-      "previous": 38753,
-      "delta_pct": 15
+      "current": 47444,
+      "previous": 40728,
+      "delta_pct": 16
     },
     "clicks": {
-      "current": 1825,
-      "previous": 928,
-      "delta_pct": 97
+      "current": 1848,
+      "previous": 1116,
+      "delta_pct": 66
     },
     "ctr": {
-      "current": 2.99,
-      "previous": 1.82,
-      "delta_pct": 64
+      "current": 2.89,
+      "previous": 2.11,
+      "delta_pct": 37
     },
     "cpc": {
       "current": 0.11,
-      "previous": 0.52,
-      "delta_pct": -79
+      "previous": 0.39,
+      "delta_pct": -72
     },
     "thruplay": {
-      "current": 6545,
-      "previous": 3534,
-      "delta_pct": 85
+      "current": 7057,
+      "previous": 4098,
+      "delta_pct": 72
     },
     "frequency": {
-      "current": 1.37,
-      "previous": 1.31,
-      "delta_pct": 5
+      "current": 1.35,
+      "previous": 1.3,
+      "delta_pct": 4
     }
   },
   "conversions": {
     "whatsapp_messages": {
       "count": {
         "current": 0,
-        "previous": 24,
+        "previous": 19,
         "delta_pct": -100
       },
       "cost": {
         "current": null,
-        "previous": 20.23,
+        "previous": 22.77,
         "delta_pct": null
       },
       "top_creative": {
@@ -98,26 +98,26 @@
   "top_creatives": [
     {
       "name": "A sua pele merece",
-      "impressions": 30624,
-      "reach": 22964,
-      "clicks": 1723,
+      "impressions": 32520,
+      "reach": 24777,
+      "clicks": 1745,
       "messages": 0,
-      "ctr": 5.63,
-      "thruplay": 1560
+      "ctr": 5.37,
+      "thruplay": 1653
     },
     {
       "name": "De perto",
-      "impressions": 30347,
-      "reach": 23815,
-      "clicks": 102,
+      "impressions": 31319,
+      "reach": 24322,
+      "clicks": 103,
       "messages": 0,
-      "ctr": 0.34,
-      "thruplay": 4979
+      "ctr": 0.33,
+      "thruplay": 5398
     },
     {
       "name": "2026-12-04_TOPO_REELS_AUTORIDADE-frio_universidade-laser",
-      "impressions": 33,
-      "reach": 29,
+      "impressions": 31,
+      "reach": 26,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -125,8 +125,8 @@
     },
     {
       "name": "2026-12-04_TOPO_REELS_OBJECAO-frio_faq-especialista",
-      "impressions": 13,
-      "reach": 13,
+      "impressions": 11,
+      "reach": 11,
       "clicks": 0,
       "messages": 0,
       "ctr": 0,
@@ -150,7 +150,7 @@
   },
   "campaigns_active": [],
   "account_health": {
-    "balance_brl": 13.02,
+    "balance_brl": 7.73,
     "balance_low": false,
     "account_disabled": false
   },
